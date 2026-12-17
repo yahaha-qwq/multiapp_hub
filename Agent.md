@@ -48,6 +48,7 @@ python3 scripts/build_data.py          # 重新生成 data/panel.json
 - 待建新版本：已过审 + 在架版本 minor+1 在 Meego 无建项
 - Meego 先行：Meego 已到提审但状态表未登记（单独列表，不计入状态表统计）
 - 提审→过审时长：已过审包取当前在架版本，在「提审时间」「过审时间」自由文本里按顶层分隔切条、按版本号（1.0 == 1.0.0）或未标版本条目匹配，取时间差小时数（1 位小数）写入 `reviewHours` / `reviewHoursExact`；「时间未注明」或缺失则 `null` 不进统计
+- 已提审时长：提审中包取当前提审版本，在同版提审条目（含同版本后续「重提」）里取最新提审时间，算到 `meta.generatedAt`，小时数写入 `reviewAgeHours` / `reviewAgeExact`；缺失或「时间未注明」则 `null` 不进统计
 
 ## 约定
 

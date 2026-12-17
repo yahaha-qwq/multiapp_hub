@@ -25,12 +25,12 @@ const countBy = (arr, fn) => arr.filter(fn).length;
 const fmtPct = (n, total) => total ? Math.round((n / total) * 1000) / 10 + '%' : '0%';
 const fmtHours = (h) => `${h.toFixed(1)}h`;
 
-// 提审 → 过审时长统计（基于当前在架版本；reviewHours 由 build_data.py 计算）
-function reviewStats(pkgs) {
-  const valid = pkgs.filter((p) => typeof p.reviewHours === 'number');
-  const exactN = countBy(valid, (p) => p.reviewHoursExact);
+// 时长统计（reviewHours = 提审→过审；reviewAgeHours = 已提审时长，均由 build_data.py 计算）
+function durationStats(pkgs, hoursKey, exactKey) {
+  const valid = pkgs.filter((p) => typeof p[hoursKey] === 'number');
+  const exactN = countBy(valid, (p) => p[exactKey]);
   if (!valid.length) return { n: 0, exactN: 0, total: pkgs.length };
-  const arr = valid.map((p) => p.reviewHours).sort((a, b) => a - b);
+  const arr = valid.map((p) => p[hoursKey]).sort((a, b) => a - b);
   const avg = arr.reduce((a, b) => a + b, 0) / arr.length;
   const mid = arr.length % 2 ? arr[(arr.length - 1) / 2] : (arr[arr.length / 2 - 1] + arr[arr.length / 2]) / 2;
   const buckets = { '≤24h': 0, '24–72h': 0, '72–168h': 0, '>168h': 0 };
@@ -43,18 +43,24 @@ function reviewStats(pkgs) {
   return { n: arr.length, exactN, total: pkgs.length, avg, median: mid, min: arr[0], max: arr[arr.length - 1], buckets };
 }
 
-function reviewStatsHtml(st) {
+function statsHtml(st, kind) {
   if (!st.n) return '';
+  const isPass = kind === 'pass';
+  const exactLabel = isPass ? `两端精确到分 ${st.exactN} 个` : `提审时间精确到分 ${st.exactN} 个`;
+  const unitLabel = isPass ? '单包提审→过审' : '单包已提审时长';
+  const note = isPass
+    ? '按当前在架版本匹配提审/过审时间；带 <b>≈</b> 的为提审或过审日期只到天（按当日 00:00 估算）；时间缺失的包不计入样本。'
+    : `按当前提审版本匹配提审时间，算到数据生成时间（${esc(DATA.meta.generatedAt)}）；带 <b>≈</b> 的为提审日期只到天（按当日 00:00 估算）；提审时间缺失的包不计入样本。`;
   const b = Object.entries(st.buckets).map(([k, v]) => `${k}：${v}`).join(' · ');
   return `<div class="rv-stats">
     <div class="rv-grid">
-      <div class="rv-cell"><div class="sl">样本（可算时长）</div><div class="sn">${st.n}<span class="rv-of"> / ${st.total}</span></div><div class="ss">两端精确到分 ${st.exactN} 个</div></div>
+      <div class="rv-cell"><div class="sl">样本（可算时长）</div><div class="sn">${st.n}<span class="rv-of"> / ${st.total}</span></div><div class="ss">${exactLabel}</div></div>
       <div class="rv-cell"><div class="sl">平均</div><div class="sn">${fmtHours(st.avg)}</div><div class="ss">中位 ${fmtHours(st.median)}</div></div>
-      <div class="rv-cell"><div class="sl">最短</div><div class="sn">${fmtHours(st.min)}</div><div class="ss">单包提审→过审</div></div>
-      <div class="rv-cell"><div class="sl">最长</div><div class="sn">${fmtHours(st.max)}</div><div class="ss">单包提审→过审</div></div>
+      <div class="rv-cell"><div class="sl">最短</div><div class="sn">${fmtHours(st.min)}</div><div class="ss">${unitLabel}</div></div>
+      <div class="rv-cell"><div class="sl">最长</div><div class="sn">${fmtHours(st.max)}</div><div class="ss">${unitLabel}</div></div>
     </div>
     <div class="rv-buckets">分布：${esc(b)}</div>
-    <div class="rv-note">按当前在架版本匹配提审/过审时间；带 <b>≈</b> 的为提审或过审日期只到天（按当日 00:00 估算）；时间缺失的包不计入样本。</div>
+    <div class="rv-note">${note}</div>
   </div>`;
 }
 
@@ -140,9 +146,11 @@ function openCardModal(key) {
   $('modalTitle').textContent = `${d.title} · ${d.num}`;
   $('modalMeta').textContent = d.sub || '';
   const items = d.items || [];
-  const statsHtml = d.key === 'pass' ? reviewStatsHtml(reviewStats(items)) : '';
+  let stats = '';
+  if (d.key === 'pass') stats = statsHtml(durationStats(items, 'reviewHours', 'reviewHoursExact'), 'pass');
+  else if (d.key === 'review') stats = statsHtml(durationStats(items, 'reviewAgeHours', 'reviewAgeExact'), 'review');
   $('modalBody').innerHTML = items.length
-    ? statsHtml + modalTable(items, d.extraCol, state.platform === 'all')
+    ? stats + modalTable(items, d.extraCol, state.platform === 'all')
     : '<div class="empty">当前范围内没有符合条件的包</div>';
   lastFocus = document.activeElement;
   $('modal').classList.remove('hidden');
@@ -192,8 +200,12 @@ function cardDefs(s) {
   const byStatus = (g) => sheet.filter((p) => p.statusGroup === g);
   const byStage = (g) => all.filter((p) => p.currentStage === g);
   const passItems = byStatus('已过审');
-  const rv = reviewStats(passItems);
+  const rv = durationStats(passItems, 'reviewHours', 'reviewHoursExact');
   const passSub = `在架 ${s.passInShelf}` + (rv.n ? ` · 提审→过审 均 ${fmtHours(rv.avg)}（${rv.n} 个可算）` : '');
+  const reviewItems = byStatus('提审中').concat(ahead);
+  const ra = durationStats(reviewItems, 'reviewAgeHours', 'reviewAgeExact');
+  const reviewSub = `台账 ${s.review} · Meego 先行 ${s.ahead}` +
+    (ra.n ? ` · 已提审均 ${fmtHours(ra.avg)}（${ra.n} 个可算）` : '（状态表未登记）');
   return [
     {
       key: 'total', title: '总包量', num: s.total, tone: 'dark',
@@ -209,9 +221,12 @@ function cardDefs(s) {
       },
     },
     {
-      key: 'review', title: '提审包', num: s.review, tone: 'blue',
-      sub: `台账 ${s.review} · Meego 先行 ${s.ahead}（状态表未登记）`,
-      items: byStatus('提审中').concat(ahead),
+      key: 'review', title: '提审包', num: s.review, tone: 'blue', sub: reviewSub, items: reviewItems,
+      extraCol: {
+        label: '已提审时长',
+        render: (p) => typeof p.reviewAgeHours === 'number'
+          ? (p.reviewAgeExact ? '' : '≈') + fmtHours(p.reviewAgeHours) : '—',
+      },
     },
     {
       key: 'reject', title: '拒审包', num: s.reject, tone: 'red',
@@ -573,6 +588,7 @@ function renderCoverage() {
         <li>待建新版本：状态为「在架／已过审」，且 Meego 中没有在架版本 minor+1 的工作项。</li>
         <li>Meego 先行：Meego 工作项已到提审阶段，但状态表里还没登记该包（按匹配键归组）。</li>
         <li>提审→过审时长：已过审包取「当前在架版本」，按版本号匹配「提审时间」「过审时间」字段中的日期时间，差值换算为小时（精确到 0.1 小时）；版本号匹配不到时用无版本标注的条目；含「时间未注明」或缺失则不计算，以 <span class="code">≈</span> 标记日期只到天的估算值。</li>
+        <li>已提审时长（提审中包）：取「当前提审版本」的提审时间，算到数据生成时间（meta.generatedAt）；同版本后续重提取最新重提时间；缺失/未注明不计算，日期级估算标 <span class="code">≈</span>。</li>
         <li>终止池：Meego 状态为「已结束 / 待评估」的工作项。</li>
       </ul>
     </div>

@@ -306,7 +306,8 @@ def pick_time(text, target_ver, default_year):
     tn = ver_norm(target_ver) if target_ver else None
     parsed = []
     for seg in split_time_segments(text):
-        if '时间未注明' in seg or seg.lstrip().startswith('未注明'):
+        # 整条以「时间未注明 / 未注明」开头 = 没写时间；句中补充说明（如「按日期起算，精确时间未注明」）仍按日期估算
+        if seg.lstrip().startswith(('时间未注明', '未注明')):
             continue
         dt, exact = parse_seg_datetime(seg, default_year)
         if not dt:
@@ -320,7 +321,13 @@ def pick_time(text, target_ver, default_year):
         matched = [x for x in parsed
                    if any(ver_norm(v) == tn for v in RE_VER_TOKEN.findall(x['seg']))]
         if matched:
-            return max(matched, key=lambda x: x['dt'])
+            # 同版本后续重提且未标版本（如「2026-12-08 重提」）也算，取更晚的那条
+            cand = list(matched)
+            for x in parsed:
+                if (x['label'] is None and x not in matched and '重提' in x['seg']
+                        and not RE_VER_TOKEN.search(x['seg'])):
+                    cand.append(x)
+            return max(cand, key=lambda x: x['dt'])
         unlabeled = [x for x in parsed if x['label'] is None]
         if unlabeled:
             return max(unlabeled, key=lambda x: x['dt'])
@@ -364,6 +371,8 @@ def build(meego_items, sheet, generated):
             'nextVersionMissing': False,
             'reviewHours': None,
             'reviewHoursExact': False,
+            'reviewAgeHours': None,
+            'reviewAgeExact': False,
         }
         packages.append(pkg)
 
@@ -421,6 +430,17 @@ def build(meego_items, sheet, generated):
                     if 0 <= hrs < 24 * 120:
                         p['reviewHours'] = round(hrs, 1)
                         p['reviewHoursExact'] = bool(s['exact'] and a['exact'])
+
+        # 目前已提审时长（小时）：提审中包，从当前提审版本的提审时间算到数据生成时间
+        if p['statusGroup'] == '提审中':
+            target = p['inReview'] or p['currentVersion']
+            if target:
+                s = pick_time(p['submitTime'], target, generated.year)
+                if s:
+                    hrs = (generated.replace(tzinfo=None) - s['dt']).total_seconds() / 3600
+                    if 0 <= hrs < 24 * 365:
+                        p['reviewAgeHours'] = round(hrs, 1)
+                        p['reviewAgeExact'] = bool(s['exact'])
 
     # Meego 先行：Meego 已流转到提审、但状态表未登记
     ahead_groups = collections.defaultdict(list)
