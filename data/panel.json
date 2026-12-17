@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-17 16:20",
-  "sheetRevision": 141,
+  "generatedAt": "2026-12-17 20:10",
+  "sheetRevision": 142,
   "sheetRows": 224,
-  "meegoTotal": 355,
+  "meegoTotal": 376,
   "meegoTerminated": 16,
   "meegoAhead": 0,
-  "unmatchedMeego": 48,
-  "matchedMeego": 307
+  "unmatchedMeego": 68,
+  "matchedMeego": 308
  },
  "packages": [
   {
@@ -458,7 +458,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 41.0,
+   "reviewAgeHours": 44.9,
    "reviewAgeExact": true
   },
   {
@@ -635,7 +635,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 375.0,
+   "reviewAgeHours": 378.8,
    "reviewAgeExact": true
   },
   {
@@ -1117,7 +1117,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 39.2,
+   "reviewAgeHours": 43.0,
    "reviewAgeExact": true
   },
   {
@@ -1176,7 +1176,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 400.9,
+   "reviewAgeHours": 404.7,
    "reviewAgeExact": true
   },
   {
@@ -1235,7 +1235,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 471.9,
+   "reviewAgeHours": 475.8,
    "reviewAgeExact": true
   },
   {
@@ -1559,7 +1559,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 468.4,
+   "reviewAgeHours": 472.3,
    "reviewAgeExact": true
   },
   {
@@ -1794,7 +1794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 47.2,
+   "reviewAgeHours": 51.1,
    "reviewAgeExact": true
   },
   {
@@ -1843,7 +1843,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 517.0,
+   "reviewAgeHours": 520.8,
    "reviewAgeExact": true
   },
   {
@@ -1941,7 +1941,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 47.6,
+   "reviewAgeHours": 51.4,
    "reviewAgeExact": true
   },
   {
@@ -1990,7 +1990,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 43.3,
+   "reviewAgeHours": 47.1,
    "reviewAgeExact": true
   },
   {
@@ -2235,7 +2235,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 14.6,
+   "reviewAgeHours": 18.4,
    "reviewAgeExact": true
   },
   {
@@ -2490,7 +2490,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 43.8,
+   "reviewAgeHours": 47.7,
    "reviewAgeExact": true
   },
   {
@@ -2801,9 +2801,9 @@
    "platform": "iOS",
    "name": "Sona - Night Stories",
    "row": 55,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.1.0",
    "inReview": "1.1.0",
    "currentVersion": "1.1.0",
    "versionFamily": "1.1",
@@ -2812,11 +2812,21 @@
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-11-26（1.0）",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1553；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1587；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5517；多包线晚会 12-14 21:08 李国伟「sona 1.1.0 已提审」；多包统计群 12-16 09:11 上包统计；Meego Features 7181183313（Sona 1.1）",
+   "approveTime": "2026-11-26（1.0）\n1.1.0：2026-12-17 19:01（Apple 过审邮件卡「Review of your Sona - Night Stories (iOS) submission is complete」，🍎 sonafwm Apple，19:01 进 Sona - Night Stories 群；群内 19:01-19:02 确认新版本可投放并复述 1.1.0 的 7 项更新）",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1553；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1587；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5517；多包线晚会 12-14 21:08 李国伟「sona 1.1.0 已提审」；多包统计群 12-16 09:11 上包统计；Meego Features 7181183313（Sona 1.1）；Apple 过审邮件卡（Sona - Night Stories 群 12-17 19:01）；Sona 群 12-17 19:01-19:02 确认 1.1.0 更新可投放；多包统计 12-17 11:34 提审时长提醒；Meego 7215769153（Sona 1.2，待开始，12-17）",
    "updated": "2026-12-17",
-   "note": "11-25 22:33 提审（Submission aca26360），11-26 03:17 过审，首发在架；收件 info@buid.beer；台账未收录；暂无 meego 群；已建子目录；2026-11-30 11:18 多包线晚会群报1.0已过审，历史11-26过审记录保留；未检出关联Apple邮件卡，时间取群消息。\n2026-12-14 21:05 需求提测&发版通知群通报 Sona 1.1.0 已提审（更新内容 7 条：新斗篷模式、金币/订阅、聊天/击穿/视频通话、列表划卡、UI 优化、好评与地理位置授权引导、filter 更改），当前提审版本更新为 1.1.0，在架版本保持 1.0。\n2026-12-17 群消息复核：1.1.0 提审 12-14 21:05（通知群）/21:08（晚会群）与表内一致，状态用语统一为「旧版在架／新版审核中」。",
+   "note": "11-25 22:33 提审（Submission aca26360），11-26 03:17 过审，首发在架；收件 info@buid.beer；台账未收录；暂无 meego 群；已建子目录；2026-11-30 11:18 多包线晚会群报1.0已过审，历史11-26过审记录保留；未检出关联Apple邮件卡，时间取群消息。\n2026-12-14 21:05 需求提测&发版通知群通报 Sona 1.1.0 已提审（更新内容 7 条：新斗篷模式、金币/订阅、聊天/击穿/视频通话、列表划卡、UI 优化、好评与地理位置授权引导、filter 更改），当前提审版本更新为 1.1.0，在架版本保持 1.0。\n2026-12-17 群消息复核：1.1.0 提审 12-14 21:05（通知群）/21:08（晚会群）与表内一致，状态用语统一为「旧版在架／新版审核中」。\n2026-12-17 19:01 Sona 1.1.0 过审：Sona 群收到 Apple 过审邮件卡「Review of your Sona - Night Stories (iOS) submission is complete」（🍎 sonafwm Apple，19:01 进群），19:01-19:02 群内确认「这个是能投放的吗？」并复述 1.1.0 的 7 项更新（新斗篷模式、金币/订阅、聊天/击穿/视频通话、列表划卡、UI 优化、好评与地理位置授权引导、filter 更改）；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。卡片内截图因客户端提示升级无法读取，版本按唯一在审版本 1.1.0 归属。",
    "meego": [
+    {
+     "id": 7215769153,
+     "name": "Sona 1.2",
+     "version": "1.2",
+     "status": "待开始1.2版本",
+     "stage": "待开始",
+     "stageGroup": "待开发",
+     "updated": "2026-12-17",
+     "ops": "杨广,谭淦荣,李双成,王刚"
+    },
     {
      "id": 7181183313,
      "name": "Sona 1.1",
@@ -2824,8 +2834,8 @@
      "status": "1.1版本已提审",
      "stage": "已提审",
      "stageGroup": "提审中",
-     "updated": "2026-12-14",
-     "ops": "周永国,游健新,马晨晨"
+     "updated": "2026-12-17",
+     "ops": "詹英铎,李国伟,马晨晨"
     },
     {
      "id": 7179894926,
@@ -2839,12 +2849,12 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "提审中",
+   "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 67.3,
-   "reviewAgeExact": true
+   "reviewHours": 69.9,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -4724,7 +4734,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 414.7,
+   "reviewAgeHours": 418.5,
    "reviewAgeExact": true
   },
   {
@@ -4930,7 +4940,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 44.6,
+   "reviewAgeHours": 48.4,
    "reviewAgeExact": true
   },
   {
@@ -5871,7 +5881,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 168.6,
+   "reviewAgeHours": 172.4,
    "reviewAgeExact": true
   },
   {
@@ -6802,7 +6812,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 40.8,
+   "reviewAgeHours": 44.6,
    "reviewAgeExact": true
   },
   {
@@ -7065,7 +7075,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 358.6,
+   "reviewAgeHours": 362.5,
    "reviewAgeExact": true
   },
   {
@@ -7104,7 +7114,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 232.3,
+   "reviewAgeHours": 236.2,
    "reviewAgeExact": false
   },
   {
@@ -7338,7 +7348,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 358.6,
+   "reviewAgeHours": 362.5,
    "reviewAgeExact": true
   },
   {
@@ -7377,7 +7387,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 24.4,
+   "reviewAgeHours": 28.2,
    "reviewAgeExact": true
   },
   {
@@ -7416,7 +7426,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 15.2,
+   "reviewAgeHours": 19.0,
    "reviewAgeExact": true
   },
   {
@@ -7455,7 +7465,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 19.8,
+   "reviewAgeHours": 23.6,
    "reviewAgeExact": true
   },
   {
@@ -7494,7 +7504,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 553.5,
+   "reviewAgeHours": 557.3,
    "reviewAgeExact": true
   },
   {
@@ -7611,7 +7621,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 41.8,
+   "reviewAgeHours": 45.6,
    "reviewAgeExact": true
   },
   {
@@ -7968,6 +7978,206 @@
  ],
  "meegoAhead": [],
  "meegoUnmatched": [
+  {
+   "id": 7215640530,
+   "name": "Kayla - somewhere new",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Kayla - somewhere new",
+   "key": "kayla"
+  },
+  {
+   "id": 7215677041,
+   "name": "Lisa - time well spent",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Lisa - time well spent",
+   "key": "lisa"
+  },
+  {
+   "id": 7215632542,
+   "name": "Isla - peace of mind",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Isla - peace of mind",
+   "key": "isla"
+  },
+  {
+   "id": 7215367180,
+   "name": "Heather - better days",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Heather - better days",
+   "key": "heather"
+  },
+  {
+   "id": 7215854004,
+   "name": "Harper - room to grow",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Harper - room to grow",
+   "key": "harper"
+  },
+  {
+   "id": 7215367178,
+   "name": "Hailey - space to breathe",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Hailey - space to breathe",
+   "key": "hailey"
+  },
+  {
+   "id": 7215322636,
+   "name": "Maren - fresh air",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Maren - fresh air",
+   "key": "maren"
+  },
+  {
+   "id": 7215563530,
+   "name": "Esther - second wind",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Esther - second wind",
+   "key": "esther"
+  },
+  {
+   "id": 7215602543,
+   "name": "Lana - wide open",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Lana - wide open",
+   "key": "lana"
+  },
+  {
+   "id": 7215620031,
+   "name": "Kyla Corner",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Kyla Corner",
+   "key": "kyla"
+  },
+  {
+   "id": 7215317629,
+   "name": "Elaine - small wonders",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Elaine - small wonders",
+   "key": "elaine"
+  },
+  {
+   "id": 7215759026,
+   "name": "Dawn - everyday place",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Dawn - everyday place",
+   "key": "dawn"
+  },
+  {
+   "id": 7215663025,
+   "name": "Julie - common ground",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Julie - common ground",
+   "key": "julie"
+  },
+  {
+   "id": 7215602032,
+   "name": "Jill Place",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Jill Place",
+   "key": "jill"
+  },
+  {
+   "id": 7215419132,
+   "name": "Chelsea - slow corner",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Chelsea - slow corner",
+   "key": "chelsea"
+  },
+  {
+   "id": 7215664042,
+   "name": "Celeste - open space",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Celeste - open space",
+   "key": "celeste"
+  },
+  {
+   "id": 7215356672,
+   "name": "Eve Connect",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Eve Connect",
+   "key": "eve"
+  },
+  {
+   "id": 7215584543,
+   "name": "Elsa - good company",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Elsa - good company",
+   "key": "elsa"
+  },
+  {
+   "id": 7215441150,
+   "name": "Amy Social",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Amy Social",
+   "key": "amy"
+  },
+  {
+   "id": 7215724019,
+   "name": "Addie - daily circle",
+   "status": "待开发",
+   "updated": "2026-12-17",
+   "ops": "杨广",
+   "version": "",
+   "base": "Addie - daily circle",
+   "key": "addie"
+  },
   {
    "id": 7214663440,
    "name": "NorthPost（安卓女包3号）",
