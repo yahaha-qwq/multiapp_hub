@@ -114,16 +114,28 @@ function resetFilters() {
   if (input) input.value = '';
 }
 
-/* ---------- 动作 ---------- */
-function applyNav(nav) {
-  if (nav.tab) state.tab = nav.tab;
-  if (nav.reset) resetFilters();
-  if (nav.status !== undefined) state.status = nav.status;
-  if (nav.version !== undefined) state.version = nav.version;
-  if (nav.shelfOnly !== undefined) state.shelfOnly = nav.shelfOnly;
-  if (nav.q !== undefined) { state.q = nav.q; $('search').value = nav.q; }
-  render();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+/* ---------- 卡片弹窗 ---------- */
+function openCardModal(key) {
+  if (!DATA) return;
+  const defs = cardDefs(computeStats());
+  const d = defs.find((x) => x.key === key);
+  if (!d) return;
+  $('modalTitle').textContent = `${d.title} · ${d.num}`;
+  $('modalMeta').textContent = d.sub || '';
+  const items = d.items || [];
+  $('modalBody').innerHTML = items.length
+    ? modalTable(items, d.extraCol, state.platform === 'all')
+    : '<div class="empty">当前范围内没有符合条件的包</div>';
+  lastFocus = document.activeElement;
+  $('modal').classList.remove('hidden');
+  document.body.classList.add('modal-open');
+  $('modalClose').focus();
+}
+let lastFocus = null;
+function closeModal() {
+  $('modal').classList.add('hidden');
+  document.body.classList.remove('modal-open');
+  if (lastFocus && lastFocus.focus) lastFocus.focus();
 }
 
 /* ---------- 头部 ---------- */
@@ -156,45 +168,69 @@ function renderHead() {
 
 /* ---------- 统计卡片 ---------- */
 function cardDefs(s) {
-  const todayTitle = `今日待提`;
+  const all = scopeAll();
+  const sheet = scopeSheet();
+  const ahead = scopeAhead();
+  const pendingList = all.filter((p) => p.currentStage === '测试中');
+  const byStatus = (g) => sheet.filter((p) => p.statusGroup === g);
+  const byStage = (g) => all.filter((p) => p.currentStage === g);
   return [
     {
-      title: '总包量', num: s.total, tone: 'dark',
+      key: 'total', title: '总包量', num: s.total, tone: 'dark',
       sub: `${platLabel()} 包${s.ahead ? ` · Meego 先行 ${s.ahead}` : ''}`,
-      nav: { tab: 'version', reset: true },
+      items: sheet,
     },
-    { title: '过审包', num: s.pass, tone: 'green', sub: `在架 ${s.passInShelf}`, nav: { tab: 'version', status: '已过审', version: 'all' } },
+    { key: 'pass', title: '过审包', num: s.pass, tone: 'green', sub: `在架 ${s.passInShelf}`, items: byStatus('已过审') },
     {
-      title: '提审包', num: s.review, tone: 'blue',
+      key: 'review', title: '提审包', num: s.review, tone: 'blue',
       sub: `台账 ${s.review} · Meego 先行 ${s.ahead}（状态表未登记）`,
-      nav: { tab: 'version', status: '提审中', version: 'all' },
+      items: byStatus('提审中').concat(ahead),
     },
     {
-      title: '拒审包', num: s.reject, tone: 'red',
+      key: 'reject', title: '拒审包', num: s.reject, tone: 'red',
       sub: `含旧版在架·新版被拒 ${s.rejectWithShelf}`,
-      nav: { tab: 'version', status: '已拒审', version: 'all' },
+      items: byStatus('已拒审'),
     },
     {
-      title: '有在架版本', num: s.shelf, tone: 'dark',
+      key: 'shelf', title: '有在架版本', num: s.shelf, tone: 'dark',
       sub: `过审 ${s.shelfPass} · 提审中 ${s.shelfReview} · 拒审 ${s.shelfReject}${s.shelfWithdrawn ? ` · 撤回 ${s.shelfWithdrawn}` : ''}`,
-      nav: { tab: 'version', status: 'all', version: 'all', shelfOnly: true },
+      items: sheet.filter((p) => p.hasInShelf),
     },
-    { title: '下架包', num: s.down, tone: 'gray', sub: '账号终止 / 暂停', nav: { tab: 'version', status: '下架/终止', version: 'all' } },
-    { title: '待开发', num: s.stageTodo, tone: 'orange', sub: '在研版本尚未动工（含 1.2 待开始）', nav: { tab: 'version', status: '待开发', version: 'all' } },
-    { title: '开发中', num: s.stageDoing, tone: 'orange', sub: 'Meego 阶段为开发中 / 已启动', nav: { tab: 'version', status: '开发中', version: 'all' } },
-    { title: '测试中', num: s.stageTesting, tone: 'orange', sub: 'Meego 阶段为测试中', nav: { tab: 'version', status: '测试中', version: 'all' } },
-    { title: '待建新版本', num: s.nextMissing, tone: 'purple', sub: '已过审，在架版本 +1 在 Meego 无建项', nav: { tab: 'pending' } },
+    { key: 'down', title: '下架包', num: s.down, tone: 'gray', sub: '账号终止 / 暂停', items: byStatus('下架/终止') },
+    { key: 'todo', title: '待开发', num: s.stageTodo, tone: 'orange', sub: '在研版本尚未动工（含 1.2 待开始）', items: byStage('待开发') },
+    { key: 'doing', title: '开发中', num: s.stageDoing, tone: 'orange', sub: 'Meego 阶段为开发中 / 已启动', items: byStage('开发中') },
+    { key: 'testing', title: '测试中', num: s.stageTesting, tone: 'orange', sub: 'Meego 阶段为测试中', items: byStage('测试中') },
     {
-      title: todayTitle, num: s.pendingTotal, tone: 'dark',
+      key: 'next', title: '待建新版本', num: s.nextMissing, tone: 'purple',
+      sub: '已过审，在架版本 +1 在 Meego 无建项',
+      items: sheet.filter((p) => p.nextVersionMissing),
+    },
+    {
+      key: 'today', title: '今日待提', num: s.pendingTotal, tone: 'dark',
       sub: `${META_TODAY} · 已提 ${s.pendingSubmittedToday} / 未提 ${s.pendingUnsubmitted}`,
-      nav: { tab: 'pending' },
+      items: pendingList,
+      extraCol: { label: '提审时间', render: (p) => p.submitTime || '—' },
     },
     {
-      title: '昨日实际提审', num: s.submittedYesterday, tone: 'dark',
+      key: 'yest', title: '昨日实际提审', num: s.submittedYesterday, tone: 'dark',
       sub: `${META_YESTERDAY} · 提审时间含该日期`,
-      nav: { tab: 'pending' },
+      items: sheet.filter((p) => (p.submitTime || '').includes(META_YESTERDAY)),
+      extraCol: { label: '提审时间', render: (p) => p.submitTime || '—' },
     },
   ];
+}
+
+function modalTable(items, extraCol, showPlat) {
+  const head = `<tr><th>包名</th><th>当前版本</th><th>当前状态</th>${extraCol ? `<th>${esc(extraCol.label)}</th>` : ''}<th>Meego 建项</th><th>备注</th></tr>`;
+  const body = items.map((p) => `<tr>
+      <td class="c-name">${nameCell(p, showPlat)}</td>
+      <td class="c-ver">${esc(p.currentVersion || '—')}</td>
+      <td>${statusPill(p)}</td>
+      ${extraCol ? `<td class="c-note">${noteCell(extraCol.render(p))}</td>` : ''}
+      <td class="c-meego">${meegoCell(p)}</td>
+      <td class="c-note">${noteCell(p.note)}</td>
+    </tr>`).join('');
+  return `<div class="table-wrap"><table class="pkg"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 
 function renderCards() {
@@ -205,12 +241,12 @@ function renderCards() {
   defs.forEach((d) => {
     const el = document.createElement('div');
     el.className = `card tone-${d.tone}`;
-    el.dataset.card = d.title;
+    el.dataset.card = d.key;
     el.innerHTML = `
       <div class="ctop"><span>${esc(d.title)}</span><button type="button" class="more">查看 ›</button></div>
       <div class="num">${esc(d.num)}</div>
       <div class="csub">${esc(d.sub)}</div>`;
-    el.addEventListener('click', () => applyNav(d.nav));
+    el.addEventListener('click', () => openCardModal(d.key));
     wrap.appendChild(el);
   });
 }
@@ -634,6 +670,11 @@ async function init() {
   }
   META_TODAY = (DATA.meta.generatedAt || '').slice(0, 10);
   META_YESTERDAY = META_TODAY ? shiftDate(META_TODAY, -1) : '';
+  $('modalClose').addEventListener('click', closeModal);
+  $('modal').addEventListener('mousedown', (e) => { if (e.target === $('modal')) closeModal(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !$('modal').classList.contains('hidden')) closeModal();
+  });
   render();
 }
 init();
