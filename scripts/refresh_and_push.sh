@@ -19,5 +19,5 @@ fi
 STAMP="$(date '+%Y-%m-%d %H:%M')"
 git add data/panel.json
 git commit -q -m "data: 刷新面板数据 ${STAMP}"
-git push -q https://github.com/yahaha-qwq/multiapp_hub.git main
+git push -q origin main
 echo "面板已更新并推送：${STAMP}"
