@@ -7,7 +7,6 @@ const STAGE_TONE = { '待开发': 'orange', '开发中': 'orange', '测试中': 
 const STATUS_CLASS = { '提审中': 'blue', '已拒审': 'red', '已过审': 'green', '已撤回': 'purple', '下架/终止': 'gray', '其他': 'gray' };
 const TABS = [
   { id: 'version', label: '分版本状态' },
-  { id: 'pending', label: '预计待提' },
   { id: 'terminated', label: 'Meego 终止需求池' },
   { id: 'board', label: '数据看板' },
   { id: 'coverage', label: '数据覆盖核对' },
@@ -15,8 +14,6 @@ const TABS = [
 const REPO_URL = 'https://github.com/yahaha-qwq/multiapp_hub';
 
 let DATA = null;
-let META_TODAY = ''; // 以 data.meta.generatedAt 的日期为「今天」，避免依赖浏览器时钟
-let META_YESTERDAY = '';
 
 const state = { platform: 'iOS', tab: 'version', status: 'all', version: 'all', q: '', shelfOnly: false };
 
@@ -25,12 +22,41 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const countBy = (arr, fn) => arr.filter(fn).length;
 
-function shiftDate(ymd, delta) {
-  const [y, m, d] = ymd.split('-').map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d + delta));
-  return dt.toISOString().slice(0, 10);
-}
 const fmtPct = (n, total) => total ? Math.round((n / total) * 1000) / 10 + '%' : '0%';
+const fmtHours = (h) => `${h.toFixed(1)}h`;
+
+// 提审 → 过审时长统计（基于当前在架版本；reviewHours 由 build_data.py 计算）
+function reviewStats(pkgs) {
+  const valid = pkgs.filter((p) => typeof p.reviewHours === 'number');
+  const exactN = countBy(valid, (p) => p.reviewHoursExact);
+  if (!valid.length) return { n: 0, exactN: 0, total: pkgs.length };
+  const arr = valid.map((p) => p.reviewHours).sort((a, b) => a - b);
+  const avg = arr.reduce((a, b) => a + b, 0) / arr.length;
+  const mid = arr.length % 2 ? arr[(arr.length - 1) / 2] : (arr[arr.length / 2 - 1] + arr[arr.length / 2]) / 2;
+  const buckets = { '≤24h': 0, '24–72h': 0, '72–168h': 0, '>168h': 0 };
+  arr.forEach((h) => {
+    if (h <= 24) buckets['≤24h'] += 1;
+    else if (h <= 72) buckets['24–72h'] += 1;
+    else if (h <= 168) buckets['72–168h'] += 1;
+    else buckets['>168h'] += 1;
+  });
+  return { n: arr.length, exactN, total: pkgs.length, avg, median: mid, min: arr[0], max: arr[arr.length - 1], buckets };
+}
+
+function reviewStatsHtml(st) {
+  if (!st.n) return '';
+  const b = Object.entries(st.buckets).map(([k, v]) => `${k}：${v}`).join(' · ');
+  return `<div class="rv-stats">
+    <div class="rv-grid">
+      <div class="rv-cell"><div class="sl">样本（可算时长）</div><div class="sn">${st.n}<span class="rv-of"> / ${st.total}</span></div><div class="ss">两端精确到分 ${st.exactN} 个</div></div>
+      <div class="rv-cell"><div class="sl">平均</div><div class="sn">${fmtHours(st.avg)}</div><div class="ss">中位 ${fmtHours(st.median)}</div></div>
+      <div class="rv-cell"><div class="sl">最短</div><div class="sn">${fmtHours(st.min)}</div><div class="ss">单包提审→过审</div></div>
+      <div class="rv-cell"><div class="sl">最长</div><div class="sn">${fmtHours(st.max)}</div><div class="ss">单包提审→过审</div></div>
+    </div>
+    <div class="rv-buckets">分布：${esc(b)}</div>
+    <div class="rv-note">按当前在架版本匹配提审/过审时间；带 <b>≈</b> 的为提审或过审日期只到天（按当日 00:00 估算）；时间缺失的包不计入样本。</div>
+  </div>`;
+}
 
 function allPkgs() { return DATA.packages.concat(DATA.meegoAhead || []); }
 function inPlatform(p) { return state.platform === 'all' || p.platform === state.platform; }
@@ -52,10 +78,6 @@ function computeStats() {
   const g = (grp) => countBy(sheet, (p) => p.statusGroup === grp);
   const st = (stage) => countBy(all, (p) => p.currentStage === stage);
   const shelf = sheet.filter((p) => p.hasInShelf);
-  const pendingList = all.filter((p) => p.currentStage === '测试中');
-  const pendingSubmittedToday = countBy(pendingList, (p) => (p.submitTime || '').includes(META_TODAY));
-  const submittedToday = countBy(sheet, (p) => (p.submitTime || '').includes(META_TODAY));
-  const submittedYesterday = countBy(sheet, (p) => (p.submitTime || '').includes(META_YESTERDAY));
   const nextMissing = countBy(sheet, (p) => p.nextVersionMissing);
   const s = (group, withShelf) => countBy(sheet, (p) => p.statusGroup === group && p.hasInShelf === withShelf);
 
@@ -78,11 +100,6 @@ function computeStats() {
     stageDoing: st('开发中'),
     stageTesting: st('测试中'),
     nextMissing,
-    pendingTotal: pendingList.length,
-    pendingSubmittedToday,
-    pendingUnsubmitted: pendingList.length - pendingSubmittedToday,
-    submittedToday,
-    submittedYesterday,
   };
 }
 
@@ -123,8 +140,9 @@ function openCardModal(key) {
   $('modalTitle').textContent = `${d.title} · ${d.num}`;
   $('modalMeta').textContent = d.sub || '';
   const items = d.items || [];
+  const statsHtml = d.key === 'pass' ? reviewStatsHtml(reviewStats(items)) : '';
   $('modalBody').innerHTML = items.length
-    ? modalTable(items, d.extraCol, state.platform === 'all')
+    ? statsHtml + modalTable(items, d.extraCol, state.platform === 'all')
     : '<div class="empty">当前范围内没有符合条件的包</div>';
   lastFocus = document.activeElement;
   $('modal').classList.remove('hidden');
@@ -171,16 +189,25 @@ function cardDefs(s) {
   const all = scopeAll();
   const sheet = scopeSheet();
   const ahead = scopeAhead();
-  const pendingList = all.filter((p) => p.currentStage === '测试中');
   const byStatus = (g) => sheet.filter((p) => p.statusGroup === g);
   const byStage = (g) => all.filter((p) => p.currentStage === g);
+  const passItems = byStatus('已过审');
+  const rv = reviewStats(passItems);
+  const passSub = `在架 ${s.passInShelf}` + (rv.n ? ` · 提审→过审 均 ${fmtHours(rv.avg)}（${rv.n} 个可算）` : '');
   return [
     {
       key: 'total', title: '总包量', num: s.total, tone: 'dark',
       sub: `${platLabel()} 包${s.ahead ? ` · Meego 先行 ${s.ahead}` : ''}`,
       items: sheet,
     },
-    { key: 'pass', title: '过审包', num: s.pass, tone: 'green', sub: `在架 ${s.passInShelf}`, items: byStatus('已过审') },
+    {
+      key: 'pass', title: '过审包', num: s.pass, tone: 'green', sub: passSub, items: passItems,
+      extraCol: {
+        label: '提审→过审',
+        render: (p) => typeof p.reviewHours === 'number'
+          ? (p.reviewHoursExact ? '' : '≈') + fmtHours(p.reviewHours) : '—',
+      },
+    },
     {
       key: 'review', title: '提审包', num: s.review, tone: 'blue',
       sub: `台账 ${s.review} · Meego 先行 ${s.ahead}（状态表未登记）`,
@@ -204,18 +231,6 @@ function cardDefs(s) {
       key: 'next', title: '待建新版本', num: s.nextMissing, tone: 'purple',
       sub: '已过审，在架版本 +1 在 Meego 无建项',
       items: sheet.filter((p) => p.nextVersionMissing),
-    },
-    {
-      key: 'today', title: '今日待提', num: s.pendingTotal, tone: 'dark',
-      sub: `${META_TODAY} · 已提 ${s.pendingSubmittedToday} / 未提 ${s.pendingUnsubmitted}`,
-      items: pendingList,
-      extraCol: { label: '提审时间', render: (p) => p.submitTime || '—' },
-    },
-    {
-      key: 'yest', title: '昨日实际提审', num: s.submittedYesterday, tone: 'dark',
-      sub: `${META_YESTERDAY} · 提审时间含该日期`,
-      items: sheet.filter((p) => (p.submitTime || '').includes(META_YESTERDAY)),
-      extraCol: { label: '提审时间', render: (p) => p.submitTime || '—' },
     },
   ];
 }
@@ -405,60 +420,7 @@ function renderVersion() {
   $('groups').innerHTML = html;
 }
 
-/* ---------- Tab 2：预计待提 ---------- */
-function renderPending() {
-  const all = scopeAll();
-  const sheet = scopeSheet();
-  const testing = all.filter((p) => p.currentStage === '测试中')
-    .sort((a, b) => (b.updated || '').localeCompare(a.updated || ''));
-  const missing = sheet.filter((p) => p.nextVersionMissing)
-    .sort((a, b) => (a.name || '').localeCompare(b.name || ''));
-  const s = computeStats();
-
-  const sum = `
-    <div class="sec">
-      <div class="sec-head"><span class="sec-title">今日 / 昨日</span><span class="sec-sub">以状态表「提审时间」字段中的日期计算</span></div>
-      <div class="sumgrid">
-        <div class="sumcell"><div class="sl">今日待提（测试中）</div><div class="sn">${s.pendingTotal}</div><div class="ss">${META_TODAY}</div></div>
-        <div class="sumcell"><div class="sl">其中今日已提</div><div class="sn">${s.pendingSubmittedToday}</div><div class="ss">提审时间含 ${META_TODAY}</div></div>
-        <div class="sumcell"><div class="sl">今日全量已提</div><div class="sn">${s.submittedToday}</div><div class="ss">${META_TODAY}</div></div>
-        <div class="sumcell"><div class="sl">昨日实际提审</div><div class="sn">${s.submittedYesterday}</div><div class="ss">${META_YESTERDAY}</div></div>
-      </div>
-    </div>`;
-
-  const testingSec = `
-    <div class="sec">
-      <div class="sec-head"><span class="sec-title">测试中 · 待提候选</span><span class="sec-sub">${testing.length} 个包 · Meego 阶段为「测试中 / 待测试」</span></div>
-      ${testing.length ? pkgTable(testing) : '<div class="empty">暂无处于测试中的包</div>'}
-    </div>`;
-
-  const missingRows = missing.map((p) => {
-    const nextVer = nextMinor(p.inShelf);
-    return `<tr>
-      <td class="c-name">${nameCell(p, state.platform === 'all')}</td>
-      <td class="c-ver">${esc(p.inShelf || '—')}</td>
-      <td class="c-ver">${esc(nextVer || '—')}</td>
-      <td>${statusPill(p)}</td>
-      <td class="c-meego">${meegoCell(p)}</td>
-      <td class="c-note">${noteCell(p.note)}</td>
-    </tr>`;
-  }).join('');
-  const missingSec = `
-    <div class="sec">
-      <div class="sec-head"><span class="sec-title">待建新版本</span><span class="sec-sub">${missing.length} 个包 · 已过审，在架版本 +1 在 Meego 无建项</span></div>
-      ${missing.length ? `<div class="table-wrap"><table class="pkg">
-        <thead><tr><th>包名</th><th>在架版本</th><th>下一个版本</th><th>当前状态</th><th>Meego 建项</th><th>备注</th></tr></thead>
-        <tbody>${missingRows}</tbody></table></div>` : '<div class="empty">暂无待建新版本的包</div>'}
-    </div>`;
-
-  $('viewPending').innerHTML = sum + testingSec + missingSec;
-}
-function nextMinor(v) {
-  const m = /^(\d+)\.(\d+)/.exec(v || '');
-  return m ? `${m[1]}.${Number(m[2]) + 1}` : '';
-}
-
-/* ---------- Tab 3：Meego 终止需求池 ---------- */
+/* ---------- Tab 2：Meego 终止需求池 ---------- */
 function renderTerminated() {
   const rows = DATA.meegoTerminated || [];
   const body = rows.map((x) => `<tr>
@@ -610,7 +572,7 @@ function renderCoverage() {
         <li>需求版本：取「当前提审版本」的主版本号（major.minor），无提审版本则取在架版本；都没有标「版本未标注」。</li>
         <li>待建新版本：状态为「在架／已过审」，且 Meego 中没有在架版本 minor+1 的工作项。</li>
         <li>Meego 先行：Meego 工作项已到提审阶段，但状态表里还没登记该包（按匹配键归组）。</li>
-        <li>今日/昨日待提与提审数：以「提审时间」字段中的日期（YYYY-MM-DD）是否命中为准；「今日」取数据生成日。</li>
+        <li>提审→过审时长：已过审包取「当前在架版本」，按版本号匹配「提审时间」「过审时间」字段中的日期时间，差值换算为小时（精确到 0.1 小时）；版本号匹配不到时用无版本标注的条目；含「时间未注明」或缺失则不计算，以 <span class="code">≈</span> 标记日期只到天的估算值。</li>
         <li>终止池：Meego 状态为「已结束 / 待评估」的工作项。</li>
       </ul>
     </div>
@@ -640,7 +602,7 @@ function renderFoot() {
     <div class="right">数据由 <span class="code">scripts/build_data.py</span> 生成 · <a href="${REPO_URL}" target="_blank" rel="noopener">GitHub 仓库</a></div>
     <div>唯一信源：《多包过审&amp;拒审状态表》（只读）+ Meego「社交业务线」→「Features」工作项。</div>
     <div>状态口径：当前状态以状态表为准，需求建项/阶段以 Meego 为准；Meego 先行 = Meego 已流转到提审但状态表未登记（不计入上方统计）。</div>
-    <div>平台筛选作用于全部视图与计数；「今日 / 昨日」以数据生成日（${esc(DATA.meta.generatedAt.slice(0, 10))}）为基准。</div>`;
+    <div>平台筛选作用于全部视图与计数。</div>`;
 }
 
 /* ---------- 主渲染 ---------- */
@@ -649,10 +611,9 @@ function render() {
   renderHead();
   renderCards();
   renderTabs();
-  const views = { version: 'viewVersion', pending: 'viewPending', terminated: 'viewTerminated', board: 'viewBoard', coverage: 'viewCoverage' };
+  const views = { version: 'viewVersion', terminated: 'viewTerminated', board: 'viewBoard', coverage: 'viewCoverage' };
   Object.entries(views).forEach(([tab, id]) => { $(id).classList.toggle('hidden', state.tab !== tab); });
   if (state.tab === 'version') renderVersion();
-  else if (state.tab === 'pending') renderPending();
   else if (state.tab === 'terminated') renderTerminated();
   else if (state.tab === 'board') renderBoard();
   else if (state.tab === 'coverage') renderCoverage();
@@ -668,8 +629,6 @@ async function init() {
     document.getElementById('cards').innerHTML = `<div class="empty" style="grid-column:1/-1">数据加载失败：${esc(err.message)}<br>请先在仓库根目录运行 <span class="code">python3 scripts/build_data.py</span> 生成 data/panel.json</div>`;
     return;
   }
-  META_TODAY = (DATA.meta.generatedAt || '').slice(0, 10);
-  META_YESTERDAY = META_TODAY ? shiftDate(META_TODAY, -1) : '';
   $('modalClose').addEventListener('click', closeModal);
   $('modal').addEventListener('mousedown', (e) => { if (e.target === $('modal')) closeModal(); });
   document.addEventListener('keydown', (e) => {

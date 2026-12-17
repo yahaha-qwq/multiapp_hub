@@ -229,6 +229,105 @@ def ver_tuple(v):
         return (0,)
 
 
+# ------------------------------------------------- 提审→过审时长解析
+# submitTime / approveTime 是自由文本，一个版本一条记录，例如：
+#   '2026-11-02 11:15（1.0，Features群报已提交审核）'
+#   '2026-11-10（1.0）/ 11-18（1.2.1，构建 6）'
+#   '1.1.2：2026-12-12 19:39（Apple 过审卡...；Submitted Dec 11 06:xx PST）'
+# 解析思路：按顶层分隔符切条 → 每条取第一个时间 → 优先取「条目里出现当前在架版本」
+# 或「没有版本标注」的条目，取时间最晚的一条。解析不出就返回 None（不进统计）。
+RE_DT_FULL = re.compile(r'(\d{4})-(\d{1,2})-(\d{1,2})[ T](\d{1,2}):(\d{2})')
+RE_DT_YMD = re.compile(r'(\d{4})-(\d{1,2})-(\d{1,2})')
+RE_DT_MD = re.compile(r'(?<!\d)(\d{1,2})-(\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?')
+RE_VER_TOKEN = re.compile(r'\d+\.\d+(?:\.\d+)?')
+RE_LABEL_PREFIX = re.compile(r'^\s*(\d+\.\d+(?:\.\d+)?)\s*[：:]')
+RE_LABEL_PAREN = re.compile(r'[（(]\s*(\d+\.\d+(?:\.\d+)?)(?=[，,）)\s])')
+
+
+def ver_norm(v):
+    parts = tuple(int(x) for x in (v or '').split('.'))
+    while len(parts) > 1 and parts[-1] == 0:
+        parts = parts[:-1]
+    return parts
+
+
+def split_time_segments(text):
+    """按顶层换行/分号/斜杠切条；括号内（说明文字里）的不切。"""
+    out, buf, depth = [], [], 0
+    for ch in text or '':
+        if ch in '（(「【':
+            depth += 1
+        elif ch in '）)」】':
+            depth = max(0, depth - 1)
+        if depth == 0 and ch in '\n;；/':
+            seg = ''.join(buf).strip()
+            if seg:
+                out.append(seg)
+            buf = []
+            continue
+        buf.append(ch)
+    seg = ''.join(buf).strip()
+    if seg:
+        out.append(seg)
+    return out
+
+
+def parse_seg_datetime(seg, default_year):
+    m = RE_DT_FULL.search(seg)
+    if m:
+        y, mo, da, h, mi = map(int, m.groups())
+        return datetime.datetime(y, mo, da, h, mi), True
+    m = RE_DT_YMD.search(seg)
+    if m:
+        y, mo, da = map(int, m.groups())
+        try:
+            return datetime.datetime(y, mo, da), False
+        except ValueError:
+            return None, False
+    m = RE_DT_MD.search(seg)
+    if m:
+        mo, da = int(m.group(1)), int(m.group(2))
+        h = int(m.group(3)) if m.group(3) else 0
+        mi = int(m.group(4)) if m.group(4) else 0
+        try:
+            return datetime.datetime(default_year, mo, da, h, mi), bool(m.group(3))
+        except ValueError:
+            return None, False
+    return None, False
+
+
+def seg_label_version(seg):
+    m = RE_LABEL_PREFIX.match(seg) or RE_LABEL_PAREN.search(seg)
+    return m.group(1) if m else ''
+
+
+def pick_time(text, target_ver, default_year):
+    """从自由文本里挑出目标版本的时间，返回 {'dt','exact','seg'} 或 None。"""
+    tn = ver_norm(target_ver) if target_ver else None
+    parsed = []
+    for seg in split_time_segments(text):
+        if '时间未注明' in seg or seg.lstrip().startswith('未注明'):
+            continue
+        dt, exact = parse_seg_datetime(seg, default_year)
+        if not dt:
+            continue
+        label = seg_label_version(seg)
+        parsed.append({'dt': dt, 'exact': exact, 'seg': seg,
+                       'label': ver_norm(label) if label else None})
+    if not parsed:
+        return None
+    if tn:
+        matched = [x for x in parsed
+                   if any(ver_norm(v) == tn for v in RE_VER_TOKEN.findall(x['seg']))]
+        if matched:
+            return max(matched, key=lambda x: x['dt'])
+        unlabeled = [x for x in parsed if x['label'] is None]
+        if unlabeled:
+            return max(unlabeled, key=lambda x: x['dt'])
+        return None
+    return max(parsed, key=lambda x: x['dt'])
+
+
 def build(meego_items, sheet, generated):
     values = sheet['values']
     packages = []
@@ -263,6 +362,8 @@ def build(meego_items, sheet, generated):
             'meegoAhead': False,
             'currentStage': '',
             'nextVersionMissing': False,
+            'reviewHours': None,
+            'reviewHoursExact': False,
         }
         packages.append(pkg)
 
@@ -308,6 +409,18 @@ def build(meego_items, sheet, generated):
                           for mv in p['meego'])
                 if not has:
                     p['nextVersionMissing'] = True
+
+        # 提审 → 过审时长（小时）：取当前在架版本；缺提审/过审时间的一方则不计算
+        if p['statusGroup'] == '已过审':
+            target = p['inShelf'] or p['inReview']
+            if target:
+                s = pick_time(p['submitTime'], target, generated.year)
+                a = pick_time(p['approveTime'], target, generated.year)
+                if s and a:
+                    hrs = (a['dt'] - s['dt']).total_seconds() / 3600
+                    if 0 <= hrs < 24 * 120:
+                        p['reviewHours'] = round(hrs, 1)
+                        p['reviewHoursExact'] = bool(s['exact'] and a['exact'])
 
     # Meego 先行：Meego 已流转到提审、但状态表未登记
     ahead_groups = collections.defaultdict(list)

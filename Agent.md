@@ -47,7 +47,7 @@ python3 scripts/build_data.py          # 重新生成 data/panel.json
 - Meego 阶段：待开发（含待评估/设计中/待开始）、开发中、测试中、提审中（含等待审核中/已提审/已过审）、已结束
 - 待建新版本：已过审 + 在架版本 minor+1 在 Meego 无建项
 - Meego 先行：Meego 已到提审但状态表未登记（单独列表，不计入状态表统计）
-- 今日/昨日：以「提审时间」字段日期是否命中为准，「今日」取 `meta.generatedAt` 的日期
+- 提审→过审时长：已过审包取当前在架版本，在「提审时间」「过审时间」自由文本里按顶层分隔切条、按版本号（1.0 == 1.0.0）或未标版本条目匹配，取时间差小时数（1 位小数）写入 `reviewHours` / `reviewHoursExact`；「时间未注明」或缺失则 `null` 不进统计
 
 ## 约定
 
@@ -70,7 +70,7 @@ python3 scripts/build_data.py          # 重新生成 data/panel.json
 - 一次 commit 只做一件事；`data/panel.json` 更新可单独一个 `data:` commit
 - 不 `git push`、不 `git rebase`、不 `git reset --hard`、不强制推送，除非用户明确要求
 - commit 前确认 `git status` 无密钥/凭据/无关文件
-- 当前仓库远端：`git@github.com:yahaha-qwq/multiapp_hub.git`（分支 `main`），SSH key 用 `~/.ssh/id_ed25519_presence`
+- 当前仓库远端：`https://github.com/yahaha-qwq/multiapp_hub.git`（分支 `main`），凭据走 macOS 钥匙串 `git credential-osxkeychain`
 
 ## 禁止事项
 

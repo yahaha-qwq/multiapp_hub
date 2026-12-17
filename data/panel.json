@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-17 14:31",
+  "generatedAt": "2026-12-17 15:50",
   "sheetRevision": 141,
   "sheetRows": 224,
   "meegoTotal": 353,
@@ -43,7 +43,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -78,7 +80,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -133,7 +137,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -178,7 +184,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -243,7 +251,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -288,7 +298,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -323,7 +335,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -358,7 +372,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -423,7 +439,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -468,7 +486,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -533,7 +553,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "测试中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -588,7 +610,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -643,7 +667,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -698,7 +724,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -753,7 +781,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -818,7 +848,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 168.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -873,7 +905,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 84.8,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -918,7 +952,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -973,7 +1009,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 152.7,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -1038,7 +1076,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1093,7 +1133,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1148,7 +1190,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1203,7 +1247,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1258,7 +1304,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1313,7 +1361,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 74.0,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1368,7 +1418,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1413,7 +1465,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 437.2,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1448,7 +1502,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1483,7 +1539,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1528,7 +1586,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1563,7 +1623,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1598,7 +1660,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1663,7 +1727,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1708,7 +1774,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1753,7 +1821,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 8.5,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1798,7 +1868,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1843,7 +1915,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1888,7 +1962,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.8,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1933,7 +2009,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.8,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -1978,7 +2056,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2023,7 +2103,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2068,7 +2150,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2123,7 +2207,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2168,7 +2254,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2213,7 +2301,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2258,7 +2348,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2303,7 +2395,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2348,7 +2442,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2403,7 +2499,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 70.8,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -2448,7 +2546,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 0.6,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2493,7 +2593,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 0.6,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2538,7 +2640,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 1.6,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2583,7 +2687,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 1.5,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2628,7 +2734,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2673,7 +2781,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2718,7 +2828,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2783,7 +2895,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2807,7 +2921,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2831,7 +2947,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2855,7 +2973,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2879,7 +2999,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2903,7 +3025,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2948,7 +3072,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -2972,7 +3098,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3027,7 +3155,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3051,7 +3181,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3075,7 +3207,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3099,7 +3233,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3123,7 +3259,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3147,7 +3285,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3182,7 +3322,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3206,7 +3348,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3230,7 +3374,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3265,7 +3411,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3300,7 +3448,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3335,7 +3485,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3390,7 +3542,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -3435,7 +3589,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 82.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "Android",
@@ -3480,7 +3636,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3525,7 +3683,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3549,7 +3709,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3604,7 +3766,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3639,7 +3803,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3663,7 +3829,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3698,7 +3866,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3722,7 +3892,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3807,7 +3979,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3862,7 +4036,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -3927,7 +4103,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -4022,7 +4200,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -4067,7 +4247,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "Android",
@@ -4112,7 +4294,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4157,7 +4341,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 51.6,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4212,7 +4398,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 46.5,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4257,7 +4445,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4302,7 +4492,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4337,7 +4529,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4382,7 +4576,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 276.8,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4437,7 +4633,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 121.6,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4482,7 +4680,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4527,7 +4727,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4572,7 +4774,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 13.9,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4617,7 +4821,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4662,7 +4868,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 29.9,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4707,7 +4915,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -4752,7 +4962,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 14.6,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4797,7 +5009,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 6.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4842,7 +5056,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 7.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4887,7 +5103,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "测试中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 7.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4932,7 +5150,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 14.5,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -4977,7 +5197,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 14.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5032,7 +5254,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5077,7 +5301,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5122,7 +5348,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5167,7 +5395,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5212,7 +5442,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5257,7 +5489,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 13.6,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5302,7 +5536,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 6.5,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5347,7 +5583,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5392,7 +5630,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5437,7 +5677,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 13.6,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5482,7 +5724,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5527,7 +5771,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 3.3,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5572,7 +5818,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5617,7 +5865,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 6.5,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5662,7 +5912,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.7,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5707,7 +5959,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 3.1,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5752,7 +6006,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5797,7 +6053,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -5842,7 +6100,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 1.9,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5887,7 +6147,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 1.9,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5932,7 +6194,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 13.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -5977,7 +6241,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6022,7 +6288,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6067,7 +6335,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 30.1,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6112,7 +6382,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 29.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6157,7 +6429,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 14.3,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6202,7 +6476,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 28.1,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6247,7 +6523,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6292,7 +6570,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 7.8,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6337,7 +6617,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.8,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6382,7 +6664,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 8.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6406,7 +6690,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": 12.7,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6451,7 +6737,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 5.6,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -6486,7 +6774,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6521,7 +6811,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6556,7 +6848,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6591,7 +6885,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6626,7 +6922,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6661,7 +6959,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6696,7 +6996,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6731,7 +7033,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6766,7 +7070,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6801,7 +7107,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6836,7 +7144,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6871,7 +7181,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6906,7 +7218,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6941,7 +7255,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -6976,7 +7292,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -7011,7 +7329,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false
   },
   {
    "platform": "iOS",
@@ -7056,7 +7376,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 518.1,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -7101,7 +7423,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 15.7,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -7125,7 +7449,9 @@
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": 9.0,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -7160,7 +7486,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "开发中",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": 64.7,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -7205,7 +7533,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "待开发",
-   "nextVersionMissing": false
+   "nextVersionMissing": false,
+   "reviewHours": 16.5,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -7240,7 +7570,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": 26.2,
+   "reviewHoursExact": true
   },
   {
    "platform": "iOS",
@@ -7275,7 +7607,9 @@
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": true
+   "nextVersionMissing": true,
+   "reviewHours": 28.5,
+   "reviewHoursExact": true
   }
  ],
  "meegoAhead": [],
@@ -7363,9 +7697,9 @@
   {
    "id": 7206159990,
    "name": "Jocelyn",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,金兵",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,金兵",
    "version": "",
    "base": "Jocelyn",
    "key": "jocelyn"
@@ -7373,9 +7707,9 @@
   {
    "id": 7205689938,
    "name": "Jenna",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,宋进锋",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,宋进锋",
    "version": "",
    "base": "Jenna",
    "key": "jenna"
@@ -7393,9 +7727,9 @@
   {
    "id": 7205908105,
    "name": "Irene",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "郑佳瑶,熊雨欣,崔坤钰,张毅,张琪,景壮壮",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,景壮壮",
    "version": "",
    "base": "Irene",
    "key": "irene"
@@ -7403,9 +7737,9 @@
   {
    "id": 7206021967,
    "name": "Hope",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,李国伟",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,李国伟",
    "version": "",
    "base": "Hope",
    "key": "hope"
@@ -7413,9 +7747,9 @@
   {
    "id": 7205857872,
    "name": "Heidi",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,李国伟",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,李国伟",
    "version": "",
    "base": "Heidi",
    "key": "heidi"
@@ -7443,9 +7777,9 @@
   {
    "id": 7205839194,
    "name": "Dana",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,张琪,崔坤钰,张毅,金兵",
+   "ops": "李梓萌,张琪,崔坤钰,张毅,金兵",
    "version": "",
    "base": "Dana",
    "key": "dana"
@@ -7453,9 +7787,9 @@
   {
    "id": 7205772415,
    "name": "Daisy",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,鲁亚龙",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,鲁亚龙",
    "version": "",
    "base": "Daisy",
    "key": "daisy"
@@ -7463,9 +7797,9 @@
   {
    "id": 7205891204,
    "name": "Cara",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,郁旭辉",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,郁旭辉",
    "version": "",
    "base": "Cara",
    "key": "cara"
@@ -7473,9 +7807,9 @@
   {
    "id": 7205939294,
    "name": "Camila",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,李双成",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,李双成",
    "version": "",
    "base": "Camila",
    "key": "camila"
@@ -7483,9 +7817,9 @@
   {
    "id": 7205978066,
    "name": "Brooke",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,宋进锋",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,宋进锋",
    "version": "",
    "base": "Brooke",
    "key": "brooke"
@@ -7515,7 +7849,7 @@
    "name": "Avery",
    "status": "开发中",
    "updated": "2026-12-17",
-   "ops": "左永杰,张琪,崔坤钰,张毅,景壮壮",
+   "ops": "熊雨欣,郑佳瑶,张琪,崔坤钰,张毅,景壮壮",
    "version": "",
    "base": "Avery",
    "key": "avery"
@@ -7525,7 +7859,7 @@
    "name": "Ashley",
    "status": "开发中",
    "updated": "2026-12-17",
-   "ops": "左永杰,张琪,张毅,崔坤钰,曹博",
+   "ops": "熊雨欣,郑佳瑶,张琪,张毅,崔坤钰,曹博",
    "version": "",
    "base": "Ashley",
    "key": "ashley"
@@ -7535,7 +7869,7 @@
    "name": "Solar",
    "status": "开发中",
    "updated": "2026-12-17",
-   "ops": "左永杰,崔坤钰,张毅,张琪,曹博",
+   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,曹博",
    "version": "",
    "base": "Solar",
    "key": "solar"
@@ -7574,8 +7908,8 @@
    "id": 7180703536,
    "name": "Anna【原名Aella】",
    "status": "邮箱转发配置",
-   "updated": "2026-12-10",
-   "ops": "张琪,崔坤钰,张毅,刘亚奇",
+   "updated": "2026-12-17",
+   "ops": "张琪,崔坤钰,张毅,金兵",
    "version": "",
    "base": "Anna【原名Aella】",
    "key": "anna"

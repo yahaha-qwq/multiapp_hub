@@ -201,9 +201,21 @@ body.modal-open { overflow: hidden; }
 .modal-body table.pkg td:first-child, .modal-body table.pkg th:first-child { padding-left: 20px; }
 .modal-body table.pkg td:last-child, .modal-body table.pkg th:last-child { padding-right: 20px; }
 
+/* 过审包弹窗：提审→过审时长统计 */
+.rv-stats { padding: 14px 20px 12px; border-bottom: 1px solid var(--line-soft); }
+.rv-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.rv-cell { background: #f8fafc; border: 1px solid var(--line-soft); border-radius: 10px; padding: 10px 12px; }
+.rv-cell .sl { color: var(--muted); font-size: 12px; }
+.rv-cell .sn { font-size: 20px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.rv-cell .rv-of { font-size: 13px; font-weight: 400; color: var(--muted); }
+.rv-cell .ss { color: #94a3b8; font-size: 11.5px; }
+.rv-buckets { margin-top: 8px; color: #475569; font-size: 12.5px; }
+.rv-note { margin-top: 4px; color: #94a3b8; font-size: 11.5px; line-height: 1.6; }
+
 @media (max-width: 680px) {
   .modal-backdrop { padding: 10px; }
   .modal { max-height: 90vh; }
+  .rv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* ---------- footer ---------- */
