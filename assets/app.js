@@ -23,7 +23,31 @@ const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&':
 const countBy = (arr, fn) => arr.filter(fn).length;
 
 const fmtPct = (n, total) => total ? Math.round((n / total) * 1000) / 10 + '%' : '0%';
-const fmtHours = (h) => `${h.toFixed(1)}h`;
+const trimNum = (n) => String(Number(n.toFixed(1)));
+// 时长展示：X 天 X 小时（总 X 小时）
+const fmtDur = (h) => {
+  const d = Math.floor(h / 24);
+  const rem = h - d * 24;
+  return `${d} 天 ${trimNum(rem)} 小时（总 ${trimNum(h)} 小时）`;
+};
+// 版本号展示归一：1.0.0 → 1.0、1.1.0 → 1.1；保留两位（1.0 不变）
+function normVer(v) {
+  if (!v) return '';
+  const parts = String(v).split('.').map(Number);
+  if (!parts.length || parts.some((x) => Number.isNaN(x))) return '';
+  while (parts.length > 2 && parts[parts.length - 1] === 0) parts.pop();
+  return parts.join('.');
+}
+function verCmp(a, b) {
+  if (a === '版本未标注') return 1;
+  if (b === '版本未标注') return -1;
+  const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i += 1) {
+    const d = (pa[i] || 0) - (pb[i] || 0);
+    if (d) return d;
+  }
+  return 0;
+}
 
 // 时长统计（reviewHours = 提审→过审；reviewAgeHours = 已提审时长，均由 build_data.py 计算）
 function durationStats(pkgs, hoursKey, exactKey) {
@@ -40,7 +64,12 @@ function durationStats(pkgs, hoursKey, exactKey) {
     else if (h <= 168) buckets['72–168h'] += 1;
     else buckets['>168h'] += 1;
   });
-  return { n: arr.length, exactN, total: pkgs.length, avg, median: mid, min: arr[0], max: arr[arr.length - 1], buckets };
+  const byH = valid.slice().sort((a, b) => a[hoursKey] - b[hoursKey]);
+  return {
+    n: arr.length, exactN, total: pkgs.length, avg, median: mid,
+    min: arr[0], max: arr[arr.length - 1],
+    minName: byH[0].name, maxName: byH[byH.length - 1].name, buckets,
+  };
 }
 
 function statsHtml(st, kind) {
@@ -55,12 +84,51 @@ function statsHtml(st, kind) {
   return `<div class="rv-stats">
     <div class="rv-grid">
       <div class="rv-cell"><div class="sl">样本（可算时长）</div><div class="sn">${st.n}<span class="rv-of"> / ${st.total}</span></div><div class="ss">${exactLabel}</div></div>
-      <div class="rv-cell"><div class="sl">平均</div><div class="sn">${fmtHours(st.avg)}</div><div class="ss">中位 ${fmtHours(st.median)}</div></div>
-      <div class="rv-cell"><div class="sl">最短</div><div class="sn">${fmtHours(st.min)}</div><div class="ss">${unitLabel}</div></div>
-      <div class="rv-cell"><div class="sl">最长</div><div class="sn">${fmtHours(st.max)}</div><div class="ss">${unitLabel}</div></div>
+      <div class="rv-cell"><div class="sl">平均</div><div class="sn">${fmtDur(st.avg)}</div><div class="ss">中位 ${fmtDur(st.median)}</div></div>
+      <div class="rv-cell"><div class="sl">最短</div><div class="sn">${fmtDur(st.min)}</div><div class="ss">${unitLabel} · 包：<b>${esc(st.minName)}</b></div></div>
+      <div class="rv-cell"><div class="sl">最长</div><div class="sn">${fmtDur(st.max)}</div><div class="ss">${unitLabel} · 包：<b>${esc(st.maxName)}</b></div></div>
     </div>
     <div class="rv-buckets">分布：${esc(b)}</div>
     <div class="rv-note">${note}</div>
+  </div>`;
+}
+
+// 按当前在架版本分组，汇总已过审包的提审→过审时长
+function versionDurGroups(passItems) {
+  const map = new Map();
+  passItems.forEach((p) => {
+    const v = normVer(p.inShelf || p.inReview) || '版本未标注';
+    if (!map.has(v)) map.set(v, []);
+    map.get(v).push(p);
+  });
+  return Array.from(map.keys()).sort(verCmp).map((v) => {
+    const items = map.get(v);
+    return { version: v, items, st: durationStats(items, 'reviewHours', 'reviewHoursExact') };
+  });
+}
+
+function versionDurTable(passItems) {
+  const rows = versionDurGroups(passItems);
+  const body = rows.map(({ version, st }) => {
+    if (!st.n) {
+      return `<tr><td class="c-ver"><strong>${esc(version)}</strong></td><td class="c-ver">0 / ${st.total}</td>` +
+        '<td class="c-note">—</td><td class="c-note">—</td><td class="c-note">—</td><td class="c-note">—</td></tr>';
+    }
+    return `<tr>
+      <td class="c-ver"><strong>${esc(version)}</strong></td>
+      <td class="c-ver">${st.n} / ${st.total}</td>
+      <td class="c-dur">${fmtDur(st.avg)}</td>
+      <td class="c-dur">${fmtDur(st.median)}</td>
+      <td class="c-dur"><div>${fmtDur(st.min)}</div><div class="vd-name">最短 · ${esc(st.minName)}</div></td>
+      <td class="c-dur"><div>${fmtDur(st.max)}</div><div class="vd-name">最长 · ${esc(st.maxName)}</div></td>
+    </tr>`;
+  }).join('');
+  return `<div class="sec vd-sec">
+    <div class="sec-head"><span class="sec-title">按在架版本汇总</span>
+      <span class="sec-sub">已过审包的提审→过审时长 · ${rows.length} 个版本（1.0.0 归入 1.0）</span></div>
+    <div class="table-wrap"><table class="pkg vd-table">
+      <thead><tr><th>版本</th><th>样本</th><th>平均</th><th>中位</th><th>最短（包名）</th><th>最长（包名）</th></tr></thead>
+      <tbody>${body}</tbody></table></div>
   </div>`;
 }
 
@@ -146,12 +214,20 @@ function openCardModal(key) {
   $('modalTitle').textContent = `${d.title} · ${d.num}`;
   $('modalMeta').textContent = d.sub || '';
   const items = d.items || [];
-  let stats = '';
-  if (d.key === 'pass') stats = statsHtml(durationStats(items, 'reviewHours', 'reviewHoursExact'), 'pass');
-  else if (d.key === 'review') stats = statsHtml(durationStats(items, 'reviewAgeHours', 'reviewAgeExact'), 'review');
-  $('modalBody').innerHTML = items.length
-    ? stats + modalTable(items, d.extraCol, state.platform === 'all')
-    : '<div class="empty">当前范围内没有符合条件的包</div>';
+  let body = '';
+  if (d.key === 'pass') {
+    body = statsHtml(durationStats(items, 'reviewHours', 'reviewHoursExact'), 'pass') +
+      modalTable(items, d.extraCol, state.platform === 'all');
+  } else if (d.key === 'review') {
+    body = statsHtml(durationStats(items, 'reviewAgeHours', 'reviewAgeExact'), 'review') +
+      modalTable(items, d.extraCol, state.platform === 'all');
+  } else if (d.key === 'verDur') {
+    body = statsHtml(durationStats(items, 'reviewHours', 'reviewHoursExact'), 'pass') +
+      versionDurTable(items);
+  } else {
+    body = modalTable(items, d.extraCol, state.platform === 'all');
+  }
+  $('modalBody').innerHTML = items.length ? body : '<div class="empty">当前范围内没有符合条件的包</div>';
   lastFocus = document.activeElement;
   $('modal').classList.remove('hidden');
   document.body.classList.add('modal-open');
@@ -201,11 +277,13 @@ function cardDefs(s) {
   const byStage = (g) => all.filter((p) => p.currentStage === g);
   const passItems = byStatus('已过审');
   const rv = durationStats(passItems, 'reviewHours', 'reviewHoursExact');
-  const passSub = `在架 ${s.passInShelf}` + (rv.n ? ` · 提审→过审 均 ${fmtHours(rv.avg)}（${rv.n} 个可算）` : '');
+  const passSub = `在架 ${s.passInShelf}` + (rv.n ? ` · 提审→过审 均 ${fmtDur(rv.avg)} · ${rv.n}/${passItems.length} 可算` : '');
   const reviewItems = byStatus('提审中').concat(ahead);
   const ra = durationStats(reviewItems, 'reviewAgeHours', 'reviewAgeExact');
   const reviewSub = `台账 ${s.review} · Meego 先行 ${s.ahead}` +
-    (ra.n ? ` · 已提审均 ${fmtHours(ra.avg)}（${ra.n} 个可算）` : '（状态表未登记）');
+    (ra.n ? ` · 已提审均 ${fmtDur(ra.avg)} · ${ra.n}/${reviewItems.length} 可算` : '（状态表未登记）');
+  const verRows = versionDurGroups(passItems);
+  const verActive = verRows.filter((r) => r.st.n).length;
   return [
     {
       key: 'total', title: '总包量', num: s.total, tone: 'dark',
@@ -217,7 +295,7 @@ function cardDefs(s) {
       extraCol: {
         label: '提审→过审',
         render: (p) => typeof p.reviewHours === 'number'
-          ? (p.reviewHoursExact ? '' : '≈') + fmtHours(p.reviewHours) : '—',
+          ? (p.reviewHoursExact ? '' : '≈') + fmtDur(p.reviewHours) : '—',
       },
     },
     {
@@ -225,8 +303,12 @@ function cardDefs(s) {
       extraCol: {
         label: '已提审时长',
         render: (p) => typeof p.reviewAgeHours === 'number'
-          ? (p.reviewAgeExact ? '' : '≈') + fmtHours(p.reviewAgeHours) : '—',
+          ? (p.reviewAgeExact ? '' : '≈') + fmtDur(p.reviewAgeHours) : '—',
       },
+    },
+    {
+      key: 'verDur', title: '提审时长·版本汇总', num: rv.n, tone: 'green', items: passItems,
+      sub: rv.n ? `按在架版本 ${verActive} 组 · 均 ${fmtDur(rv.avg)}` : '暂无可算样本（提审时间缺失）',
     },
     {
       key: 'reject', title: '拒审包', num: s.reject, tone: 'red',
@@ -589,6 +671,7 @@ function renderCoverage() {
         <li>Meego 先行：Meego 工作项已到提审阶段，但状态表里还没登记该包（按匹配键归组）。</li>
         <li>提审→过审时长：已过审包取「当前在架版本」，按版本号匹配「提审时间」「过审时间」字段中的日期时间，差值换算为小时（精确到 0.1 小时）；版本号匹配不到时用无版本标注的条目；含「时间未注明」或缺失则不计算，以 <span class="code">≈</span> 标记日期只到天的估算值。</li>
         <li>已提审时长（提审中包）：取「当前提审版本」的提审时间，算到数据生成时间（meta.generatedAt）；同版本后续重提取最新重提时间；缺失/未注明不计算，日期级估算标 <span class="code">≈</span>。</li>
+        <li>提审时长·版本汇总：按已过审包的当前在架版本（去除尾部 .0，如 1.0.0 归入 1.0）分组，统计提审→过审时长的样本数、平均、中位、最短、最长，并标记最短/最长对应的包；时长展示为「X 天 X 小时（总 X 小时）」。</li>
         <li>终止池：Meego 状态为「已结束 / 待评估」的工作项。</li>
       </ul>
     </div>

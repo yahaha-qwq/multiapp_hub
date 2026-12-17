@@ -38,6 +38,7 @@ python3 scripts/build_data.py          # 重新生成 data/panel.json
 - 状态表：spreadsheetToken `G0tEsXmGwh02UMt73Kuch4xPnvd`，sheetId `f44a30`（只读）
 - Meego：project-key `6ad71f9428df8ecf823da67b`，工作项表 `社交业务线.Features`
 - 页面所有统计与筛选都在前端由 `panel.json` 实时计算，改口径只改 `assets/app.js`
+- 时长统一展示为 `X 天 X 小时（总 X 小时）`；最短/最长需同时标出对应包名；「提审时长·版本汇总」卡片按在架版本分组（1.0.0 归入 1.0）汇总已过审包的提审→过审时长
 
 ## 数据口径（与 build_data.py / app.js 一致）
 

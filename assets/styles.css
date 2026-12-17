@@ -203,19 +203,24 @@ body.modal-open { overflow: hidden; }
 
 /* 过审包弹窗：提审→过审时长统计 */
 .rv-stats { padding: 14px 20px 12px; border-bottom: 1px solid var(--line-soft); }
-.rv-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.rv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .rv-cell { background: #f8fafc; border: 1px solid var(--line-soft); border-radius: 10px; padding: 10px 12px; }
 .rv-cell .sl { color: var(--muted); font-size: 12px; }
-.rv-cell .sn { font-size: 20px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.rv-cell .sn { font-size: 18px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
 .rv-cell .rv-of { font-size: 13px; font-weight: 400; color: var(--muted); }
 .rv-cell .ss { color: #94a3b8; font-size: 11.5px; }
 .rv-buckets { margin-top: 8px; color: #475569; font-size: 12.5px; }
 .rv-note { margin-top: 4px; color: #94a3b8; font-size: 11.5px; line-height: 1.6; }
+.vd-sec { padding: 4px 20px 16px; }
+.vd-sec .sec-head { padding-left: 0; padding-right: 0; }
+.vd-table td { vertical-align: top; }
+.vd-table .c-dur { font-variant-numeric: tabular-nums; white-space: normal; min-width: 150px; }
+.vd-name { color: var(--muted); font-size: 12px; margin-top: 2px; line-height: 1.4; }
 
 @media (max-width: 680px) {
   .modal-backdrop { padding: 10px; }
   .modal { max-height: 90vh; }
-  .rv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rv-grid { grid-template-columns: 1fr; }
 }
 
 /* ---------- footer ---------- */
