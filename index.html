@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多包项目管理面板</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="page">
+  <header class="head">
+    <h1>多包项目管理面板</h1>
+    <div class="subline">
+      <span>数据源：《多包过审&amp;拒审状态表》（只读）+ Meego 社交业务线</span>
+      <span class="chip" id="chipSheet"></span>
+      <span class="chip" id="chipMeego"></span>
+      <span class="chip" id="chipGen"></span>
+    </div>
+    <div class="platform-row">
+      <span class="label">平台</span>
+      <div class="seg" id="platformSeg"></div>
+      <span class="scope" id="scopeText"></span>
+    </div>
+  </header>
+
+  <section class="cards" id="cards"></section>
+
+  <nav class="tabs" id="tabs"></nav>
+
+  <section class="panel" id="viewVersion">
+    <div class="filters">
+      <div class="filter-row">
+        <span class="flabel">当前状态</span>
+        <div class="chips" id="statusChips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="flabel">需求版本</span>
+        <div class="chips" id="versionChips"></div>
+        <span class="hint">+N = Meego 先行（状态表未登记）</span>
+      </div>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="搜索包名..." autocomplete="off">
+        <span class="count" id="countText"></span>
+      </div>
+    </div>
+    <div id="groups"></div>
+  </section>
+
+  <section class="panel hidden" id="viewPending"></section>
+  <section class="panel hidden" id="viewTerminated"></section>
+  <section class="panel hidden" id="viewBoard"></section>
+  <section class="panel hidden" id="viewCoverage"></section>
+</div>
+<footer class="foot" id="foot"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+# 多包项目管理面板
+
+以《多包过审&拒审状态表》（只读）和 Meego「社交业务线」→「Features」工作项为唯一信源的静态监控面板。
+
+## 本地预览
+
+```bash
+python3 -m http.server 8791
+# 浏览器打开 http://127.0.0.1:8791
+```
+
+## 刷新数据
+
+```bash
+python3 scripts/build_data.py     # 重新生成 data/panel.json
+```
+
+需要：
+- 飞书应用凭据：环境变量 `FEISHU_APP_ID` / `FEISHU_APP_SECRET`，或本机 `~/.cc-connect/config.toml`
+- 本机 `meegle` CLI 已登录
+
+## 面板内容
+
+- **平台切换**：iOS / Android / 全部，作用于全部视图与计数
+- **12 张指标卡**：总包量、过审包、提审包、拒审包、有在架版本、下架包、待开发、开发中、测试中、待建新版本、今日待提、昨日实际提审（点击卡片可跳到对应筛选）
+- **分版本状态**：按需求版本分组，支持当前状态 / 需求版本筛选 + 包名搜索
+- **预计待提**：测试中待提候选 + 待建新版本清单
+- **Meego 终止需求池**：Meego 状态为已结束/待评估的工作项
+- **数据看板**：状态、版本、阶段、在架构成、最近更新分布
+- **数据覆盖核对**：数据概览、匹配口径、Meego 未匹配项、无 Meego 建项的包、Meego 先行
+
+## 口径说明
+
+| 指标 | 口径 |
+| --- | --- |
+| 当前状态 | 状态表「当前状态」按关键词归组：提审中 / 已拒审 / 已过审 / 已撤回 / 下架·终止 |
+| 需求版本 | 当前提审版本主版本号（major.minor），无则取在架版本，无则「版本未标注」 |
+| Meego 建项匹配 | 工作项名去掉版本号后的首词 = 包名首词（小写）；别名 taste→tastetrace、cloud→cloudpost、ameber→amber、sitin→sitin.ai |
+| Meego 阶段 | 待开发（待开发/待评估/设计中/待开始）、开发中（开发中/开始）、测试中（测试中/待测试）、提审中（等待审核中/已提审/已过审）、已结束 |
+| 待建新版本 | 已过审且 Meego 无「在架版本 minor+1」的工作项 |
+| Meego 先行 | Meego 已流转到提审阶段、但状态表未登记的包；不计入状态表统计 |
+| 今日 / 昨日 | 状态表「提审时间」字段日期命中生成日 / 前一日 |
+
+## 部署到 GitHub Pages
+
+1. 推送本仓库到 `main`
+2. 仓库 Settings → Pages → Source 选 `Deploy from a branch` → `main` / `/ (root)` → Save
+3. 稍等片刻访问 `https://yahaha-qwq.github.io/multiapp_hub/`
+
+## 目录
+
+```
+index.html            页面
+assets/styles.css     样式
+assets/app.js         指标计算 + 渲染
+data/panel.json       构建产物
+scripts/build_data.py 数据构建脚本
+```
