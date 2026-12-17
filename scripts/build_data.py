@@ -406,7 +406,15 @@ def build(meego_items, sheet, generated):
     # finalize per-package meego aggregates
     for p in packages:
         p['meego'].sort(key=lambda m: (ver_tuple(m['version']), m['updated']), reverse=True)
-        prog = [m for m in p['meego'] if m['stageGroup'] in ('待开发', '开发中', '测试中', '提审中')]
+        # 状态表优先：状态表已是 已过审 / 下架·终止 / 已撤回 / 已拒审 的包，
+        # 不因 Meego 还挂着「测试中」而归到测试中（如 Nora、Popmate）
+        prog = [m for m in p['meego']
+                if m['stageGroup'] in ('待开发', '开发中', '测试中', '提审中')
+                and not (m['stageGroup'] == '测试中'
+                         and p['statusGroup'] in ('已过审', '下架/终止', '已撤回', '已拒审'))]
+        # 已下架/终止、已撤回 是终态：不再归入任何 Meego 阶段
+        if p['statusGroup'] in ('下架/终止', '已撤回'):
+            prog = []
         if prog:
             p['currentStage'] = prog[0]['stageGroup']
         # 待建新版本：已过审，在架版本 +1（minor+1）在 Meego 无建项

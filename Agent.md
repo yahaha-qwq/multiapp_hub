@@ -46,6 +46,7 @@ python3 scripts/build_data.py          # 重新生成 data/panel.json
 - 需求版本：当前提审版本的主版本号，无则取在架版本，无则「版本未标注」
 - Meego 匹配：工作项名去掉版本号后的首词 ↔ 包名首词；别名 `taste→tastetrace`、`cloud→cloudpost`、`ameber→amber`、`sitin→sitin.ai`
 - Meego 阶段：待开发（含待评估/设计中/待开始）、开发中、测试中、提审中（含等待审核中/已提审/已过审）、已结束
+- 状态表优先：状态表已是 已过审 / 下架·终止 / 已撤回 / 已拒审 的包，Meego 的「测试中」不再覆盖归类；下架·终止 / 已撤回 为终态，不归入任何 Meego 阶段（如 Nora、Popmate）
 - 待建新版本：已过审 + 在架版本 minor+1 在 Meego 无建项
 - Meego 先行：Meego 已到提审但状态表未登记（单独列表，不计入状态表统计）
 - 提审→过审时长：已过审包取当前在架版本，在「提审时间」「过审时间」自由文本里按顶层分隔切条、按版本号（1.0 == 1.0.0）或未标版本条目匹配，取时间差小时数（1 位小数）写入 `reviewHours` / `reviewHoursExact`；「时间未注明」或缺失则 `null` 不进统计
