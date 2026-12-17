@@ -13,7 +13,8 @@ multiapp_hub/
 ├── data/
 │   └── panel.json          # 构建产物（由脚本生成，不手改）
 ├── scripts/
-│   └── build_data.py       # 拉飞书状态表 + Meego，生成 data/panel.json
+│   ├── build_data.py       # 拉飞书状态表 + Meego，生成 data/panel.json
+│   └── refresh_and_push.sh # 定时刷新：build → commit panel.json → push main
 ├── .nojekyll               # GitHub Pages 直出静态文件
 ├── Agent.md
 └── README.md
@@ -27,7 +28,11 @@ python3 -m http.server 8791            # 打开 http://127.0.0.1:8791
 
 # 2. 刷新数据（需本机飞书凭据 + meegle CLI 登录态）
 python3 scripts/build_data.py          # 重新生成 data/panel.json
+./scripts/refresh_and_push.sh          # 重新生成 + commit + push（cron 10:10/20:10 执行同款）
 ```
+
+- 定时任务：cc-connect cron `53a193af`，每天 10:10 / 20:10 执行 `scripts/refresh_and_push.sh`
+- 推送凭据走 macOS 钥匙串（`git credential-osxkeychain`，账号 `yahaha-qwq`），不落仓库
 
 - 飞书凭据：环境变量 `FEISHU_APP_ID` / `FEISHU_APP_SECRET`，否则读 `~/.cc-connect/config.toml`（只读，勿打印）
 - 状态表：spreadsheetToken `G0tEsXmGwh02UMt73Kuch4xPnvd`，sheetId `f44a30`（只读）

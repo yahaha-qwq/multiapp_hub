@@ -19,6 +19,16 @@ python3 scripts/build_data.py     # 重新生成 data/panel.json
 - 飞书应用凭据：环境变量 `FEISHU_APP_ID` / `FEISHU_APP_SECRET`，或本机 `~/.cc-connect/config.toml`
 - 本机 `meegle` CLI 已登录
 
+## 定时刷新
+
+每天 **10:10 / 20:10（Asia/Shanghai）** 自动根据最新数据刷新面板并部署：
+
+- 调度：cc-connect 定时任务 `53a193af`（`10 10,20 * * *`），执行 `scripts/refresh_and_push.sh`
+- 流程：`scripts/build_data.py` 重新抓取状态表 + Meego → 生成 `data/panel.json` → 有变化则 commit 并 push 到 GitHub `main` → GitHub Pages 自动重新部署
+- 推送凭据：macOS 钥匙串 `git credential-osxkeychain`（GitHub 账号 `yahaha-qwq`）；未写入仓库
+- 日志：cc-connect cron 输出；可手动跑 `./scripts/refresh_and_push.sh` 验证
+- 上游依赖：10:00 / 20:00 的状态总表定时更新任务（cc-connect `89d56c58`）已先写入最新状态
+
 ## 面板内容
 
 - **平台切换**：iOS / Android / 全部，作用于全部视图与计数
