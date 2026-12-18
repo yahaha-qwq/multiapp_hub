@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-17 20:10",
-  "sheetRevision": 142,
-  "sheetRows": 224,
-  "meegoTotal": 376,
+  "generatedAt": "2026-12-18 10:10",
+  "sheetRevision": 145,
+  "sheetRows": 458,
+  "meegoTotal": 377,
   "meegoTerminated": 16,
   "meegoAhead": 0,
-  "unmatchedMeego": 68,
-  "matchedMeego": 308
+  "unmatchedMeego": 59,
+  "matchedMeego": 318
  },
  "packages": [
   {
@@ -396,9 +396,9 @@
    "platform": "iOS",
    "name": "QUAD",
    "row": 10,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.1.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.1.1",
    "inReview": "1.1.1",
    "currentVersion": "1.1.1",
    "versionFamily": "1.1",
@@ -407,10 +407,10 @@
    "rejectTime": "1.1.0(10)：2026-11-21 07:35（Submission 7a3e6e73）\n1.1.0(10)：2026-11-24 11:59 再判；ATT 整改后 11-25 17:12 重审通过，迁入过审表，此行留档",
    "rejectClause": "1.1.0(10)：Guideline 2.1(b)\n1.1.0(10)：Guideline 2.1",
    "resubmitTime": "",
-   "approveTime": "2026-11-04（1.0）/ 11-25 17:12（1.1.0）",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_65a03995604e4741b0ab680af702d309&position=38；2026-11-27提审时间补扫：当前版本在指定群及Apple邮件卡中未检出可核验的精确提审时间；多包线晚会 12-15 23:18；多包统计群 12-16 09:11 上包统计；Meego Features 7187604901（Quad 1.1.1）",
-   "updated": "2026-12-17",
-   "note": "1.1.0(10) 于 11-21 07:35 判 2.1(b)、11-24 11:59 再判 2.1（ATT 弹窗未在 iPad Air 11″/iPhone 17 Pro Max 出现）；ATT 整改后 11-25 17:12 同一 Submission 重审通过（7a3e6e73），在架 1.0→1.1\n拒审记录：提审=1.1.0；过审=2026-11-04（1.0）/ 11-25 17:12（1.1.0）；拒审=2026-11-21 07:35（1.1.0(10)，Submission 7a3e6e73，Guideline 2.1(b)）；11-24 11:59 再判 2.1；ATT 整改后 11-25 17:12 同一 Submission 重审通过，迁入过审表，此行留档\n2026-12-17 群消息复核：1.1.1 于 12-15 23:18 提审（build 17），在架 1.1.0 不变；v1 按 Meego 写的 12-16 09:57 为节点更新时间，已更正。",
+   "approveTime": "2026-11-04（1.0）/ 11-25 17:12（1.1.0）\n1.1.1：2026-12-18 03:00（多包统计 12-18 09:15 上包统计；Apple 过审邮件卡 03:04 进 Quad: Campus friends 群）",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_65a03995604e4741b0ab680af702d309&position=38；2026-11-27提审时间补扫：当前版本在指定群及Apple邮件卡中未检出可核验的精确提审时间；多包线晚会 12-15 23:18；多包统计群 12-16 09:11 上包统计；Meego Features 7187604901（Quad 1.1.1）；多包统计 12-18 09:15 上包统计；Apple 过审邮件卡（Quad: Campus friends 群 12-18 03:04）",
+   "updated": "2026-12-18",
+   "note": "1.1.0(10) 于 11-21 07:35 判 2.1(b)、11-24 11:59 再判 2.1（ATT 弹窗未在 iPad Air 11″/iPhone 17 Pro Max 出现）；ATT 整改后 11-25 17:12 同一 Submission 重审通过（7a3e6e73），在架 1.0→1.1\n拒审记录：提审=1.1.0；过审=2026-11-04（1.0）/ 11-25 17:12（1.1.0）；拒审=2026-11-21 07:35（1.1.0(10)，Submission 7a3e6e73，Guideline 2.1(b)）；11-24 11:59 再判 2.1；ATT 整改后 11-25 17:12 同一 Submission 重审通过，迁入过审表，此行留档\n2026-12-17 群消息复核：1.1.1 于 12-15 23:18 提审（build 17），在架 1.1.0 不变；v1 按 Meego 写的 12-16 09:57 为节点更新时间，已更正。\n2026-12-18 03:00 Quad 1.1.1 过审：Apple 过审邮件卡 03:04 进 Quad: Campus friends 群（「Review of your Quad: Geniune Connections (iOS) submission is complete」），多包统计 12-18 09:15 日报记 03:00；在架版本由 1.1.0 更新为 1.1.1，提审版本 1.1.1 保留，状态改为在架／已过审。",
    "meego": [
     {
      "id": 7164740032,
@@ -456,10 +456,10 @@
    "meegoAhead": false,
    "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 44.9,
-   "reviewAgeExact": true
+   "reviewHours": 51.7,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -635,7 +635,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 378.8,
+   "reviewAgeHours": 392.8,
    "reviewAgeExact": true
   },
   {
@@ -839,11 +839,11 @@
      "id": 7164879481,
      "name": "Nooning 1.2",
      "version": "1.2",
-     "status": "待开发",
-     "stage": "待开发",
-     "stageGroup": "待开发",
-     "updated": "2026-12-03",
-     "ops": "杨广"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-17",
+     "ops": "马晨晨,郁旭辉,周永国,游健新"
     },
     {
      "id": 7196201723,
@@ -877,7 +877,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 168.2,
    "reviewHoursExact": true,
@@ -1117,7 +1117,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 43.0,
+   "reviewAgeHours": 57.0,
    "reviewAgeExact": true
   },
   {
@@ -1176,7 +1176,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 404.7,
+   "reviewAgeHours": 418.7,
    "reviewAgeExact": true
   },
   {
@@ -1235,7 +1235,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 475.8,
+   "reviewAgeHours": 489.8,
    "reviewAgeExact": true
   },
   {
@@ -1559,7 +1559,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 472.3,
+   "reviewAgeHours": 486.3,
    "reviewAgeExact": true
   },
   {
@@ -1794,7 +1794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 51.1,
+   "reviewAgeHours": 65.1,
    "reviewAgeExact": true
   },
   {
@@ -1843,7 +1843,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 520.8,
+   "reviewAgeHours": 534.8,
    "reviewAgeExact": true
   },
   {
@@ -1899,9 +1899,9 @@
    "platform": "iOS",
    "name": "Reid",
    "row": 37,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.1.0",
    "inReview": "1.1.0",
    "currentVersion": "1.1.0",
    "versionFamily": "1.1",
@@ -1910,11 +1910,21 @@
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-11-21",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1497；提审 1.1.0：https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5524；1.1.0 需求文档：https://presence.feishu.cn/wiki/J0KAwVH1PimWRdkJmhQciT5gnMZ；多包线晚会 12-15 16:45 金兵 ASC 截图「Reid 1.1.0已提审」；多包统计群 12-16 09:11 上包统计；Meego Features 7176255845（Reid - max 1.1）",
-   "updated": "2026-12-17",
-   "note": "1.0 于 11-21 04:12 过审（Submission 7765c5b6-9092-4195-b986-3fdcb37dee08），05:02 收 Welcome 卡；收件 info@mytechglobal.quest（台账账号空）；11-20 15:30 群报提审；研发负责人：景壮壮；1.0 需求文档已贴入包文档；1.1.0 于 12-15 16:45 詹英铎在通知群通报已提审（附更新内容 6 条+wiki 文档），当前在架仍为 1.0，未见 1.1.0 过审/拒信卡\n2026-12-17 群消息复核：1.1.0 提审时间 12-15 16:45 与晚会群截图一致，状态用语统一为「旧版在架／新版审核中」。",
+   "approveTime": "2026-11-21\n1.1.0：2026-12-17 20:34（多包统计 12-18 09:15 上包统计；Apple 过审邮件卡 20:35 进 Reid - Answer Trail 群）",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1497；提审 1.1.0：https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5524；1.1.0 需求文档：https://presence.feishu.cn/wiki/J0KAwVH1PimWRdkJmhQciT5gnMZ；多包线晚会 12-15 16:45 金兵 ASC 截图「Reid 1.1.0已提审」；多包统计群 12-16 09:11 上包统计；Meego Features 7176255845（Reid - max 1.1）；多包统计 12-18 09:15 上包统计；Apple 过审邮件卡（Reid - Answer Trail 群 12-17 20:35）；Meego 7215536719（Reid 1.2，待开始，12-17）",
+   "updated": "2026-12-18",
+   "note": "1.0 于 11-21 04:12 过审（Submission 7765c5b6-9092-4195-b986-3fdcb37dee08），05:02 收 Welcome 卡；收件 info@mytechglobal.quest（台账账号空）；11-20 15:30 群报提审；研发负责人：景壮壮；1.0 需求文档已贴入包文档；1.1.0 于 12-15 16:45 詹英铎在通知群通报已提审（附更新内容 6 条+wiki 文档），当前在架仍为 1.0，未见 1.1.0 过审/拒信卡\n2026-12-17 群消息复核：1.1.0 提审时间 12-15 16:45 与晚会群截图一致，状态用语统一为「旧版在架／新版审核中」。\n2026-12-17 20:34 Reid 1.1.0 过审：Apple 过审邮件卡 20:35 进 Reid - Answer Trail 群（「Review of your Reid - Answer Trail (iOS) submission is complete」），多包统计 12-18 09:15 日报记 20:34；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。",
    "meego": [
+    {
+     "id": 7215536719,
+     "name": "Reid 1.2",
+     "version": "1.2",
+     "status": "待开始1.2版本",
+     "stage": "待开始",
+     "stageGroup": "待开发",
+     "updated": "2026-12-17",
+     "ops": "杨广,谭淦荣,李双成,王刚"
+    },
     {
      "id": 7176255845,
      "name": "Reid - max 1.1",
@@ -1922,8 +1932,8 @@
      "status": "1.1版本已提审",
      "stage": "已提审",
      "stageGroup": "提审中",
-     "updated": "2026-12-15",
-     "ops": "周永国,游健新,马晨晨"
+     "updated": "2026-12-17",
+     "ops": "詹英铎,祁阳阳,康文娟,高攀,景壮壮,马晨晨"
     },
     {
      "id": 7170918481,
@@ -1937,12 +1947,12 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "提审中",
+   "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 51.4,
-   "reviewAgeExact": true
+   "reviewHours": 51.8,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -1990,7 +2000,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 47.1,
+   "reviewAgeHours": 61.1,
    "reviewAgeExact": true
   },
   {
@@ -2235,7 +2245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 18.4,
+   "reviewAgeHours": 32.4,
    "reviewAgeExact": true
   },
   {
@@ -2490,7 +2500,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 47.7,
+   "reviewAgeHours": 61.7,
    "reviewAgeExact": true
   },
   {
@@ -2566,11 +2576,11 @@
      "id": 7209734578,
      "name": "Central 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
-     "updated": "2026-12-14",
-     "ops": "杨广,谭淦荣,李双成,王刚"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-17",
+     "ops": "马晨晨,曹博,周永国,游健新"
     },
     {
      "id": 7181599316,
@@ -2594,7 +2604,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 70.8,
    "reviewHoursExact": true,
@@ -4565,11 +4575,11 @@
      "id": 7210061031,
      "name": "Nova 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
      "updated": "2026-12-17",
-     "ops": "李双成,王刚,杨广,谭淦荣"
+     "ops": "马晨晨,鲁亚龙,周永国"
     },
     {
      "id": 7186106292,
@@ -4593,7 +4603,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 46.5,
    "reviewHoursExact": true,
@@ -4734,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 418.5,
+   "reviewAgeHours": 432.5,
    "reviewAgeExact": true
   },
   {
@@ -4898,9 +4908,9 @@
    "platform": "iOS",
    "name": "Nival: Kart",
    "row": 102,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.1.0",
    "inReview": "1.1.0",
    "currentVersion": "1.1.0",
    "versionFamily": "1.1",
@@ -4909,10 +4919,10 @@
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-12-01 06:57（1.0，Apple邮件 eligible for distribution）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_543645cfd51f67e5cb6baf8aca8bdfcd&position=15；多包统计群 12-16 09:11 上包统计；Meego Features 7187182049（Nival 1.1）",
-   "updated": "2026-12-17",
-   "note": "2026-12-01新增：Apple邮件1.0过审并写入在架，提审1.0保留；版本由同群nival1.0-legal文件夹及11-30 16:21提审截图（1.0(1)）确认；Submission 6fa7bb72-ce2b-4497-adb8-5c11388cd63b。\n2026-12-17 群消息复核：1.1.0 于 12-15 19:44 提审（上包统计日报），在架 1.0 不变；12-15 日报备注：1.1.0 Build 2 ITMS-90683 属交付提醒、未提审，不计被拒。",
+   "approveTime": "2026-12-01 06:57（1.0，Apple邮件 eligible for distribution）\n1.1.0：2026-12-18 00:44（多包统计 12-18 09:15 上包统计；Apple 过审邮件卡 00:46 进 Nival: Kart 群）",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_543645cfd51f67e5cb6baf8aca8bdfcd&position=15；多包统计群 12-16 09:11 上包统计；Meego Features 7187182049（Nival 1.1）；多包统计 12-18 09:15 上包统计；Apple 过审邮件卡（Nival: Kart 群 12-18 00:46）",
+   "updated": "2026-12-18",
+   "note": "2026-12-01新增：Apple邮件1.0过审并写入在架，提审1.0保留；版本由同群nival1.0-legal文件夹及11-30 16:21提审截图（1.0(1)）确认；Submission 6fa7bb72-ce2b-4497-adb8-5c11388cd63b。\n2026-12-17 群消息复核：1.1.0 于 12-15 19:44 提审（上包统计日报），在架 1.0 不变；12-15 日报备注：1.1.0 Build 2 ITMS-90683 属交付提醒、未提审，不计被拒。\n2026-12-18 00:44 Nival 1.1.0 过审：Apple 过审邮件卡 00:46 进 Nival: Kart 群（「Review of your Nival: Kart (iOS) submission is complete」），多包统计 12-18 09:15 日报记 00:44；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。",
    "meego": [
     {
      "id": 7187182049,
@@ -4937,11 +4947,11 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 48.4,
-   "reviewAgeExact": true
+   "nextVersionMissing": true,
+   "reviewHours": 53.0,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -5881,7 +5891,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 172.4,
+   "reviewAgeHours": 186.4,
    "reviewAgeExact": true
   },
   {
@@ -6812,7 +6822,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 44.6,
+   "reviewAgeHours": 58.6,
    "reviewAgeExact": true
   },
   {
@@ -7075,7 +7085,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 362.5,
+   "reviewAgeHours": 376.5,
    "reviewAgeExact": true
   },
   {
@@ -7114,7 +7124,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 236.2,
+   "reviewAgeHours": 250.2,
    "reviewAgeExact": false
   },
   {
@@ -7348,7 +7358,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 362.5,
+   "reviewAgeHours": 376.5,
    "reviewAgeExact": true
   },
   {
@@ -7387,7 +7397,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 28.2,
+   "reviewAgeHours": 42.2,
    "reviewAgeExact": true
   },
   {
@@ -7426,47 +7436,47 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 19.0,
+   "reviewAgeHours": 33.0,
    "reviewAgeExact": true
   },
   {
    "platform": "iOS",
    "name": "Violet",
    "row": 212,
-   "statusRaw": "审核中",
-   "statusGroup": "提审中",
-   "inShelf": "",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0.0",
    "inReview": "1.0.0",
    "currentVersion": "1.0.0",
    "versionFamily": "1.0",
-   "hasInShelf": false,
+   "hasInShelf": true,
    "submitTime": "2026-12-16 20:35（1.0.0，多包线晚会郁旭辉 ASC 截图「Violet 1.0.0 已提审」；12-17 09:14 日报）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "",
-   "source": "Meego 7188533208（等待审核中，12-16）；多包线晚会 12-16 20:35；多包统计 12-17 09:14",
-   "updated": "2026-12-17",
-   "note": "游戏·郁旭辉",
+   "approveTime": "2026-12-18 01:29（多包统计 12-18 09:15 上包统计；未检出 Apple 过审邮件卡；1.0 首发）",
+   "source": "Meego 7188533208（等待审核中，12-16）；多包线晚会 12-16 20:35；多包统计 12-17 09:14；多包统计 12-18 09:15 上包统计；Meego 7188533208（Violet，1.0版本已结束，12-18）",
+   "updated": "2026-12-18",
+   "note": "游戏·郁旭辉\n2026-12-18 01:29 Violet 1.0.0 过审（多包统计 12-18 09:15 上包统计；本轮全量会话未检出 Apple 过审邮件卡）；在架版本由空更新为 1.0.0，提审版本 1.0.0 保留，状态改为在架／已过审。",
    "meego": [
     {
      "id": 7188533208,
      "name": "Violet",
      "version": "1.0",
-     "status": "等待审核中",
-     "stage": "等待审核中",
-     "stageGroup": "提审中",
-     "updated": "2026-12-16",
-     "ops": "祁雨清,李梓萌"
+     "status": "1.0版本已结束",
+     "stage": "已结束",
+     "stageGroup": "已结束",
+     "updated": "2026-12-18",
+     "ops": ""
     }
    ],
    "meegoAhead": false,
-   "currentStage": "提审中",
-   "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 23.6,
-   "reviewAgeExact": true
+   "currentStage": "",
+   "nextVersionMissing": true,
+   "reviewHours": 28.9,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -7504,7 +7514,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 557.3,
+   "reviewAgeHours": 571.3,
    "reviewAgeExact": true
   },
   {
@@ -7621,7 +7631,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 45.6,
+   "reviewAgeHours": 59.6,
    "reviewAgeExact": true
   },
   {
@@ -7974,6 +7984,385 @@
    "reviewHoursExact": true,
    "reviewAgeHours": null,
    "reviewAgeExact": false
+  },
+  {
+   "platform": "iOS",
+   "name": "Jessica",
+   "row": 225,
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0",
+   "inReview": "1.0",
+   "currentVersion": "1.0",
+   "versionFamily": "1.0",
+   "hasInShelf": true,
+   "submitTime": "时间未注明",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "2026-12-18 01:40（Apple 过审邮件卡，卡片 01:40 进 Jessica - [Features同步群]；多包统计 12-18 09:15 上包统计；1.0 首发）",
+   "source": "Apple 过审邮件卡（Jessica - [Features同步群] 群 12-18 01:40）；多包统计 12-18 09:15 上包统计；Meego 7205957493（Jessica，1.0版本已结束，12-18）",
+   "updated": "2026-12-18",
+   "note": "游戏·鲁亚龙；App Store 名 Jessica: game；1.0 首发；提审时间未检出精确时间",
+   "meego": [
+    {
+     "id": 7205957493,
+     "name": "Jessica",
+     "version": "1.0",
+     "status": "1.0版本已结束",
+     "stage": "已结束",
+     "stageGroup": "已结束",
+     "updated": "2026-12-18",
+     "ops": ""
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": true,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
+  },
+  {
+   "platform": "iOS",
+   "name": "Mobile Warclans",
+   "row": 226,
+   "statusRaw": "已拒审",
+   "statusGroup": "已拒审",
+   "inShelf": "",
+   "inReview": "1.0",
+   "currentVersion": "1.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "时间未注明",
+   "rejectTime": "1.0：2026-12-18 03:58（多包统计 12-18 09:15 上包统计）",
+   "rejectClause": "1.0：未注明（待补充）（SI 23927726）",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包统计 12-18 09:15 上包统计（卡片未载 Guideline，SI 23927726）；Meego 7211844665（Warclans，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·刘亚奇；App Store 名 Mobile Warclans；本轮全量会话扫描未检出 Apple 拒信卡，以日报为准，待核",
+   "meego": [],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
+  },
+  {
+   "platform": "iOS",
+   "name": "Irene",
+   "row": 227,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0",
+   "currentVersion": "1.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-17 21:51（1.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包线晚会 12-17 21:51；多包统计 12-18 09:15 上包统计；Meego 7205908105（Irene，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·景壮壮",
+   "meego": [
+    {
+     "id": 7205908105,
+     "name": "Irene",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-17",
+     "ops": "李梓萌,景壮壮"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 12.3,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Dana",
+   "row": 228,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0.0",
+   "currentVersion": "1.0.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-17 22:49（1.0.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包线晚会 12-17 22:49；多包统计 12-18 09:15 上包统计；Meego 7205839194（Dana，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·金兵",
+   "meego": [
+    {
+     "id": 7205839194,
+     "name": "Dana",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-17",
+     "ops": "李梓萌,金兵"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 11.4,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Camila",
+   "row": 229,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0.0",
+   "currentVersion": "1.0.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-17 23:47（1.0.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包线晚会 12-17 23:47；多包统计 12-18 09:15 上包统计；Meego 7205939294（Camila，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "李双成",
+   "meego": [
+    {
+     "id": 7205939294,
+     "name": "Camila",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-17",
+     "ops": "李梓萌,李双成"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 10.4,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Heidi",
+   "row": 230,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0",
+   "currentVersion": "1.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-18 00:05（1.0，多包统计 12-18 09:15 上包统计截图；多包线晚会 00:06 通报已提审）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包统计 12-18 09:15 上包统计；多包线晚会 12-18 00:06；Meego 7205857872（Heidi，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·李国伟",
+   "meego": [
+    {
+     "id": 7205857872,
+     "name": "Heidi",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-17",
+     "ops": "李梓萌,崔坤钰,张毅,张琪,李国伟"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 10.1,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Cara",
+   "row": 231,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0.0",
+   "currentVersion": "1.0.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-18 01:14（1.0.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包线晚会 12-18 01:14；多包统计 12-18 09:15 上包统计；Meego 7205891204（Cara，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·郁旭辉",
+   "meego": [
+    {
+     "id": 7205891204,
+     "name": "Cara",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-17",
+     "ops": "李梓萌,崔坤钰,张毅,张琪,郁旭辉"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 8.9,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Daisy",
+   "row": 232,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0.0",
+   "currentVersion": "1.0.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-18 01:33（1.0.0，多包统计 12-18 09:15 上包统计截图；多包线晚会 01:33 截图）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包统计 12-18 09:15 上包统计；多包线晚会 12-18 01:33；Meego 7205772415（Daisy，邮箱转发配置，12-18）",
+   "updated": "2026-12-18",
+   "note": "游戏·鲁亚龙",
+   "meego": [
+    {
+     "id": 7205772415,
+     "name": "Daisy",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-18",
+     "ops": "李梓萌,崔坤钰,张毅,张琪"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 8.6,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Jenna",
+   "row": 233,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0.0",
+   "currentVersion": "1.0.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-18 02:06（1.0.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包线晚会 12-18 02:06；多包统计 12-18 09:15 上包统计；Meego 7205689938（Jenna，邮箱转发配置，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·宋进锋",
+   "meego": [
+    {
+     "id": 7205689938,
+     "name": "Jenna",
+     "version": "1.0",
+     "status": "邮箱转发配置",
+     "stage": "邮箱转发配置",
+     "stageGroup": "邮箱转发配置",
+     "updated": "2026-12-17",
+     "ops": "李梓萌,崔坤钰,张毅,张琪,宋进锋"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 8.1,
+   "reviewAgeExact": true
+  },
+  {
+   "platform": "iOS",
+   "name": "Solar",
+   "row": 234,
+   "statusRaw": "审核中",
+   "statusGroup": "提审中",
+   "inShelf": "",
+   "inReview": "1.0",
+   "currentVersion": "1.0",
+   "versionFamily": "1.0",
+   "hasInShelf": false,
+   "submitTime": "2026-12-18 02:19（1.0，多包统计 12-18 09:15 上包统计截图；多包线晚会 02:19 截图）",
+   "rejectTime": "",
+   "rejectClause": "",
+   "resubmitTime": "",
+   "approveTime": "",
+   "source": "多包统计 12-18 09:15 上包统计；多包线晚会 12-18 02:19；Meego 7206005550（Solar，开发中，12-17）",
+   "updated": "2026-12-18",
+   "note": "游戏·曹博；Meego 7206005550 状态仍为「开发中」，与提审通报不一致，以群消息/日报为准",
+   "meego": [
+    {
+     "id": 7206005550,
+     "name": "Solar",
+     "version": "1.0",
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-17",
+     "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,曹博"
+    }
+   ],
+   "meegoAhead": false,
+   "currentStage": "开发中",
+   "nextVersionMissing": false,
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 7.9,
+   "reviewAgeExact": true
   }
  ],
  "meegoAhead": [],
@@ -8219,16 +8608,6 @@
    "key": "julia"
   },
   {
-   "id": 7205957493,
-   "name": "Jessica",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-16",
-   "ops": "鲁亚龙",
-   "version": "",
-   "base": "Jessica",
-   "key": "jessica"
-  },
-  {
    "id": 7205986542,
    "name": "Julia",
    "status": "1.0版本已结束",
@@ -8269,16 +8648,6 @@
    "key": "jocelyn"
   },
   {
-   "id": 7205689938,
-   "name": "Jenna",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,宋进锋",
-   "version": "",
-   "base": "Jenna",
-   "key": "jenna"
-  },
-  {
    "id": 7205890561,
    "name": "Jade",
    "status": "邮箱转发配置",
@@ -8289,16 +8658,6 @@
    "key": "jade"
   },
   {
-   "id": 7205908105,
-   "name": "Irene",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,景壮壮",
-   "version": "",
-   "base": "Irene",
-   "key": "irene"
-  },
-  {
    "id": 7206021967,
    "name": "Hope",
    "status": "邮箱转发配置",
@@ -8307,16 +8666,6 @@
    "version": "",
    "base": "Hope",
    "key": "hope"
-  },
-  {
-   "id": 7205857872,
-   "name": "Heidi",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,李国伟",
-   "version": "",
-   "base": "Heidi",
-   "key": "heidi"
   },
   {
    "id": 7205872733,
@@ -8337,46 +8686,6 @@
    "version": "",
    "base": "Diana",
    "key": "diana"
-  },
-  {
-   "id": 7205839194,
-   "name": "Dana",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,张琪,崔坤钰,张毅,金兵",
-   "version": "",
-   "base": "Dana",
-   "key": "dana"
-  },
-  {
-   "id": 7205772415,
-   "name": "Daisy",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,鲁亚龙",
-   "version": "",
-   "base": "Daisy",
-   "key": "daisy"
-  },
-  {
-   "id": 7205891204,
-   "name": "Cara",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,郁旭辉",
-   "version": "",
-   "base": "Cara",
-   "key": "cara"
-  },
-  {
-   "id": 7205939294,
-   "name": "Camila",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-17",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,李双成",
-   "version": "",
-   "base": "Camila",
-   "key": "camila"
   },
   {
    "id": 7205978066,
@@ -8427,16 +8736,6 @@
    "version": "",
    "base": "Ashley",
    "key": "ashley"
-  },
-  {
-   "id": 7206005550,
-   "name": "Solar",
-   "status": "开发中",
-   "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,崔坤钰,张毅,张琪,曹博",
-   "version": "",
-   "base": "Solar",
-   "key": "solar"
   },
   {
    "id": 7194653179,
@@ -8863,6 +9162,11 @@
    "platform": "iOS",
    "name": "Clarity Consult",
    "row": 220
+  },
+  {
+   "platform": "iOS",
+   "name": "Mobile Warclans",
+   "row": 226
   }
  ]
 }
