@@ -12,7 +12,7 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$HOM
 python3 scripts/build_data.py
 
 if git diff --quiet -- data/panel.json; then
-  echo "面板数据无变化"
+  echo "面板数据无变化" >&2
   exit 0
 fi
 
@@ -22,9 +22,7 @@ git commit -q -m "data: 刷新面板数据 ${STAMP}"
 git push -q origin main
 echo "面板已更新并推送：${STAMP}"
 
-# 推送更新通知到飞书（附面板 + 状态表链接）
-SESSION="${CC_SESSION_KEY:-feishu:oc_60c372f5295fac3dc101b3a391b58f9c:ou_d265c101223222e7a95e5ed04992e32e}"
-MSG="多包面板已更新（${STAMP}）
+# 输出更新通知（附面板 + 状态表链接）；由 lark-bridge 内置 cron 的 exec notify 发到飞书
+printf '%s\n' "多包面板已更新（${STAMP}）
 面板：https://yahaha-qwq.github.io/multiapp_hub/
 状态表：https://presence.feishu.cn/sheets/G0tEsXmGwh02UMt73Kuch4xPnvd"
-/Users/presenec/.local/bin/cc-connect send --project presence --session "${SESSION}" --message "${MSG}" >/dev/null 2>&1 || true

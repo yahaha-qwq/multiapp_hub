@@ -31,10 +31,10 @@ python3 scripts/build_data.py          # 重新生成 data/panel.json
 ./scripts/refresh_and_push.sh          # 重新生成 + commit + push（cron 10:10/20:10 执行同款）
 ```
 
-- 定时任务：cc-connect cron `53a193af`，每天 10:10 / 20:10 执行 `scripts/refresh_and_push.sh`
+- 定时任务：lark-bridge 内置 cron `panel-refresh`（claude profile），每天 10:10 / 20:10 以 exec 执行 `scripts/refresh_and_push.sh`，更新通知由 cron 输出发到飞书
 - 推送凭据走 macOS 钥匙串（`git credential-osxkeychain`，账号 `yahaha-qwq`），不落仓库
 
-- 飞书凭据：环境变量 `FEISHU_APP_ID` / `FEISHU_APP_SECRET`，否则读 `~/.cc-connect/config.toml`（只读，勿打印）
+- 飞书凭据：环境变量 `FEISHU_APP_ID` / `FEISHU_APP_SECRET`，否则依次读 `~/.lark-dsh-bridge/profiles/claude/config.json`、`~/.lark-dsh-bridge/config.json`、`~/.cc-connect/config.toml`（只读，勿打印）
 - 状态表：spreadsheetToken `G0tEsXmGwh02UMt73Kuch4xPnvd`，sheetId `f44a30`（只读）
 - Meego：project-key `6ad71f9428df8ecf823da67b`，工作项表 `社交业务线.Features`
 - 页面所有统计与筛选都在前端由 `panel.json` 实时计算，改口径只改 `assets/app.js`

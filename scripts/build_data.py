@@ -68,6 +68,16 @@ def feishu_creds():
     sec = os.environ.get('FEISHU_APP_SECRET')
     if aid and sec:
         return aid, sec
+    for path in (os.path.expanduser('~/.lark-dsh-bridge/profiles/claude/config.json'),
+                 os.path.expanduser('~/.lark-dsh-bridge/config.json')):
+        if not os.path.exists(path):
+            continue
+        try:
+            data = json.load(open(path, encoding='utf-8'))
+            if data.get('appId') and data.get('appSecret'):
+                return data['appId'], data['appSecret']
+        except Exception:
+            continue
     cfg_path = os.path.expanduser('~/.cc-connect/config.toml')
     cfg = open(cfg_path, encoding='utf-8').read()
     return (re.search(r'app_id\s*=\s*"([^"]+)"', cfg).group(1),
