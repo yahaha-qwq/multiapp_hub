@@ -20,7 +20,7 @@ STAMP="$(date '+%Y-%m-%d %H:%M')"
 git add data/panel.json
 git commit -q -m "data: 刷新面板数据 ${STAMP}"
 git push -q origin main
-echo "面板已更新并推送：${STAMP}"
+echo "面板已更新并推送：${STAMP}" >&2
 
 # 输出更新通知（附面板 + 状态表链接）；由 lark-bridge 内置 cron 的 exec notify 发到飞书
 printf '%s\n' "多包面板已更新（${STAMP}）
