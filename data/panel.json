@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-20 21:26",
-  "sheetRevision": 145,
+  "generatedAt": "2026-12-21 10:10",
+  "sheetRevision": 147,
   "sheetRows": 458,
-  "meegoTotal": 380,
+  "meegoTotal": 381,
   "meegoTerminated": 16,
   "meegoAhead": 0,
   "unmatchedMeego": 59,
-  "matchedMeego": 321
+  "matchedMeego": 322
  },
  "packages": [
   {
@@ -635,7 +635,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 452.1,
+   "reviewAgeHours": 464.8,
    "reviewAgeExact": true
   },
   {
@@ -819,21 +819,21 @@
    "platform": "iOS",
    "name": "Nooning",
    "row": 17,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.1.2",
-   "inReview": "1.1.2",
-   "currentVersion": "1.1.2",
-   "versionFamily": "1.1",
+   "inReview": "1.2",
+   "currentVersion": "1.2",
+   "versionFamily": "1.2",
    "hasInShelf": true,
-   "submitTime": "2026-11-30 22:01（1.1.1，通知群已提审）；2026-12-05 19:28（1.1.2，多包线晚会李双成 ASC 截图，Waiting for Review）",
+   "submitTime": "2026-11-30 22:01（1.1.1，通知群已提审）；2026-12-05 19:28（1.1.2，多包线晚会李双成 ASC 截图，Waiting for Review）；2026-12-19 03:15（1.2，多包线晚会通报「Nooning 1.2.0 已提审」；需求提测&发版通知群 12-19 03:15 通报 Nooning 1.2.0 版本提审；多包统计 12-19 09:09 上包统计；Meego 7164879481）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "1.1.2：2026-12-11 22:40（通知群康文娟通报 1.1.2 再次提审；同一版本 12-05 19:28 已提审，本次按重提记；未附 ASC 截图/Submission）",
    "approveTime": "2026-11-06\n2026-12-01 23:09（1.1.1，Max Zhou晚会汇总卡12-02 14:46，未见邮件卡）\n1.1.2：2026-12-12 19:39（Apple 过审卡「Review of your Nooning (iOS) submission is complete」，Submission e6b8d105-32e5-4078-bf2f-5ef220c6155e；Accepted App Version 1.1.2 for iOS；Submitted Dec 11 06:39 PST＝12-11 22:39 CST，与 12-11 22:40 重提通报一致）",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1566；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5334；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1626；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1631；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5395；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1677；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5501（12-11 22:40 康文娟通报 Nooning 1.1.2 提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5506（12-12 10:00 「12/11 发布记录」汇总复述）；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1783（12-11 22:40 郁旭辉 晚会群 ASC 截图「Nooning 1.1.2 已提审」）；https://applink.feishu.cn/client/chat/open?openChatId=oc_b267d9ba8d142e043598c5e1e73b960d&position=65（12-12 19:41 李双成 转发 Nooning 过审卡）；https://applink.feishu.cn/client/chat/open?openChatId=oc_b267d9ba8d142e043598c5e1e73b960d&position=71（12-12 19:55 App Store 页显示版本 1.1.2 已上架）",
-   "updated": "2026-12-13 10:05",
-   "note": "2026-11-27补扫：发现1.1.0已提审；提审版本由1.0更新为1.1.0，在架1.0保持不变。\n2026-11-30：1.1.1已提审（通知群杜凯峰通报）；提审版本由1.1.0更新为1.1.1，在架1.0保持不变。\n2026-12-02：1.1.1已过审（晚会群郁旭辉通报）；在架版本由1.0更新为1.1.1，提审版本1.1.1保留。\n2026-12-02 18:09校准：1.1.1过审时间据Max Zhou晚会汇总卡（12-02 14:46，pos1631）更正为12-01 23:09（早于原10:19通报时间，保留较早）。\n2026-12-05：1.1.2已提审（通知群詹英铎通报）；提审版本由1.1.1更新为1.1.2，在架1.1.1保持不变。Meego 7196201723（iOS 多包1.1）。\n2026-12-06 10:00校准：1.1.2 提审时间由 19:29 更正为 19:28（晚会群 ASC 截图早于通知群通报）；Meego 7196201723（iOS 多包1.1）。\n2026-12-11 22:40：Nooning 1.1.2 再次提审（通知群康文娟 @所有人 通报「Nooning 1.1.2版本提审了」，更新内容：新增斗篷模式、filter 更改，附 wiki 需求链接 LPMXwErm0ij8BOkmArwchhd7nLg）；同一版本 12-05 19:28 已提审，本次按重提记入重提时间，提审版本 1.1.2 保留，在架 1.1.1 不变；本条未附 ASC 截图/Submission，重提时间取群消息时间。\n2026-12-12 10:00 通知群 Leoyang「12/11 发布记录」汇总复述本包提审（同一事件，不重复追加提审/重提时间），仅补来源链接。\n2026-12-12 10:06 补来源：多包线晚会 22:40 郁旭辉同刻贴 ASC 截图「Nooning 1.1.2 已提审」，与通知群康文娟通报为同一事件，不重复追加时间，仅补来源。\n2026-12-12 19:39 Nooning 1.1.2 过审：Nooning 群李双成 19:41 转发 Apple 过审邮件卡（no_reply@email.apple.com，Accepted App Version 1.1.2 for iOS，Submission e6b8d105），19:55 贴 App Store 页面「版本 1.1.2，15 分钟前」确认已上架；在架版本由 1.1.1 更新为 1.1.2，提审版本 1.1.2 保留，状态改为在架／已过审。",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1566；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5334；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1626；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1631；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5395；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1677；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5501（12-11 22:40 康文娟通报 Nooning 1.1.2 提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5506（12-12 10:00 「12/11 发布记录」汇总复述）；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1783（12-11 22:40 郁旭辉 晚会群 ASC 截图「Nooning 1.1.2 已提审」）；https://applink.feishu.cn/client/chat/open?openChatId=oc_b267d9ba8d142e043598c5e1e73b960d&position=65（12-12 19:41 李双成 转发 Nooning 过审卡）；https://applink.feishu.cn/client/chat/open?openChatId=oc_b267d9ba8d142e043598c5e1e73b960d&position=71（12-12 19:55 App Store 页显示版本 1.1.2 已上架）；多包线晚会 12-19 03:15 通报 Nooning 1.2.0 已提审；需求提测&发版通知群 12-19 03:15 通报 Nooning 1.2.0 版本提审；多包统计 12-19 09:09 上包统计；Meego 7164879481（Nooning 1.2，1.2版本已提审，12-19）",
+   "updated": "2026-12-20",
+   "note": "2026-11-27补扫：发现1.1.0已提审；提审版本由1.0更新为1.1.0，在架1.0保持不变。\n2026-11-30：1.1.1已提审（通知群杜凯峰通报）；提审版本由1.1.0更新为1.1.1，在架1.0保持不变。\n2026-12-02：1.1.1已过审（晚会群郁旭辉通报）；在架版本由1.0更新为1.1.1，提审版本1.1.1保留。\n2026-12-02 18:09校准：1.1.1过审时间据Max Zhou晚会汇总卡（12-02 14:46，pos1631）更正为12-01 23:09（早于原10:19通报时间，保留较早）。\n2026-12-05：1.1.2已提审（通知群詹英铎通报）；提审版本由1.1.1更新为1.1.2，在架1.1.1保持不变。Meego 7196201723（iOS 多包1.1）。\n2026-12-06 10:00校准：1.1.2 提审时间由 19:29 更正为 19:28（晚会群 ASC 截图早于通知群通报）；Meego 7196201723（iOS 多包1.1）。\n2026-12-11 22:40：Nooning 1.1.2 再次提审（通知群康文娟 @所有人 通报「Nooning 1.1.2版本提审了」，更新内容：新增斗篷模式、filter 更改，附 wiki 需求链接 LPMXwErm0ij8BOkmArwchhd7nLg）；同一版本 12-05 19:28 已提审，本次按重提记入重提时间，提审版本 1.1.2 保留，在架 1.1.1 不变；本条未附 ASC 截图/Submission，重提时间取群消息时间。\n2026-12-12 10:00 通知群 Leoyang「12/11 发布记录」汇总复述本包提审（同一事件，不重复追加提审/重提时间），仅补来源链接。\n2026-12-12 10:06 补来源：多包线晚会 22:40 郁旭辉同刻贴 ASC 截图「Nooning 1.1.2 已提审」，与通知群康文娟通报为同一事件，不重复追加时间，仅补来源。\n2026-12-12 19:39 Nooning 1.1.2 过审：Nooning 群李双成 19:41 转发 Apple 过审邮件卡（no_reply@email.apple.com，Accepted App Version 1.1.2 for iOS，Submission e6b8d105），19:55 贴 App Store 页面「版本 1.1.2，15 分钟前」确认已上架；在架版本由 1.1.1 更新为 1.1.2，提审版本 1.1.2 保留，状态改为在架／已过审。\n2026-12-19 03:15 Nooning 1.2 提审（多包线晚会及需求提测&发版通知群 03:15 通报「Nooning 1.2.0 版本提审了」；多包统计 12-19 09:09 上包统计记 03:15；补记 12-19 窗口漏记）；提审版本由 1.1.2 更新为 1.2，在架 1.1.2 不变，状态改为旧版在架／新版审核中。",
    "meego": [
     {
      "id": 7164879481,
@@ -879,10 +879,10 @@
    "meegoAhead": false,
    "currentStage": "提审中",
    "nextVersionMissing": false,
-   "reviewHours": 168.2,
-   "reviewHoursExact": true,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 54.9,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
@@ -1117,7 +1117,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 116.3,
+   "reviewAgeHours": 129.0,
    "reviewAgeExact": true
   },
   {
@@ -1176,7 +1176,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 478.0,
+   "reviewAgeHours": 490.7,
    "reviewAgeExact": true
   },
   {
@@ -1235,7 +1235,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 549.0,
+   "reviewAgeHours": 561.8,
    "reviewAgeExact": true
   },
   {
@@ -1559,7 +1559,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 545.5,
+   "reviewAgeHours": 558.3,
    "reviewAgeExact": true
   },
   {
@@ -1794,7 +1794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 124.3,
+   "reviewAgeHours": 137.1,
    "reviewAgeExact": true
   },
   {
@@ -1843,7 +1843,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 594.1,
+   "reviewAgeHours": 606.8,
    "reviewAgeExact": true
   },
   {
@@ -2000,7 +2000,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 120.4,
+   "reviewAgeHours": 133.1,
    "reviewAgeExact": true
   },
   {
@@ -2245,7 +2245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 91.7,
+   "reviewAgeHours": 104.4,
    "reviewAgeExact": true
   },
   {
@@ -2500,7 +2500,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 120.9,
+   "reviewAgeHours": 133.7,
    "reviewAgeExact": true
   },
   {
@@ -2556,21 +2556,21 @@
    "platform": "iOS",
    "name": "Central - Squad Up & Play",
    "row": 50,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.1.0",
-   "inReview": "1.1.0",
-   "currentVersion": "1.1.0",
-   "versionFamily": "1.1",
+   "inReview": "1.2",
+   "currentVersion": "1.2",
+   "versionFamily": "1.2",
    "hasInShelf": true,
-   "submitTime": "2026-12-11 02:25（1.1.0，需求提测&发版通知群 张浩 @所有人「ios Central 1.1.0版本提审了」）",
+   "submitTime": "2026-12-11 02:25（1.1.0，需求提测&发版通知群 张浩 @所有人「ios Central 1.1.0版本提审了」）；2026-12-19 05:56（1.2，多包线晚会 ASC 截图 iOS App 1.2 / 1.2.0 (25)，Date Submitted Dec 19, 2026 5:56 AM，Submission ID c30eb84d-8212-4ab6-97a0-375b7ed253c9；需求提测&发版通知群 12-19 06:00 通报 ios Central 1.2.0 版本提审；多包统计 12-19 09:09 上包统计；Meego 7209734578）",
    "rejectTime": "1.1：2026-12-11 07:11（Apple 拒信邮件卡，Submission 9489cbab-116b-42f4-b387-9561c5f4bc73；Review date December 10, 2026；Version reviewed 1.1 (15)）",
    "rejectClause": "1.1：Guideline 3.1.2(c) - Business - Payments - Subscriptions（自动续订订阅须在 App 内提供可用的使用条款/EULA 链接，当前 App 内未加 EULA 链接）",
    "resubmitTime": "1.1.0：2026-12-11 11:19（Central 群曹博通报「We have submitted a new build…」已加订阅标题/时长/价格、隐私政策与 EULA 链接；11:54 同群贴 ASC iOS Submission Waiting for Review 截图，未显示 build/Submission 时间，重提时间按群消息时间记）\n1.1.0：2026-12-12 02:00（通知群张浩 @所有人 通报「ios Central 1.1.0版本已重新提审」；为该版本第二次重提，未附 ASC 截图/Submission，时间取群消息时间）",
    "approveTime": "2026-11-26（1.0）\n1.1.0：2026-12-14 01:11（Apple 过审邮件卡「Review of your Central - Squad Up & Play (iOS) submission is complete」，Accepted App Version 1.1 for iOS；Submission 664e2914-a774-4a75-95f2-bc14de0264b3；Submitted Dec 11 09:57 PST＝12-12 01:57 CST；01:13 杨广转贴至 Central 群）",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；2026-11-27提审时间补扫：当前版本在指定群及Apple邮件卡中未检出可核验的精确提审时间；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5478；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=78（12-11 07:20 Central 拒信卡）；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=80（12-11 09:38 王刚贴拒信全文）；https://applink.feishu.cn/client/thread/open?open_chat_id=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&open_thread_id=omt_187ee3635d4e9ce6（12-11 11:19 曹博重提说明）；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=91（11:54 ASC Waiting for Review 截图）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5504（12-12 02:00 张浩 1.1.0 重新提审通报）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5506（12-12 10:00 「12/11 发布记录」汇总复述）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5507（12-13 10:00 「12/12 发布记录」汇总复述 Central 1.1.0 已重新提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=94（12-14 01:13 Central 群 杨广 转发 Apple 过审邮件卡）",
-   "updated": "2026-12-14 10:07",
-   "note": "11-24 23:51 提审（Submission 3d011d17），11-26 02:41 过审，首发在架；收件 hafizr@upsilon.homes；台账 02:41 已回写 ready；已建子目录\n2026-12-11 02:25 Central 1.1.0 提审：需求提测&发版通知群张浩 @所有人 通报「ios Central 1.1.0版本提审了」（更新内容：划卡/Feed、聊天与击穿/视频/语音消息、金币/订阅、12.10 斗篷模式、埋点），附 wiki 需求链接 https://presence.feishu.cn/wiki/CxxhwFN3QiOdTBkv8c5cKX0tnqe；当前在架 1.0 保持不变。\n2026-12-11 07:11 Central 1.1 被拒（Guideline 3.1.2(c)：自动续订订阅须在 App 内提供可用 EULA 链接；Submission 9489cbab，Version reviewed 1.1 (15)）；09:38 王刚贴拒信全文并指出「App内没加EULA连接」，杨广要求加上后重提。当前提审版本保留 1.1.0，在架 1.0 不变；重提时间未见通报，待确认。\n2026-12-11 18:03 更正/补充：Central 1.1 拒审 3.1.2(c) 后已重提——11:19 曹博在 Central 群通报已提交新 build，购买流程补齐订阅标题/时长/价格、隐私政策与 EULA 链接（https://www.apple.com/legal/internet-services/itunes/dev/stdeula/），并附仅含本次代码改动的录屏；11:54 贴 ASC iOS Submission Waiting for Review 截图（Items Submitted 11，未显示版本/build）。重提时间按群消息时间 11:19 记；build 号与 Submission ID 未显示，待确认。在架 1.0 不变。\n2026-12-12 02:00 再次重提：需求提测&发版通知群张浩 @所有人「ios Central 1.1.0版本已重新提审」，更新内容同 12-11（划卡/Feed、聊天/击穿/视频/语音消息、金币/订阅、12.11 斗篷模式、埋点），附同一 wiki 需求链接；按重提追加于 I 列（12-11 11:19 首次重提保留）。提审版本 1.1.0 保留，在架 1.0 不变；本条未附 ASC 截图/Submission，待确认。\n2026-12-12 10:00 通知群 Leoyang「12/11 发布记录」汇总复述本包提审（同一事件，不重复追加提审/重提时间），仅补来源链接。\n2026-12-13 10:00 通知群 Leoyang「12/12 发布记录」汇总复述本包 1.1.0 已重新提审（与 12-12 02:00 同一事件，不重复追加重提时间），仅补来源链接。\n2026-12-14 01:11 Central 1.1 过审：Central 群 01:13 杨广转发 Apple 过审邮件卡（no_reply@email.apple.com），Accepted App Version 1.1 for iOS，Submission 664e2914-a774-4a75-95f2-bc14de0264b3，含内购 6 项与 3 档订阅，Submitted Dec 11 09:57 PST（＝12-12 01:57 CST，与 12-12 02:00 第二次重提通报一致）；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；2026-11-27提审时间补扫：当前版本在指定群及Apple邮件卡中未检出可核验的精确提审时间；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5478；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=78（12-11 07:20 Central 拒信卡）；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=80（12-11 09:38 王刚贴拒信全文）；https://applink.feishu.cn/client/thread/open?open_chat_id=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&open_thread_id=omt_187ee3635d4e9ce6（12-11 11:19 曹博重提说明）；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=91（11:54 ASC Waiting for Review 截图）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5504（12-12 02:00 张浩 1.1.0 重新提审通报）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5506（12-12 10:00 「12/11 发布记录」汇总复述）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5507（12-13 10:00 「12/12 发布记录」汇总复述 Central 1.1.0 已重新提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_e075c0f7b91c6cfdd07d85e1a23fbd45&position=94（12-14 01:13 Central 群 杨广 转发 Apple 过审邮件卡）；多包线晚会 12-19 05:56 曹博 ASC 截图（Submission ID c30eb84d-8212-4ab6-97a0-375b7ed253c9）；需求提测&发版通知群 12-19 06:00 通报 ios Central 1.2.0 版本提审；多包统计 12-19 09:09 上包统计；Meego 7209734578（Central 1.2，1.2版本已提审，12-19）",
+   "updated": "2026-12-20",
+   "note": "11-24 23:51 提审（Submission 3d011d17），11-26 02:41 过审，首发在架；收件 hafizr@upsilon.homes；台账 02:41 已回写 ready；已建子目录\n2026-12-11 02:25 Central 1.1.0 提审：需求提测&发版通知群张浩 @所有人 通报「ios Central 1.1.0版本提审了」（更新内容：划卡/Feed、聊天与击穿/视频/语音消息、金币/订阅、12.10 斗篷模式、埋点），附 wiki 需求链接 https://presence.feishu.cn/wiki/CxxhwFN3QiOdTBkv8c5cKX0tnqe；当前在架 1.0 保持不变。\n2026-12-11 07:11 Central 1.1 被拒（Guideline 3.1.2(c)：自动续订订阅须在 App 内提供可用 EULA 链接；Submission 9489cbab，Version reviewed 1.1 (15)）；09:38 王刚贴拒信全文并指出「App内没加EULA连接」，杨广要求加上后重提。当前提审版本保留 1.1.0，在架 1.0 不变；重提时间未见通报，待确认。\n2026-12-11 18:03 更正/补充：Central 1.1 拒审 3.1.2(c) 后已重提——11:19 曹博在 Central 群通报已提交新 build，购买流程补齐订阅标题/时长/价格、隐私政策与 EULA 链接（https://www.apple.com/legal/internet-services/itunes/dev/stdeula/），并附仅含本次代码改动的录屏；11:54 贴 ASC iOS Submission Waiting for Review 截图（Items Submitted 11，未显示版本/build）。重提时间按群消息时间 11:19 记；build 号与 Submission ID 未显示，待确认。在架 1.0 不变。\n2026-12-12 02:00 再次重提：需求提测&发版通知群张浩 @所有人「ios Central 1.1.0版本已重新提审」，更新内容同 12-11（划卡/Feed、聊天/击穿/视频/语音消息、金币/订阅、12.11 斗篷模式、埋点），附同一 wiki 需求链接；按重提追加于 I 列（12-11 11:19 首次重提保留）。提审版本 1.1.0 保留，在架 1.0 不变；本条未附 ASC 截图/Submission，待确认。\n2026-12-12 10:00 通知群 Leoyang「12/11 发布记录」汇总复述本包提审（同一事件，不重复追加提审/重提时间），仅补来源链接。\n2026-12-13 10:00 通知群 Leoyang「12/12 发布记录」汇总复述本包 1.1.0 已重新提审（与 12-12 02:00 同一事件，不重复追加重提时间），仅补来源链接。\n2026-12-14 01:11 Central 1.1 过审：Central 群 01:13 杨广转发 Apple 过审邮件卡（no_reply@email.apple.com），Accepted App Version 1.1 for iOS，Submission 664e2914-a774-4a75-95f2-bc14de0264b3，含内购 6 项与 3 档订阅，Submitted Dec 11 09:57 PST（＝12-12 01:57 CST，与 12-12 02:00 第二次重提通报一致）；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。\n2026-12-19 05:56 Central 1.2 提审（多包线晚会 ASC 截图 iOS Submission Waiting for Review，iOS App 1.2 / 1.2.0 (25)，Date Submitted Dec 19, 2026 5:56 AM，Submission ID c30eb84d-8212-4ab6-97a0-375b7ed253c9；需求提测&发版通知群 06:00 通报 ios Central 1.2.0 版本提审；补记 12-19 窗口漏记）；提审版本由 1.1.0 更新为 1.2，在架 1.1.0 不变，状态改为旧版在架／新版审核中。",
    "meego": [
     {
      "id": 7209734578,
@@ -2606,10 +2606,10 @@
    "meegoAhead": false,
    "currentStage": "提审中",
    "nextVersionMissing": false,
-   "reviewHours": 70.8,
-   "reviewHoursExact": true,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 52.2,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
@@ -2762,21 +2762,21 @@
    "platform": "iOS",
    "name": "Lantern - Night Stories",
    "row": 54,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.0",
-   "inReview": "1.0",
-   "currentVersion": "1.0",
-   "versionFamily": "1.0",
+   "inReview": "1.1",
+   "currentVersion": "1.1",
+   "versionFamily": "1.1",
    "hasInShelf": true,
-   "submitTime": "2026-11-25 22:32（1.0，群报已提审）",
+   "submitTime": "2026-11-25 22:32（1.0，群报已提审）；2026-12-18 18:49（1.1，多包统计 12-19 09:09 上包统计；需求提测&发版通知群 12-19 10:12「12/18 发布记录」列 Lantern 1.1.0 已提审；Meego 7181570076，12-18）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
    "approveTime": "2026-11-26（1.0）",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1553；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1587",
-   "updated": "2026-11-30 15:02",
-   "note": "11-25 22:29 提审（Submission b67f683a），11-26 03:16 过审，首发在架；收件 ridzuanl@hokju.quest；台账未收录；已建子目录；2026-11-30 11:18 多包线晚会群报1.0已过审，历史11-26过审记录保留；未检出关联Apple邮件卡，时间取群消息。",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1553；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1587；多包统计 12-19 09:09 上包统计；需求提测&发版通知群 12-19 10:12「12/18 发布记录」；多包统计 12-20 09:21 提审时长提醒；Meego 7181570076（Lantern 1.1，1.1版本已提审，12-18）",
+   "updated": "2026-12-20",
+   "note": "11-25 22:29 提审（Submission b67f683a），11-26 03:16 过审，首发在架；收件 ridzuanl@hokju.quest；台账未收录；已建子目录；2026-11-30 11:18 多包线晚会群报1.0已过审，历史11-26过审记录保留；未检出关联Apple邮件卡，时间取群消息。\n2026-12-18 18:49 Lantern 1.1 提审（多包统计 12-19 09:09 上包统计记 18:49 截图；需求提测&发版通知群 12-19 10:12「12/18 发布记录」列 Lantern 1.1.0 已提审；补记 12-19 窗口漏记）；提审版本由 1.0 更新为 1.1，在架 1.0 不变，状态改为旧版在架／新版审核中。",
    "meego": [
     {
      "id": 7181570076,
@@ -2802,10 +2802,10 @@
    "meegoAhead": false,
    "currentStage": "提审中",
    "nextVersionMissing": false,
-   "reviewHours": 1.5,
+   "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewAgeHours": 63.4,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
@@ -4555,21 +4555,21 @@
    "platform": "iOS",
    "name": "Nova:game bloc",
    "row": 95,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.1.0",
-   "inReview": "1.1.0",
-   "currentVersion": "1.1.0",
-   "versionFamily": "1.1",
+   "inReview": "1.2",
+   "currentVersion": "1.2",
+   "versionFamily": "1.2",
    "hasInShelf": true,
-   "submitTime": "时间未注明\n1.1.0：2026-12-12 07:42（需求提测&发版通知群 赵延杰 @所有人「Nova 1.1.0版本提审了」）",
+   "submitTime": "时间未注明\n1.1.0：2026-12-12 07:42（需求提测&发版通知群 赵延杰 @所有人「Nova 1.1.0版本提审了」）\n1.2：2026-12-19 03:11（多包线晚会 ASC 截图 iOS App 1.2.0 (25) Waiting for Review；需求提测&发版通知群 12-19 03:19 通报 Nova 1.2.0 提审；多包统计 12-19 09:09 上包统计；Meego 7210061031）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
    "approveTime": "2026-11-29 05:41（1.0，Apple邮件 eligible for distribution）\n1.1.0：2026-12-14 06:13（Apple 过审邮件卡「Review of your Nova:game bloc (iOS) submission is complete」，Accepted App Version 1.1.0 for iOS；Submission d0a88940-7e96-4be8-910d-2ff1748ff1ea；Submitted Dec 11 10:59 PST＝12-12 02:59 CST；07:05 李双成转贴至 Nova 群）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_0cc40e8cef13bab7c76c83b4cb935831&position=21；https://applink.feishu.cn/client/chat/open?openChatId=oc_0cc40e8cef13bab7c76c83b4cb935831&position=16；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5505（12-12 07:42 Nova 1.1.0 提审通报）；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1786（12-12 02:59 鲁亚龙 晚会群 ASC「Nova:game bloc」iOS Submission Waiting for Review，Items 11）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5507（12-13 10:00 「12/12 发布记录」汇总复述 Nova 1.1.0 提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_0cc40e8cef13bab7c76c83b4cb935831&position=53（12-14 07:05 Nova:game bloc 群 李双成 转发 Apple 过审邮件卡）",
-   "updated": "2026-12-14 10:07",
-   "note": "2026-11-29新增：1.0过审；Apple邮件未注明版本，版本由同Features群iOS 1.0工作项及群名称确认；Submission e87402c4-86fb-43f5-93d9-0a1ab6e8d960。\n2026-12-12 07:42 Nova 1.1.0 提审：通知群赵延杰 @所有人 通报，更新内容含新斗篷模式、金币/订阅、聊天/击穿/视频通话、列表划卡、UI 优化、要好评与地理位置授权引导、filter 更改，附 wiki 需求链接 MHdJwtZcpitpnQkyVTZcneoYnme。通告仅称「Nova」，按表内唯一 Nova 行（Nova:game bloc）匹配；提审版本由 1.0 更新为 1.1.0，在架 1.0 不变。\n2026-12-12 02:59 晚会群鲁亚龙贴 ASC 截图，页面顶部为「Nova:game bloc」，iOS Submission Waiting for Review（Items Submitted 11，未显示版本/build），据此确认 07:42 通报的「Nova」即本行包，名称匹配疑问解除；仍不显示版本号，提审版本沿用通报的 1.1.0。\n2026-12-13 10:00 通知群 Leoyang「12/12 发布记录」汇总复述本包 1.1.0 提审（与 12-12 07:42 同一事件，不重复追加提审时间），仅补来源链接。\n2026-12-14 06:13 Nova:game bloc 1.1.0 过审：Nova 群 07:05 李双成转发 Apple 过审邮件卡，Accepted App Version 1.1.0 for iOS，Submission d0a88940-7e96-4be8-910d-2ff1748ff1ea，含内购 6 项与 3 档订阅，Submitted Dec 11 10:59 PST（＝12-12 02:59 CST，与 12-12 07:42 提审通报吻合）；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_0cc40e8cef13bab7c76c83b4cb935831&position=21；https://applink.feishu.cn/client/chat/open?openChatId=oc_0cc40e8cef13bab7c76c83b4cb935831&position=16；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5505（12-12 07:42 Nova 1.1.0 提审通报）；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1786（12-12 02:59 鲁亚龙 晚会群 ASC「Nova:game bloc」iOS Submission Waiting for Review，Items 11）；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5507（12-13 10:00 「12/12 发布记录」汇总复述 Nova 1.1.0 提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_0cc40e8cef13bab7c76c83b4cb935831&position=53（12-14 07:05 Nova:game bloc 群 李双成 转发 Apple 过审邮件卡）；多包线晚会 12-19 03:11 鲁亚龙 ASC 截图（iOS App 1.2.0 (25)）；需求提测&发版通知群 12-19 03:19 通报 Nova 1.2.0 提审；多包统计 12-19 09:09 上包统计；Meego 7210061031（Nova 1.2，1.2版本已提审，12-19）",
+   "updated": "2026-12-20",
+   "note": "2026-11-29新增：1.0过审；Apple邮件未注明版本，版本由同Features群iOS 1.0工作项及群名称确认；Submission e87402c4-86fb-43f5-93d9-0a1ab6e8d960。\n2026-12-12 07:42 Nova 1.1.0 提审：通知群赵延杰 @所有人 通报，更新内容含新斗篷模式、金币/订阅、聊天/击穿/视频通话、列表划卡、UI 优化、要好评与地理位置授权引导、filter 更改，附 wiki 需求链接 MHdJwtZcpitpnQkyVTZcneoYnme。通告仅称「Nova」，按表内唯一 Nova 行（Nova:game bloc）匹配；提审版本由 1.0 更新为 1.1.0，在架 1.0 不变。\n2026-12-12 02:59 晚会群鲁亚龙贴 ASC 截图，页面顶部为「Nova:game bloc」，iOS Submission Waiting for Review（Items Submitted 11，未显示版本/build），据此确认 07:42 通报的「Nova」即本行包，名称匹配疑问解除；仍不显示版本号，提审版本沿用通报的 1.1.0。\n2026-12-13 10:00 通知群 Leoyang「12/12 发布记录」汇总复述本包 1.1.0 提审（与 12-12 07:42 同一事件，不重复追加提审时间），仅补来源链接。\n2026-12-14 06:13 Nova:game bloc 1.1.0 过审：Nova 群 07:05 李双成转发 Apple 过审邮件卡，Accepted App Version 1.1.0 for iOS，Submission d0a88940-7e96-4be8-910d-2ff1748ff1ea，含内购 6 项与 3 档订阅，Submitted Dec 11 10:59 PST（＝12-12 02:59 CST，与 12-12 07:42 提审通报吻合）；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。\n2026-12-19 03:11 Nova:game bloc 1.2 提审（多包线晚会 ASC 截图 iOS App 1.2.0 (25) Waiting for Review；需求提测&发版通知群 03:19 通报 Nova 1.2.0 提审；补记 12-19 窗口漏记）；提审版本由 1.1.0 更新为 1.2，在架 1.1.0 不变，状态改为旧版在架／新版审核中。",
    "meego": [
     {
      "id": 7210061031,
@@ -4605,10 +4605,10 @@
    "meegoAhead": false,
    "currentStage": "提审中",
    "nextVersionMissing": false,
-   "reviewHours": 46.5,
-   "reviewHoursExact": true,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 55.0,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 491.8,
+   "reviewAgeHours": 504.5,
    "reviewAgeExact": true
   },
   {
@@ -5901,7 +5901,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 245.7,
+   "reviewAgeHours": 258.4,
    "reviewAgeExact": true
   },
   {
@@ -6832,7 +6832,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 117.9,
+   "reviewAgeHours": 130.6,
    "reviewAgeExact": true
   },
   {
@@ -7095,46 +7095,56 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 435.7,
+   "reviewAgeHours": 448.5,
    "reviewAgeExact": true
   },
   {
    "platform": "iOS",
    "name": "Elise",
    "row": 203,
-   "statusRaw": "审核中",
-   "statusGroup": "提审中",
-   "inShelf": "",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0",
    "inReview": "1.0",
    "currentVersion": "1.0",
    "versionFamily": "1.0",
-   "hasInShelf": false,
-   "submitTime": "2026-12-01 14:38（1.0，12-17 11:04 提醒）；2026-12-08 重提（按日期起算，精确时间未注明，11:34 提醒）",
-   "rejectTime": "",
-   "rejectClause": "",
-   "resubmitTime": "",
-   "approveTime": "",
-   "source": "Meego 7182463217（等待审核中，12-02）；多包统计 12-17 提醒",
-   "updated": "2026-12-17",
-   "note": "负责人 王艾虎；14 天无 Apple 回执，需核 ASC",
+   "hasInShelf": true,
+   "submitTime": "2026-12-01 14:38（1.0，12-17 11:04 提醒）；2026-12-05 15:30 重提（多包统计 12-20 09:15 上包统计；Elise 群 12-05 15:32 通报「Elise 1.0 版本已重新提交」；原记 12-08 有误已更正）",
+   "rejectTime": "1.0：2026-12-05 10:29（多包统计 12-20 09:15 上包统计；Apple 拒信邮件卡 12-05 13:48 进 Elise【原名 Elodie】群「There's an issue with your Elise: courier (iOS) submission」）",
+   "rejectClause": "1.0：未注明（待补充）（SI 2ab28a8b；多包统计 12-20 09:15 上包统计记条款空）",
+   "resubmitTime": "1.0：2026-12-05 15:30（多包统计 12-20 09:15 上包统计；Elise 群 12-05 15:32 通报已重新提交）",
+   "approveTime": "2026-12-20 07:31（1.0 首发，多包统计 12-20 09:15 上包统计；Apple 过审邮件卡 08:13 进 Elise【原名 Elodie】群「Review of your Elise: courier (iOS) submission is complete」；07:31 另有 Welcome to the App Store 一封）",
+   "source": "Meego 7182463217（等待审核中，12-02）；多包统计 12-17 提醒；多包统计 12-20 09:15 上包统计；Apple 过审邮件卡（Elise【原名 Elodie】群 12-20 08:13）；Elise 群 12-05 15:32 通报重提",
+   "updated": "2026-12-20",
+   "note": "负责人 王艾虎；14 天无 Apple 回执，需核 ASC\n2026-12-20 07:31 Elise 1.0 过审（多包统计 12-20 09:15 上包统计记 07:31 放行；Apple 过审邮件卡 08:13 进 Elise【原名 Elodie】群）；12-01 14:38 提审 → 12-05 10:29 被拒（条款空）→ 12-05 15:30 同 SI 2ab28a8b 重提 → 12-20 07:31 放行，重审约 15 天；在架版本由空更新为 1.0，提审版本 1.0 保留，状态改为在架／已过审；原记 12-08 重提更正为 12-05。",
    "meego": [
+    {
+     "id": 7227704905,
+     "name": "Elise 1.1",
+     "version": "1.1",
+     "status": "待开发",
+     "stage": "待开发",
+     "stageGroup": "待开发",
+     "updated": "2026-12-21",
+     "ops": "杨广"
+    },
     {
      "id": 7182463217,
      "name": "Elise",
      "version": "1.0",
-     "status": "等待审核中",
-     "stage": "等待审核中",
-     "stageGroup": "提审中",
-     "updated": "2026-12-02",
-     "ops": "祁雨清,李梓萌"
+     "status": "1.0版本已结束",
+     "stage": "已结束",
+     "stageGroup": "已结束",
+     "updated": "2026-12-21",
+     "ops": ""
     }
    ],
    "meegoAhead": false,
-   "currentStage": "提审中",
+   "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 309.4,
+   "reviewHours": 352.0,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
    "reviewAgeExact": false
   },
   {
@@ -7368,7 +7378,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 435.7,
+   "reviewAgeHours": 448.5,
    "reviewAgeExact": true
   },
   {
@@ -7407,7 +7417,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 101.5,
+   "reviewAgeHours": 114.2,
    "reviewAgeExact": true
   },
   {
@@ -7446,7 +7456,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 92.3,
+   "reviewAgeHours": 105.0,
    "reviewAgeExact": true
   },
   {
@@ -7534,7 +7544,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 630.6,
+   "reviewAgeHours": 643.3,
    "reviewAgeExact": true
   },
   {
@@ -7651,7 +7661,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 118.9,
+   "reviewAgeHours": 131.6,
    "reviewAgeExact": true
   },
   {
@@ -8058,27 +8068,27 @@
    "platform": "iOS",
    "name": "Mobile Warclans",
    "row": 226,
-   "statusRaw": "已拒审",
-   "statusGroup": "已拒审",
-   "inShelf": "",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0",
    "inReview": "1.0",
    "currentVersion": "1.0",
    "versionFamily": "1.0",
-   "hasInShelf": false,
-   "submitTime": "时间未注明",
+   "hasInShelf": true,
+   "submitTime": "时间未注明（原提审）；2026-12-18 12:16（1.0 重提，Apple 过审邮件 Submitted Dec 17 20:16 PST＝12-18 12:16 CST；多包统计 12-20 09:15 上包统计）",
    "rejectTime": "1.0：2026-12-18 03:58（多包统计 12-18 09:15 上包统计）",
    "rejectClause": "1.0：未注明（待补充）（SI 23927726）",
-   "resubmitTime": "",
-   "approveTime": "",
-   "source": "多包统计 12-18 09:15 上包统计（卡片未载 Guideline，SI 23927726）；Meego 7211844665（Warclans，邮箱转发配置，12-17）",
-   "updated": "2026-12-18",
-   "note": "游戏·刘亚奇；App Store 名 Mobile Warclans；本轮全量会话扫描未检出 Apple 拒信卡，以日报为准，待核",
+   "resubmitTime": "1.0：2026-12-18 12:16（多包统计 12-20 09:15 上包统计；Apple 过审邮件 Submitted Dec 17 20:16 PST）",
+   "approveTime": "2026-12-20 00:51（1.0 首发，多包统计 12-20 09:15 上包统计；未检出 Apple 过审邮件卡）",
+   "source": "多包统计 12-18 09:15 上包统计（卡片未载 Guideline，SI 23927726）；Meego 7211844665（Warclans，邮箱转发配置，12-17）；多包统计 12-20 09:15 上包统计（1.0 过审，SI 23927726，12-18 12:16 重提）",
+   "updated": "2026-12-20",
+   "note": "游戏·刘亚奇；App Store 名 Mobile Warclans；本轮全量会话扫描未检出 Apple 拒信卡，以日报为准，待核\n2026-12-20 00:51 Mobile Warclans 1.0 过审（多包统计 12-20 09:15 上包统计：同一 SI 23927726 于 12-18 03:58 被拒 → 12-18 12:16 重提 → 12-20 00:51 放行，重审约 36.5 小时；本轮全量会话扫描未检出 Apple 过审邮件卡，以日报为准）；在架版本由空更新为 1.0，提审版本 1.0 保留，状态改为在架／已过审。",
    "meego": [],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
+   "nextVersionMissing": true,
+   "reviewHours": 36.6,
+   "reviewHoursExact": true,
    "reviewAgeHours": null,
    "reviewAgeExact": false
   },
@@ -8118,7 +8128,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 71.6,
+   "reviewAgeHours": 84.3,
    "reviewAgeExact": true
   },
   {
@@ -8157,7 +8167,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 70.6,
+   "reviewAgeHours": 83.4,
    "reviewAgeExact": true
   },
   {
@@ -8196,7 +8206,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 69.7,
+   "reviewAgeHours": 82.4,
    "reviewAgeExact": true
   },
   {
@@ -8235,7 +8245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 69.4,
+   "reviewAgeHours": 82.1,
    "reviewAgeExact": true
   },
   {
@@ -8274,7 +8284,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 68.2,
+   "reviewAgeHours": 80.9,
    "reviewAgeExact": true
   },
   {
@@ -8313,7 +8323,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 67.9,
+   "reviewAgeHours": 80.6,
    "reviewAgeExact": true
   },
   {
@@ -8352,7 +8362,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 67.3,
+   "reviewAgeHours": 80.1,
    "reviewAgeExact": true
   },
   {
@@ -8391,7 +8401,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 67.1,
+   "reviewAgeHours": 79.9,
    "reviewAgeExact": true
   }
  ],
@@ -8620,9 +8630,9 @@
   {
    "id": 7211844665,
    "name": "Warclans",
-   "status": "邮箱转发配置",
-   "updated": "2026-12-18",
-   "ops": "崔坤钰,张毅,张琪,刘亚奇",
+   "status": "1.0版本已结束",
+   "updated": "2026-12-21",
+   "ops": "",
    "version": "",
    "base": "Warclans",
    "key": "warclans"
