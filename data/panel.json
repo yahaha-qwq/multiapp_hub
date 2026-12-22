@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22 10:10",
+  "generatedAt": "2026-12-22 20:10",
   "sheetRevision": 149,
   "sheetRows": 458,
-  "meegoTotal": 402,
+  "meegoTotal": 403,
   "meegoTerminated": 16,
   "meegoAhead": 0,
-  "unmatchedMeego": 80,
+  "unmatchedMeego": 81,
   "matchedMeego": 322
  },
  "packages": [
@@ -416,11 +416,11 @@
      "id": 7164740032,
      "name": "Quad 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
-     "updated": "2026-12-03",
-     "ops": "谭淦荣,李双成,王刚,杨广"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-22",
+     "ops": "马晨晨,宋进锋,周永国,游健新"
     },
     {
      "id": 7187604901,
@@ -454,7 +454,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 51.7,
    "reviewHoursExact": true,
@@ -635,7 +635,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 488.8,
+   "reviewAgeHours": 498.8,
    "reviewAgeExact": true
   },
   {
@@ -881,7 +881,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 78.9,
+   "reviewAgeHours": 88.9,
    "reviewAgeExact": true
   },
   {
@@ -1075,11 +1075,11 @@
      "id": 7196233883,
      "name": "Taste 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
-     "updated": "2026-12-04",
-     "ops": "杨广,谭淦荣,李双成,王刚"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-22",
+     "ops": "马晨晨,李双成,周永国,游健新"
     },
     {
      "id": 7162564107,
@@ -1113,11 +1113,11 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 153.0,
+   "reviewAgeHours": 163.0,
    "reviewAgeExact": true
   },
   {
@@ -1176,7 +1176,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 514.7,
+   "reviewAgeHours": 524.7,
    "reviewAgeExact": true
   },
   {
@@ -1559,7 +1559,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 582.3,
+   "reviewAgeHours": 592.3,
    "reviewAgeExact": true
   },
   {
@@ -1794,7 +1794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 161.1,
+   "reviewAgeHours": 171.1,
    "reviewAgeExact": true
   },
   {
@@ -1843,7 +1843,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 630.8,
+   "reviewAgeHours": 640.8,
    "reviewAgeExact": true
   },
   {
@@ -1919,11 +1919,11 @@
      "id": 7215536719,
      "name": "Reid 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
-     "updated": "2026-12-17",
-     "ops": "杨广,谭淦荣,李双成,王刚"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-22",
+     "ops": "马晨晨,金兵,周永国,游健新"
     },
     {
      "id": 7176255845,
@@ -1947,7 +1947,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 51.8,
    "reviewHoursExact": true,
@@ -2000,7 +2000,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 157.1,
+   "reviewAgeHours": 167.1,
    "reviewAgeExact": true
   },
   {
@@ -2245,7 +2245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 128.4,
+   "reviewAgeHours": 138.4,
    "reviewAgeExact": true
   },
   {
@@ -2500,7 +2500,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 157.7,
+   "reviewAgeHours": 167.7,
    "reviewAgeExact": true
   },
   {
@@ -2608,7 +2608,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 76.2,
+   "reviewAgeHours": 86.2,
    "reviewAgeExact": true
   },
   {
@@ -2804,7 +2804,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 87.4,
+   "reviewAgeHours": 97.4,
    "reviewAgeExact": true
   },
   {
@@ -2831,11 +2831,11 @@
      "id": 7215769153,
      "name": "Sona 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
-     "updated": "2026-12-21",
-     "ops": "杨广,谭淦荣,李双成,王刚"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-22",
+     "ops": "马晨晨,郁旭辉,周永国,游健新"
     },
     {
      "id": 7181183313,
@@ -2859,7 +2859,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 69.9,
    "reviewHoursExact": true,
@@ -2890,11 +2890,11 @@
      "id": 7181370912,
      "name": "Drift 1.1",
      "version": "1.1",
-     "status": "测试中",
-     "stage": "测试中",
-     "stageGroup": "测试中",
-     "updated": "2026-12-21",
-     "ops": "詹英铎,祁阳阳,康文娟,高攀,宋进锋,马晨晨,周永国,游健新,张琪"
+     "status": "1.1版本已提审",
+     "stage": "已提审",
+     "stageGroup": "提审中",
+     "updated": "2026-12-22",
+     "ops": "周永国,游健新,马晨晨"
     },
     {
      "id": 7177879005,
@@ -2908,11 +2908,11 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "测试中",
+   "currentStage": "提审中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 11.7,
+   "reviewAgeHours": 21.7,
    "reviewAgeExact": true
   },
   {
@@ -4607,7 +4607,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 79.0,
+   "reviewAgeHours": 89.0,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 528.5,
+   "reviewAgeHours": 538.5,
    "reviewAgeExact": true
   },
   {
@@ -4928,11 +4928,11 @@
      "id": 7216123347,
      "name": "Nival 1.2",
      "version": "1.2",
-     "status": "待开始1.2版本",
-     "stage": "待开始",
-     "stageGroup": "待开发",
-     "updated": "2026-12-18",
-     "ops": "李双成,王刚,杨广,谭淦荣"
+     "status": "开发中",
+     "stage": "开发中",
+     "stageGroup": "开发中",
+     "updated": "2026-12-22",
+     "ops": "马晨晨,鲁亚龙,周永国,游健新"
     },
     {
      "id": 7187182049,
@@ -4956,7 +4956,7 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "待开发",
+   "currentStage": "开发中",
    "nextVersionMissing": false,
    "reviewHours": 53.0,
    "reviewHoursExact": true,
@@ -5330,11 +5330,11 @@
      "id": 7191494001,
      "name": "Nora 1.1",
      "version": "1.1",
-     "status": "测试中",
-     "stage": "测试中",
-     "stageGroup": "测试中",
-     "updated": "2026-12-15",
-     "ops": "詹英铎,祁阳阳,康文娟,高攀,黄亚冲,马晨晨,周永国,游健新,张琪"
+     "status": "1.1版本已提审",
+     "stage": "已提审",
+     "stageGroup": "提审中",
+     "updated": "2026-12-22",
+     "ops": "周永国,游健新,马晨晨"
     },
     {
      "id": 7182488710,
@@ -5348,11 +5348,11 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "测试中",
+   "currentStage": "提审中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 12.1,
+   "reviewAgeHours": 22.1,
    "reviewAgeExact": true
   },
   {
@@ -5901,7 +5901,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 282.4,
+   "reviewAgeHours": 292.4,
    "reviewAgeExact": true
   },
   {
@@ -6832,7 +6832,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 154.6,
+   "reviewAgeHours": 164.6,
    "reviewAgeExact": true
   },
   {
@@ -7095,7 +7095,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 472.5,
+   "reviewAgeHours": 482.5,
    "reviewAgeExact": true
   },
   {
@@ -7378,7 +7378,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 472.5,
+   "reviewAgeHours": 482.5,
    "reviewAgeExact": true
   },
   {
@@ -7417,7 +7417,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 138.2,
+   "reviewAgeHours": 148.2,
    "reviewAgeExact": true
   },
   {
@@ -7456,7 +7456,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 129.0,
+   "reviewAgeHours": 139.0,
    "reviewAgeExact": true
   },
   {
@@ -7544,7 +7544,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 667.3,
+   "reviewAgeHours": 677.3,
    "reviewAgeExact": true
   },
   {
@@ -7661,7 +7661,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 155.6,
+   "reviewAgeHours": 165.6,
    "reviewAgeExact": true
   },
   {
@@ -7691,7 +7691,7 @@
      "status": "等待审核中",
      "stage": "等待审核中",
      "stageGroup": "提审中",
-     "updated": "2026-12-10",
+     "updated": "2026-12-22",
      "ops": "祁雨清,李梓萌"
     }
    ],
@@ -8128,7 +8128,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 108.3,
+   "reviewAgeHours": 118.3,
    "reviewAgeExact": true
   },
   {
@@ -8167,7 +8167,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 107.4,
+   "reviewAgeHours": 117.4,
    "reviewAgeExact": true
   },
   {
@@ -8206,7 +8206,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 106.4,
+   "reviewAgeHours": 116.4,
    "reviewAgeExact": true
   },
   {
@@ -8245,7 +8245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 106.1,
+   "reviewAgeHours": 116.1,
    "reviewAgeExact": true
   },
   {
@@ -8284,7 +8284,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 104.9,
+   "reviewAgeHours": 114.9,
    "reviewAgeExact": true
   },
   {
@@ -8323,7 +8323,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 104.6,
+   "reviewAgeHours": 114.6,
    "reviewAgeExact": true
   },
   {
@@ -8362,7 +8362,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 104.1,
+   "reviewAgeHours": 114.1,
    "reviewAgeExact": true
   },
   {
@@ -8401,7 +8401,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 103.9,
+   "reviewAgeHours": 113.9,
    "reviewAgeExact": true
   },
   {
@@ -8475,11 +8475,21 @@
  "meegoAhead": [],
  "meegoUnmatched": [
   {
+   "id": 7236645047,
+   "name": "Android Waffle v1.2",
+   "status": "设计中",
+   "updated": "2026-12-22",
+   "ops": "梁锋,杨广",
+   "version": "1.2",
+   "base": "Android Waffle",
+   "key": "android"
+  },
+  {
    "id": 7232032509,
    "name": "Penny - warm porch",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,张琪,崔坤钰,张毅,景壮壮",
+   "ops": "张琪,崔坤钰,张毅,景壮壮",
    "version": "",
    "base": "Penny - warm porch",
    "key": "penny"
@@ -8487,9 +8497,9 @@
   {
    "id": 7231731484,
    "name": "Mara - open notebook",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,李梓萌,祁雨清,崔坤钰,张毅,张琪,郁旭辉",
+   "ops": "崔坤钰,张毅,张琪,郁旭辉",
    "version": "",
    "base": "Mara - open notebook",
    "key": "mara"
@@ -8497,9 +8507,9 @@
   {
    "id": 7231581306,
    "name": "Mae Canvas",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,郁旭辉",
+   "ops": "张琪,崔坤钰,张毅,郁旭辉",
    "version": "",
    "base": "Mae Canvas",
    "key": "mae"
@@ -8507,9 +8517,9 @@
   {
    "id": 7227362331,
    "name": "Luna - moonlit trail",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,鲁亚龙",
+   "ops": "张琪,崔坤钰,张毅,鲁亚龙",
    "version": "",
    "base": "Luna - moonlit trail",
    "key": "luna"
@@ -8517,9 +8527,9 @@
   {
    "id": 7231081420,
    "name": "Lara - little detour",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,鲁亚龙",
+   "ops": "张琪,崔坤钰,张毅,鲁亚龙",
    "version": "",
    "base": "Lara - little detour",
    "key": "lara"
@@ -8527,9 +8537,9 @@
   {
    "id": 7227740425,
    "name": "Emma Harbor",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,金兵",
+   "ops": "张琪,崔坤钰,张毅,金兵",
    "version": "",
    "base": "Emma Harbor",
    "key": "emma"
@@ -8537,9 +8547,9 @@
   {
    "id": 7231543699,
    "name": "Paige Compass",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,李梓萌,祁雨清,崔坤钰,张毅,张琪,金兵",
+   "ops": "崔坤钰,张毅,张琪,金兵",
    "version": "",
    "base": "Paige Compass",
    "key": "paige"
@@ -8547,9 +8557,9 @@
   {
    "id": 7231011387,
    "name": "Leila Meadow",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,祁雨清,李梓萌,崔坤钰,张毅,张琪,李双成",
+   "ops": "崔坤钰,张毅,张琪,李双成",
    "version": "",
    "base": "Leila Meadow",
    "key": "leila"
@@ -8557,9 +8567,9 @@
   {
    "id": 7231081417,
    "name": "Claire - paper map",
-   "status": "开发中",
+   "status": "邮箱转发配置",
    "updated": "2026-12-22",
-   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,李双成",
+   "ops": "张琪,崔坤钰,张毅,李双成",
    "version": "",
    "base": "Claire - paper map",
    "key": "claire"
@@ -8668,7 +8678,7 @@
    "id": 7231970995,
    "name": "Annie - quiet mornings",
    "status": "待开发",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "ops": "杨广",
    "version": "",
    "base": "Annie - quiet mornings",
@@ -8677,9 +8687,9 @@
   {
    "id": 7227436686,
    "name": "Velvet Room",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "左永杰,刘亚奇",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "李梓萌,李国伟",
    "version": "",
    "base": "Velvet Room",
    "key": "velvet"
@@ -8687,9 +8697,9 @@
   {
    "id": 7215640530,
    "name": "Kayla - somewhere new",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "郑佳瑶,熊雨欣,张琪,崔坤钰,张毅,景壮壮",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "张琪,崔坤钰,张毅,景壮壮",
    "version": "",
    "base": "Kayla - somewhere new",
    "key": "kayla"
@@ -8697,9 +8707,9 @@
   {
    "id": 7215677041,
    "name": "Lisa - time well spent",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "熊雨欣,郑佳瑶,张毅,崔坤钰,张琪,曹博",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "张毅,崔坤钰,张琪,曹博",
    "version": "",
    "base": "Lisa - time well spent",
    "key": "lisa"
@@ -8707,9 +8717,9 @@
   {
    "id": 7215632542,
    "name": "Isla - peace of mind",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "熊雨欣,郑佳瑶,张琪,崔坤钰,张毅,曹博",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "张琪,崔坤钰,张毅,曹博",
    "version": "",
    "base": "Isla - peace of mind",
    "key": "isla"
@@ -8717,9 +8727,9 @@
   {
    "id": 7215367180,
    "name": "Heather - better days",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "郑佳瑶,熊雨欣,崔坤钰,张毅,张琪,黄亚冲",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "崔坤钰,张毅,张琪,黄亚冲",
    "version": "",
    "base": "Heather - better days",
    "key": "heather"
@@ -8727,9 +8737,9 @@
   {
    "id": 7215854004,
    "name": "Harper - room to grow",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "熊雨欣,郑佳瑶,张琪,崔坤钰,张毅,黄亚冲",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "张琪,崔坤钰,张毅,黄亚冲",
    "version": "",
    "base": "Harper - room to grow",
    "key": "harper"
@@ -9027,9 +9037,9 @@
   {
    "id": 7205876499,
    "name": "Amanda",
-   "status": "开发中",
-   "updated": "2026-12-21",
-   "ops": "熊雨欣,郑佳瑶,祁雨清,李梓萌,崔坤钰,张毅,张琪,景壮壮",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "李梓萌,崔坤钰,张毅,张琪,景壮壮",
    "version": "",
    "base": "Amanda",
    "key": "amanda"
@@ -9037,9 +9047,9 @@
   {
    "id": 7206162546,
    "name": "Avery",
-   "status": "开发中",
-   "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,张琪,崔坤钰,张毅,景壮壮",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "李梓萌,张琪,崔坤钰,张毅,景壮壮",
    "version": "",
    "base": "Avery",
    "key": "avery"
@@ -9047,9 +9057,9 @@
   {
    "id": 7205851954,
    "name": "Ashley",
-   "status": "开发中",
-   "updated": "2026-12-17",
-   "ops": "熊雨欣,郑佳瑶,张琪,张毅,崔坤钰,曹博",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-22",
+   "ops": "李梓萌,张琪,张毅,崔坤钰,曹博",
    "version": "",
    "base": "Ashley",
    "key": "ashley"
