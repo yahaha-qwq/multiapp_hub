@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22 20:10",
-  "sheetRevision": 149,
+  "generatedAt": "2026-12-23 10:10",
+  "sheetRevision": 150,
   "sheetRows": 458,
-  "meegoTotal": 403,
-  "meegoTerminated": 16,
+  "meegoTotal": 404,
+  "meegoTerminated": 17,
   "meegoAhead": 0,
-  "unmatchedMeego": 81,
+  "unmatchedMeego": 82,
   "matchedMeego": 322
  },
  "packages": [
@@ -635,7 +635,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 498.8,
+   "reviewAgeHours": 512.8,
    "reviewAgeExact": true
   },
   {
@@ -881,7 +881,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 88.9,
+   "reviewAgeHours": 102.9,
    "reviewAgeExact": true
   },
   {
@@ -1117,7 +1117,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 163.0,
+   "reviewAgeHours": 177.0,
    "reviewAgeExact": true
   },
   {
@@ -1176,7 +1176,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 524.7,
+   "reviewAgeHours": 538.7,
    "reviewAgeExact": true
   },
   {
@@ -1559,7 +1559,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 592.3,
+   "reviewAgeHours": 606.3,
    "reviewAgeExact": true
   },
   {
@@ -1794,7 +1794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 171.1,
+   "reviewAgeHours": 185.1,
    "reviewAgeExact": true
   },
   {
@@ -1843,7 +1843,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 640.8,
+   "reviewAgeHours": 654.8,
    "reviewAgeExact": true
   },
   {
@@ -2000,7 +2000,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 167.1,
+   "reviewAgeHours": 181.1,
    "reviewAgeExact": true
   },
   {
@@ -2245,7 +2245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 138.4,
+   "reviewAgeHours": 152.4,
    "reviewAgeExact": true
   },
   {
@@ -2500,7 +2500,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 167.7,
+   "reviewAgeHours": 181.7,
    "reviewAgeExact": true
   },
   {
@@ -2530,7 +2530,7 @@
      "status": "开发中",
      "stage": "开发中",
      "stageGroup": "开发中",
-     "updated": "2026-12-15",
+     "updated": "2026-12-22",
      "ops": "黄亚冲,周永国,游健新,张琪"
     },
     {
@@ -2608,7 +2608,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 86.2,
+   "reviewAgeHours": 100.2,
    "reviewAgeExact": true
   },
   {
@@ -2804,7 +2804,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 97.4,
+   "reviewAgeHours": 111.4,
    "reviewAgeExact": true
   },
   {
@@ -2912,7 +2912,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 21.7,
+   "reviewAgeHours": 35.7,
    "reviewAgeExact": true
   },
   {
@@ -4607,7 +4607,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 89.0,
+   "reviewAgeHours": 103.0,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 538.5,
+   "reviewAgeHours": 552.5,
    "reviewAgeExact": true
   },
   {
@@ -5352,7 +5352,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 22.1,
+   "reviewAgeHours": 36.1,
    "reviewAgeExact": true
   },
   {
@@ -5901,7 +5901,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 292.4,
+   "reviewAgeHours": 306.4,
    "reviewAgeExact": true
   },
   {
@@ -6832,7 +6832,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 164.6,
+   "reviewAgeHours": 178.6,
    "reviewAgeExact": true
   },
   {
@@ -7095,7 +7095,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 482.5,
+   "reviewAgeHours": 496.5,
    "reviewAgeExact": true
   },
   {
@@ -7190,36 +7190,36 @@
    "platform": "iOS",
    "name": "Hannah",
    "row": 205,
-   "statusRaw": "审核中",
-   "statusGroup": "提审中",
-   "inShelf": "",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0",
    "inReview": "1.0",
    "currentVersion": "1.0",
    "versionFamily": "1.0",
-   "hasInShelf": false,
+   "hasInShelf": true,
    "submitTime": "时间未注明",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "",
-   "source": "Meego 7205901907（等待审核中，12-17）",
-   "updated": "2026-12-17",
-   "note": "",
+   "approveTime": "2026-12-23 06:36（多包统计 12-23 09:10 上包统计；1.0 首发，Review complete／eligible for distribution，已在架）",
+   "source": "Meego 7205901907（等待审核中，12-17）；多包统计 12-23 09:10 上包统计（Hannah - The Hold 1.0 过审 06:36，游戏 · 刘亚奇）；Meego 7205901907 状态「1.0版本已结束」（12-23）",
+   "updated": "2026-12-23",
+   "note": "2026-12-23 06:36 Hannah - The Hold 1.0 过审（多包统计 12-23 09:10 上包统计；1.0 首发，已在架）；负责人 刘亚奇（游戏）；Meego 7205901907 状态「1.0版本已结束」。提审时间仍无精确来源，保留「时间未注明」。",
    "meego": [
     {
      "id": 7205901907,
      "name": "Hannah",
      "version": "1.0",
-     "status": "等待审核中",
-     "stage": "等待审核中",
-     "stageGroup": "提审中",
-     "updated": "2026-12-17",
-     "ops": "祁雨清,李梓萌"
+     "status": "1.0版本已结束",
+     "stage": "已结束",
+     "stageGroup": "已结束",
+     "updated": "2026-12-23",
+     "ops": ""
     }
    ],
    "meegoAhead": false,
-   "currentStage": "提审中",
-   "nextVersionMissing": false,
+   "currentStage": "",
+   "nextVersionMissing": true,
    "reviewHours": null,
    "reviewHoursExact": false,
    "reviewAgeHours": null,
@@ -7378,7 +7378,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 482.5,
+   "reviewAgeHours": 496.5,
    "reviewAgeExact": true
   },
   {
@@ -7417,7 +7417,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 148.2,
+   "reviewAgeHours": 162.2,
    "reviewAgeExact": true
   },
   {
@@ -7456,7 +7456,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 139.0,
+   "reviewAgeHours": 153.0,
    "reviewAgeExact": true
   },
   {
@@ -7544,7 +7544,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 677.3,
+   "reviewAgeHours": 691.3,
    "reviewAgeExact": true
   },
   {
@@ -7661,28 +7661,28 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 165.6,
+   "reviewAgeHours": 179.6,
    "reviewAgeExact": true
   },
   {
    "platform": "iOS",
    "name": "Megan",
    "row": 217,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
-   "inShelf": "1.0",
+   "statusRaw": "已拒审",
+   "statusGroup": "已拒审",
+   "inShelf": "",
    "inReview": "1.0",
    "currentVersion": "1.0",
    "versionFamily": "1.0",
-   "hasInShelf": true,
-   "submitTime": "时间未注明",
-   "rejectTime": "",
-   "rejectClause": "",
+   "hasInShelf": false,
+   "submitTime": "2026-12-10 21:07（多包统计 12-11 17:20 上包统计 Megan 1.0.0；多包线晚会 12-11 05:07 图文「Megan 1.0.0 已提审」）",
+   "rejectTime": "1.0：2026-12-22 10:09（Megan - [Features同步群] 12-22 18:25 ASC 截图，Apple 消息 Today 10:09 AM；18:10 虚拟邮箱转发「There's an issue with your Megan: snow kart racing (iOS)」卡片）",
+   "rejectClause": "1.0：Guideline 2.5.19 - Performance - Software Requirements（声明为卡丁车竞速但二进制含审核期间无法触达的隐藏额外功能；依据 Features同步群 ASC 截图）",
    "resubmitTime": "",
-   "approveTime": "2026-12-11（多包统计 12-17 11:04 提醒注：经聊天记录核对 Megan 1.0 已于 12-11 过审，精确时间未注明；台账状态待修）",
-   "source": "Meego 7192220394（等待审核中，12-10）；多包统计 12-17 提醒",
-   "updated": "2026-12-17",
-   "note": "",
+   "approveTime": "",
+   "source": "Meego 7192220394（等待审核中，12-10）；多包统计 12-17 提醒；Megan - [Features同步群] 12-22 18:10 虚拟邮箱转发「There's an issue with your Megan: snow kart racing (iOS)」拒信卡片、18:25/18:26 郁旭辉 ASC 截图（iOS App 1.0.0 (1) Rejected，Guideline 2.5.19，Today 10:09 AM）；多包统计 12-23 09:10 上包统计（Megan: snow kart racing 被拒 10:09，条款由 ASC 截图确认）；多包统计 12-11 17:20 上包统计（Megan 1.0.0 提审 21:07）",
+   "updated": "2026-12-23",
+   "note": "2026-12-22 10:09 Megan: snow kart racing（女包 Megan）1.0 被拒：Guideline 2.5.19（隐藏特性——声明为卡丁车竞速但二进制含审核时无法触达的额外功能）。依据 Megan - [Features同步群] 12-22 18:10 虚拟邮箱转发拒信卡片（标题 There's an issue with your Megan: snow kart racing (iOS)）及 18:25/18:26 郁旭辉 ASC 截图（iOS App 1.0.0 (1) Rejected、Today 10:09 AM）；郁旭辉称疑受同账号 Dina: Craving Extended Review 2.5.19 牵连。多包统计 12-23 09:10 上包统计同记（条款由 ASC 截图确认）。\n更正：原记「2026-12-11 过审、在架 1.0」源自台账备注（无 Apple 原文回执，12-17/12-19 提醒已标注待补 SI）；Apple 12-22 拒信确认 1.0 被拒，故撤销 12-11 过审记录，在架版本由 1.0 清空，状态由「在架／已过审」改为「已拒审」。提审时间补为 2026-12-10 21:07（多包统计 12-11 17:20 上包统计 21:07；多包线晚会 12-11 05:07 图文「Megan 1.0.0 已提审」）。",
    "meego": [
     {
      "id": 7192220394,
@@ -7697,7 +7697,7 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": true,
+   "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
    "reviewAgeHours": null,
@@ -8128,7 +8128,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 118.3,
+   "reviewAgeHours": 132.3,
    "reviewAgeExact": true
   },
   {
@@ -8167,7 +8167,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 117.4,
+   "reviewAgeHours": 131.4,
    "reviewAgeExact": true
   },
   {
@@ -8206,7 +8206,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 116.4,
+   "reviewAgeHours": 130.4,
    "reviewAgeExact": true
   },
   {
@@ -8245,7 +8245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 116.1,
+   "reviewAgeHours": 130.1,
    "reviewAgeExact": true
   },
   {
@@ -8284,7 +8284,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 114.9,
+   "reviewAgeHours": 128.9,
    "reviewAgeExact": true
   },
   {
@@ -8323,7 +8323,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 114.6,
+   "reviewAgeHours": 128.6,
    "reviewAgeExact": true
   },
   {
@@ -8362,7 +8362,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 114.1,
+   "reviewAgeHours": 128.1,
    "reviewAgeExact": true
   },
   {
@@ -8401,7 +8401,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 113.9,
+   "reviewAgeHours": 127.9,
    "reviewAgeExact": true
   },
   {
@@ -8474,6 +8474,16 @@
  ],
  "meegoAhead": [],
  "meegoUnmatched": [
+  {
+   "id": 7238312964,
+   "name": "Velvet Room",
+   "status": "待评估",
+   "updated": "2026-12-22",
+   "ops": "杨广",
+   "version": "",
+   "base": "Velvet Room",
+   "key": "velvet"
+  },
   {
    "id": 7236645047,
    "name": "Android Waffle v1.2",
@@ -9286,6 +9296,13 @@
   }
  ],
  "meegoTerminated": [
+  {
+   "id": 7238312964,
+   "name": "Velvet Room",
+   "status": "待评估",
+   "updated": "2026-12-22",
+   "ops": "杨广"
+  },
   {
    "id": 7188842884,
    "name": "Blush v1.1 feature",
