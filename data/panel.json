@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-23 10:10",
-  "sheetRevision": 150,
+  "generatedAt": "2026-12-23 20:10",
+  "sheetRevision": 151,
   "sheetRows": 458,
-  "meegoTotal": 404,
-  "meegoTerminated": 17,
+  "meegoTotal": 406,
+  "meegoTerminated": 16,
   "meegoAhead": 0,
-  "unmatchedMeego": 82,
-  "matchedMeego": 322
+  "unmatchedMeego": 83,
+  "matchedMeego": 323
  },
  "packages": [
   {
@@ -635,7 +635,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 512.8,
+   "reviewAgeHours": 522.8,
    "reviewAgeExact": true
   },
   {
@@ -881,7 +881,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 102.9,
+   "reviewAgeHours": 112.9,
    "reviewAgeExact": true
   },
   {
@@ -1117,7 +1117,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 177.0,
+   "reviewAgeHours": 187.0,
    "reviewAgeExact": true
   },
   {
@@ -1176,7 +1176,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 538.7,
+   "reviewAgeHours": 548.7,
    "reviewAgeExact": true
   },
   {
@@ -1559,7 +1559,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 606.3,
+   "reviewAgeHours": 616.3,
    "reviewAgeExact": true
   },
   {
@@ -1794,7 +1794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 185.1,
+   "reviewAgeHours": 195.1,
    "reviewAgeExact": true
   },
   {
@@ -1843,7 +1843,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 654.8,
+   "reviewAgeHours": 664.8,
    "reviewAgeExact": true
   },
   {
@@ -2000,7 +2000,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 181.1,
+   "reviewAgeHours": 191.1,
    "reviewAgeExact": true
   },
   {
@@ -2245,7 +2245,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 152.4,
+   "reviewAgeHours": 162.4,
    "reviewAgeExact": true
   },
   {
@@ -2500,7 +2500,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 181.7,
+   "reviewAgeHours": 191.7,
    "reviewAgeExact": true
   },
   {
@@ -2608,7 +2608,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 100.2,
+   "reviewAgeHours": 110.2,
    "reviewAgeExact": true
   },
   {
@@ -2804,7 +2804,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 111.4,
+   "reviewAgeHours": 121.4,
    "reviewAgeExact": true
   },
   {
@@ -2870,9 +2870,9 @@
    "platform": "iOS",
    "name": "Drift: Night Racing",
    "row": 56,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.1.0",
    "inReview": "1.1.0",
    "currentVersion": "1.1.0",
    "versionFamily": "1.1",
@@ -2881,10 +2881,10 @@
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-11-26（1.0）",
-   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；2026-11-27提审时间补扫：当前版本在指定群及Apple邮件卡中未检出可核验的精确提审时间；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5595（12-21 22:30 需求提测&发版通知群通报 1.1.0 提审）；多包统计 12-22 09:13 上包统计；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1876（12-21 22:29 多包线晚会图文「Drift 1.1.0 已发布」，存疑见备注）",
-   "updated": "2026-12-22",
-   "note": "11-25 22:45 提审（Submission 5f1f2e84），11-26 03:17 过审，首发在架；收件 kokleongt@glexmkt.hair；台账未收录；已建子目录\n2026-12-21 22:30 Drift 1.1.0 提审（需求提测&发版通知群通报；多包统计 12-22 09:13 上包统计 ASC iOS App 1.1.0 等待审核）。在架 1.0 保持不变，提审版本由 1.0 更新为 1.1.0；日报负责人 鲁亚龙。待确认：多包线晚会 22:29 有图文「Drift 1.1.0 已发布」，时间早于提审通报，次日日报仍列 1.1.0 审核中，暂按提审处理。",
+   "approveTime": "2026-11-26（1.0）；2026-12-23 10:17（1.1.0，Apple 过审邮件卡「Review of your Drift: Night Racing (iOS) submission is complete」10:17 进 Drift: Night Racing 群；群内 10:17-10:18 确认「这是普版的 1.1」）",
+   "source": "https://presence.feishu.cn/docx/AF8Bd71i3ooW9exuaYwcEpX0noh；2026-11-27提审时间补扫：当前版本在指定群及Apple邮件卡中未检出可核验的精确提审时间；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5595（12-21 22:30 需求提测&发版通知群通报 1.1.0 提审）；多包统计 12-22 09:13 上包统计；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1876（12-21 22:29 多包线晚会图文「Drift 1.1.0 已发布」，存疑见备注）；12-23 10:17 Apple 过审邮件卡（Drift: Night Racing 群）：https://applink.feishu.cn/client/chat/open?openChatId=oc_8e79f176d989dfc2e41e72c16c21d813&position=27",
+   "updated": "2026-12-23",
+   "note": "11-25 22:45 提审（Submission 5f1f2e84），11-26 03:17 过审，首发在架；收件 kokleongt@glexmkt.hair；台账未收录；已建子目录\n2026-12-21 22:30 Drift 1.1.0 提审（需求提测&发版通知群通报；多包统计 12-22 09:13 上包统计 ASC iOS App 1.1.0 等待审核）。在架 1.0 保持不变，提审版本由 1.0 更新为 1.1.0；日报负责人 鲁亚龙。待确认：多包线晚会 22:29 有图文「Drift 1.1.0 已发布」，时间早于提审通报，次日日报仍列 1.1.0 审核中，暂按提审处理。\n2026-12-23 10:17 Drift 1.1.0 过审（Apple 过审邮件卡「Review of your Drift: Night Racing (iOS) submission is complete」10:17 进 Drift: Night Racing 群；群内 10:17-10:18 确认「这是普版的 1.1」「原生的 1.1」）。在架版本由 1.0 更新为 1.1.0，状态由「旧版在架／新版审核中」改为「在架／已过审」；提审版本 1.1.0 保留。",
    "meego": [
     {
      "id": 7181370912,
@@ -2909,11 +2909,11 @@
    ],
    "meegoAhead": false,
    "currentStage": "提审中",
-   "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 35.7,
-   "reviewAgeExact": true
+   "nextVersionMissing": true,
+   "reviewHours": 35.8,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -4607,7 +4607,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 103.0,
+   "reviewAgeHours": 113.0,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 552.5,
+   "reviewAgeHours": 562.5,
    "reviewAgeExact": true
   },
   {
@@ -5310,7 +5310,7 @@
    "platform": "iOS",
    "name": "Nora",
    "row": 110,
-   "statusRaw": "旧版在架／新版审核中",
+   "statusRaw": "旧版在架／新版重提待审",
    "statusGroup": "提审中",
    "inShelf": "1.0",
    "inReview": "1.1.0",
@@ -5318,13 +5318,13 @@
    "versionFamily": "1.1",
    "hasInShelf": true,
    "submitTime": "2026-12-01 21:44（1.0，多包线晚会通报）；2026-12-21 22:05（1.1.0，需求提测&发版通知群通报；多包统计 12-22 09:13 上包统计 ASC 1.1.0(40) Waiting for Review；多包线晚会 22:04 图文通报 nora1.1.0 提审）",
-   "rejectTime": "",
-   "rejectClause": "",
-   "resubmitTime": "",
+   "rejectTime": "1.1.0：2026-12-23 11:01（Apple 拒信邮件卡「There's an issue with your Nora: Maad Maxxing (iOS) submission」11:01 进 Nora: Maad Maxxing 群）",
+   "rejectClause": "1.1.0：未注明（待补充）（拒信正文提及使用 AppTrackingTransparency 框架但审核时未定位到 ATT 授权弹窗，iOS 27.3 / iPadOS；未见 Guideline 编号）",
+   "resubmitTime": "1.1.0：2026-12-23 17:19（Nora: Maad Maxxing 群 17:19 图文通报「nora我重新提审了」+ ASC 截图 iOS App 1.1.0 (41) Waiting for Review）",
    "approveTime": "2026-12-02 04:56（Apple邮件卡原始时间）",
-   "source": "提审：https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1617\n过审（Apple邮件卡）：https://applink.feishu.cn/client/chat/open?openChatId=oc_d2ad94c5fd04443a24b2f4ed04bc9a2e&position=17；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5594（12-21 22:05 需求提测&发版通知群通报 1.1.0 提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1875（12-21 22:04 多包线晚会图文通报）；多包统计 12-22 09:13 上包统计",
-   "updated": "2026-12-22",
-   "note": "Meego 7182488710（Nora，模板 iOS 多包1.0）已核；App Store 名 Nora: Maad Maxxing。\n2026-12-21 22:05 Nora 1.1.0 提审（需求提测&发版通知群通报；多包线晚会 22:04 图文通报 nora1.1.0 提审；多包统计 12-22 09:13 上包统计 ASC 1.1.0(40) Waiting for Review）。在架 1.0 保持不变，提审版本由 1.0 更新为 1.1.0；日报负责人 黄亚冲；Meego 7191494001（Nora 1.1）状态仍为「测试中」，以群通报/日报为准。",
+   "source": "提审：https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1617\n过审（Apple邮件卡）：https://applink.feishu.cn/client/chat/open?openChatId=oc_d2ad94c5fd04443a24b2f4ed04bc9a2e&position=17；https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5594（12-21 22:05 需求提测&发版通知群通报 1.1.0 提审）；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1875（12-21 22:04 多包线晚会图文通报）；多包统计 12-22 09:13 上包统计；12-23 11:01 Apple 拒信邮件卡（Nora: Maad Maxxing 群）：https://applink.feishu.cn/client/chat/open?openChatId=oc_d2ad94c5fd04443a24b2f4ed04bc9a2e&position=25；12-23 17:19 重提通报+ASC 截图：https://applink.feishu.cn/client/chat/open?openChatId=oc_d2ad94c5fd04443a24b2f4ed04bc9a2e&position=35",
+   "updated": "2026-12-23",
+   "note": "Meego 7182488710（Nora，模板 iOS 多包1.0）已核；App Store 名 Nora: Maad Maxxing。\n2026-12-21 22:05 Nora 1.1.0 提审（需求提测&发版通知群通报；多包线晚会 22:04 图文通报 nora1.1.0 提审；多包统计 12-22 09:13 上包统计 ASC 1.1.0(40) Waiting for Review）。在架 1.0 保持不变，提审版本由 1.0 更新为 1.1.0；日报负责人 黄亚冲；Meego 7191494001（Nora 1.1）状态仍为「测试中」，以群通报/日报为准。\n2026-12-23 11:01 Nora 1.1.0（App Store 名 Nora: Maad Maxxing）被拒（Apple 拒信邮件卡 11:01 进 Nora: Maad Maxxing 群；拒信正文提及 AppTrackingTransparency framework, but we are unable to locate the App Tracking Transparency permission request when reviewed on iOS 27.3 and iPadOS…；未见 Guideline 编号，条款待补充）。12-23 17:19 群内图文通报「nora我重新提审了」并附 ASC 截图 iOS App 1.1.0 (41) Waiting for Review，已重提待审。在架 1.0 不变；提审版本 1.1.0 保留；状态由「旧版在架／新版审核中」改为「旧版在架／新版重提待审」。重提后为 build 41（原拒审 build 40）。",
    "meego": [
     {
      "id": 7191494001,
@@ -5352,7 +5352,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 36.1,
+   "reviewAgeHours": 46.1,
    "reviewAgeExact": true
   },
   {
@@ -5901,7 +5901,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 306.4,
+   "reviewAgeHours": 316.4,
    "reviewAgeExact": true
   },
   {
@@ -6832,7 +6832,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 178.6,
+   "reviewAgeHours": 188.6,
    "reviewAgeExact": true
   },
   {
@@ -7095,7 +7095,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 496.5,
+   "reviewAgeHours": 506.5,
    "reviewAgeExact": true
   },
   {
@@ -7207,6 +7207,16 @@
    "note": "2026-12-23 06:36 Hannah - The Hold 1.0 过审（多包统计 12-23 09:10 上包统计；1.0 首发，已在架）；负责人 刘亚奇（游戏）；Meego 7205901907 状态「1.0版本已结束」。提审时间仍无精确来源，保留「时间未注明」。",
    "meego": [
     {
+     "id": 7240040051,
+     "name": "Hannah 1.1",
+     "version": "1.1",
+     "status": "待开始1.1版本",
+     "stage": "待开始",
+     "stageGroup": "待开发",
+     "updated": "2026-12-23",
+     "ops": "李双成,王刚,杨广,吴潇婕"
+    },
+    {
      "id": 7205901907,
      "name": "Hannah",
      "version": "1.0",
@@ -7218,8 +7228,8 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "",
-   "nextVersionMissing": true,
+   "currentStage": "待开发",
+   "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
    "reviewAgeHours": null,
@@ -7378,7 +7388,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 496.5,
+   "reviewAgeHours": 506.5,
    "reviewAgeExact": true
   },
   {
@@ -7417,7 +7427,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 162.2,
+   "reviewAgeHours": 172.2,
    "reviewAgeExact": true
   },
   {
@@ -7456,7 +7466,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 153.0,
+   "reviewAgeHours": 163.0,
    "reviewAgeExact": true
   },
   {
@@ -7544,7 +7554,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 691.3,
+   "reviewAgeHours": 701.3,
    "reviewAgeExact": true
   },
   {
@@ -7661,7 +7671,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 179.6,
+   "reviewAgeHours": 189.6,
    "reviewAgeExact": true
   },
   {
@@ -8128,7 +8138,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 132.3,
+   "reviewAgeHours": 142.3,
    "reviewAgeExact": true
   },
   {
@@ -8167,7 +8177,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 131.4,
+   "reviewAgeHours": 141.4,
    "reviewAgeExact": true
   },
   {
@@ -8206,7 +8216,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 130.4,
+   "reviewAgeHours": 140.4,
    "reviewAgeExact": true
   },
   {
@@ -8245,7 +8255,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 130.1,
+   "reviewAgeHours": 140.1,
    "reviewAgeExact": true
   },
   {
@@ -8284,7 +8294,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 128.9,
+   "reviewAgeHours": 138.9,
    "reviewAgeExact": true
   },
   {
@@ -8323,7 +8333,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 128.6,
+   "reviewAgeHours": 138.6,
    "reviewAgeExact": true
   },
   {
@@ -8362,7 +8372,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 128.1,
+   "reviewAgeHours": 138.1,
    "reviewAgeExact": true
   },
   {
@@ -8401,7 +8411,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 127.9,
+   "reviewAgeHours": 137.9,
    "reviewAgeExact": true
   },
   {
@@ -8475,11 +8485,21 @@
  "meegoAhead": [],
  "meegoUnmatched": [
   {
+   "id": 7240320506,
+   "name": "RN-Elsewhen",
+   "status": "邮箱转发配置",
+   "updated": "2026-12-23",
+   "ops": "崔坤钰,张毅,张琪,曹博,陈家龙",
+   "version": "",
+   "base": "RN-Elsewhen",
+   "key": "rn"
+  },
+  {
    "id": 7238312964,
    "name": "Velvet Room",
-   "status": "待评估",
-   "updated": "2026-12-22",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-23",
+   "ops": "左永杰,祁雨清,李梓萌,蔡勇",
    "version": "",
    "base": "Velvet Room",
    "key": "velvet"
@@ -8698,8 +8718,8 @@
    "id": 7227436686,
    "name": "Velvet Room",
    "status": "邮箱转发配置",
-   "updated": "2026-12-22",
-   "ops": "李梓萌,李国伟",
+   "updated": "2026-12-23",
+   "ops": "李国伟",
    "version": "",
    "base": "Velvet Room",
    "key": "velvet"
@@ -9048,8 +9068,8 @@
    "id": 7205876499,
    "name": "Amanda",
    "status": "邮箱转发配置",
-   "updated": "2026-12-22",
-   "ops": "李梓萌,崔坤钰,张毅,张琪,景壮壮",
+   "updated": "2026-12-23",
+   "ops": "崔坤钰,张毅,张琪,景壮壮",
    "version": "",
    "base": "Amanda",
    "key": "amanda"
@@ -9058,8 +9078,8 @@
    "id": 7206162546,
    "name": "Avery",
    "status": "邮箱转发配置",
-   "updated": "2026-12-22",
-   "ops": "李梓萌,张琪,崔坤钰,张毅,景壮壮",
+   "updated": "2026-12-23",
+   "ops": "张琪,崔坤钰,张毅,景壮壮",
    "version": "",
    "base": "Avery",
    "key": "avery"
@@ -9068,8 +9088,8 @@
    "id": 7205851954,
    "name": "Ashley",
    "status": "邮箱转发配置",
-   "updated": "2026-12-22",
-   "ops": "李梓萌,张琪,张毅,崔坤钰,曹博",
+   "updated": "2026-12-23",
+   "ops": "张琪,张毅,崔坤钰,曹博",
    "version": "",
    "base": "Ashley",
    "key": "ashley"
@@ -9296,13 +9316,6 @@
   }
  ],
  "meegoTerminated": [
-  {
-   "id": 7238312964,
-   "name": "Velvet Room",
-   "status": "待评估",
-   "updated": "2026-12-22",
-   "ops": "杨广"
-  },
   {
    "id": 7188842884,
    "name": "Blush v1.1 feature",
