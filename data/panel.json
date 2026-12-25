@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-25 10:10",
-  "sheetRevision": 157,
+  "generatedAt": "2026-12-25 20:10",
+  "sheetRevision": 158,
   "sheetRows": 467,
   "meegoTotal": 407,
   "meegoTerminated": 16,
@@ -350,7 +350,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 43.6,
+   "reviewAgeHours": 53.6,
    "reviewAgeExact": true
   },
   {
@@ -625,7 +625,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 560.8,
+   "reviewAgeHours": 570.8,
    "reviewAgeExact": true
   },
   {
@@ -1107,7 +1107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 225.0,
+   "reviewAgeHours": 235.0,
    "reviewAgeExact": true
   },
   {
@@ -1166,7 +1166,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 586.7,
+   "reviewAgeHours": 596.7,
    "reviewAgeExact": true
   },
   {
@@ -1549,7 +1549,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 654.3,
+   "reviewAgeHours": 664.3,
    "reviewAgeExact": true
   },
   {
@@ -1833,7 +1833,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 702.8,
+   "reviewAgeHours": 712.8,
    "reviewAgeExact": true
   },
   {
@@ -1990,7 +1990,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 229.1,
+   "reviewAgeHours": 239.1,
    "reviewAgeExact": true
   },
   {
@@ -2794,7 +2794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 159.4,
+   "reviewAgeHours": 169.4,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 600.5,
+   "reviewAgeHours": 610.5,
    "reviewAgeExact": true
   },
   {
@@ -5911,7 +5911,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 354.4,
+   "reviewAgeHours": 364.4,
    "reviewAgeExact": true
   },
   {
@@ -7105,7 +7105,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 544.5,
+   "reviewAgeHours": 554.5,
    "reviewAgeExact": true
   },
   {
@@ -7398,7 +7398,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 544.5,
+   "reviewAgeHours": 554.5,
    "reviewAgeExact": true
   },
   {
@@ -7476,7 +7476,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 201.0,
+   "reviewAgeHours": 211.0,
    "reviewAgeExact": true
   },
   {
@@ -7564,7 +7564,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 739.3,
+   "reviewAgeHours": 749.3,
    "reviewAgeExact": true
   },
   {
@@ -7681,7 +7681,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 227.6,
+   "reviewAgeHours": 237.6,
    "reviewAgeExact": true
   },
   {
@@ -8010,11 +8010,11 @@
      "id": 7214997558,
      "name": "Rita 1.1",
      "version": "1.1",
-     "status": "开发中",
-     "stage": "开发中",
-     "stageGroup": "开发中",
-     "updated": "2026-12-24",
-     "ops": "尚斌"
+     "status": "测试中",
+     "stage": "测试中",
+     "stageGroup": "测试中",
+     "updated": "2026-12-25",
+     "ops": "张琪,谭淦荣,张衍霖,马晨晨"
     },
     {
      "id": 7211328545,
@@ -8568,6 +8568,16 @@
    "note": "日报明确 Android Velvet Room 1.0.0 已提审。另有 22:06 Android 1.2.0 通报未指明包名，不归入此包。",
    "meego": [
     {
+     "id": 7227436686,
+     "name": "Velvet Room",
+     "version": "1.0",
+     "status": "等待审核中",
+     "stage": "等待审核中",
+     "stageGroup": "提审中",
+     "updated": "2026-12-25",
+     "ops": "祁雨清,李梓萌"
+    },
+    {
      "id": 7238312964,
      "name": "Velvet Room",
      "version": "1.0",
@@ -8576,24 +8586,14 @@
      "stageGroup": "开发中",
      "updated": "2026-12-23",
      "ops": "左永杰,祁雨清,李梓萌,蔡勇"
-    },
-    {
-     "id": 7227436686,
-     "name": "Velvet Room",
-     "version": "1.0",
-     "status": "邮箱转发配置",
-     "stage": "邮箱转发配置",
-     "stageGroup": "邮箱转发配置",
-     "updated": "2026-12-23",
-     "ops": "李国伟"
     }
    ],
    "meegoAhead": false,
-   "currentStage": "开发中",
+   "currentStage": "提审中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 38.6,
+   "reviewAgeHours": 48.6,
    "reviewAgeExact": true
   },
   {
@@ -8697,19 +8697,19 @@
      "id": 7206162546,
      "name": "Avery",
      "version": "1.0",
-     "status": "邮箱转发配置",
-     "stage": "邮箱转发配置",
-     "stageGroup": "邮箱转发配置",
-     "updated": "2026-12-23",
-     "ops": "张琪,崔坤钰,张毅,景壮壮"
+     "status": "等待审核中",
+     "stage": "等待审核中",
+     "stageGroup": "提审中",
+     "updated": "2026-12-25",
+     "ops": "祁雨清,李梓萌"
     }
    ],
    "meegoAhead": false,
-   "currentStage": "",
+   "currentStage": "提审中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 12.9,
+   "reviewAgeHours": 22.9,
    "reviewAgeExact": true
   },
   {
@@ -8736,41 +8736,51 @@
      "id": 7227870759,
      "name": "Lucy - golden hour",
      "version": "1.0",
-     "status": "开发中",
-     "stage": "开发中",
-     "stageGroup": "开发中",
-     "updated": "2026-12-24",
-     "ops": "熊雨欣,郑佳瑶,景壮壮"
+     "status": "等待审核中",
+     "stage": "等待审核中",
+     "stageGroup": "提审中",
+     "updated": "2026-12-25",
+     "ops": "李梓萌,祁雨清"
     }
    ],
    "meegoAhead": false,
-   "currentStage": "开发中",
+   "currentStage": "提审中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 12.4,
+   "reviewAgeHours": 22.4,
    "reviewAgeExact": true
   },
   {
    "platform": "iOS",
    "name": "Velvet Room: Solitaire",
    "row": 244,
-   "statusRaw": "审核中",
-   "statusGroup": "提审中",
+   "statusRaw": "已拒审",
+   "statusGroup": "已拒审",
    "inShelf": "",
    "inReview": "1.0",
    "currentVersion": "1.0",
    "versionFamily": "1.0",
    "hasInShelf": false,
    "submitTime": "2026-12-24 22:30（1.0，上包统计转述截图）",
-   "rejectTime": "",
-   "rejectClause": "",
+   "rejectTime": "1.0：2026-12-25 13:26（Apple 拒信原始时间，Submission 8b524087）",
+   "rejectClause": "未注明（待补充）",
    "resubmitTime": "",
    "approveTime": "",
-   "source": "多包统计 2026-12-25 09:16 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=79",
+   "source": "多包统计 2026-12-25 09:16 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=79；Apple 拒信 2026-12-25 13:26 https://applink.feishu.cn/client/chat/open?openChatId=oc_72af779005ef969fb9452342fc660389&position=200",
    "updated": "2026-12-25",
-   "note": "游戏·李国伟；iOS 1.0 首发，与 Android Velvet Room 分开记录。",
+   "note": "游戏·李国伟；iOS 1.0 首发，与 Android Velvet Room 分开记录。\n2026-12-25 13:26 iOS 1.0 被拒，邮件未列 Guideline 编号。Apple Submitted 12-24 06:30 PST 对应北京时间 12-24 22:30，与原提审记录一致。13:30、14:09 两次转发为同一提交，仅记一次。",
    "meego": [
+    {
+     "id": 7227436686,
+     "name": "Velvet Room",
+     "version": "1.0",
+     "status": "等待审核中",
+     "stage": "等待审核中",
+     "stageGroup": "提审中",
+     "updated": "2026-12-25",
+     "ops": "祁雨清,李梓萌"
+    },
     {
      "id": 7238312964,
      "name": "Velvet Room",
@@ -8780,25 +8790,15 @@
      "stageGroup": "开发中",
      "updated": "2026-12-23",
      "ops": "左永杰,祁雨清,李梓萌,蔡勇"
-    },
-    {
-     "id": 7227436686,
-     "name": "Velvet Room",
-     "version": "1.0",
-     "status": "邮箱转发配置",
-     "stage": "邮箱转发配置",
-     "stageGroup": "邮箱转发配置",
-     "updated": "2026-12-23",
-     "ops": "李国伟"
     }
    ],
    "meegoAhead": false,
-   "currentStage": "开发中",
+   "currentStage": "提审中",
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 11.7,
-   "reviewAgeExact": true
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -9060,9 +9060,9 @@
   {
    "id": 7231848110,
    "name": "Ellen - slow sunday",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-25",
+   "ops": "左永杰,崔坤钰,张毅,张琪,宋进锋",
    "version": "",
    "base": "Ellen - slow sunday",
    "key": "ellen"
@@ -9070,9 +9070,9 @@
   {
    "id": 7231970995,
    "name": "Annie - quiet mornings",
-   "status": "待开发",
-   "updated": "2026-12-22",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-25",
+   "ops": "左永杰,崔坤钰,张毅,张琪,宋进锋",
    "version": "",
    "base": "Annie - quiet mornings",
    "key": "annie"
