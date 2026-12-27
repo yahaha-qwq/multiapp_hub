@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27 10:10",
-  "sheetRevision": 160,
+  "generatedAt": "2026-12-27 20:10",
+  "sheetRevision": 161,
   "sheetRows": 467,
   "meegoTotal": 407,
   "meegoTerminated": 16,
@@ -350,7 +350,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 91.6,
+   "reviewAgeHours": 101.6,
    "reviewAgeExact": true
   },
   {
@@ -625,7 +625,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 608.8,
+   "reviewAgeHours": 618.8,
    "reviewAgeExact": true
   },
   {
@@ -1107,7 +1107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 273.0,
+   "reviewAgeHours": 283.0,
    "reviewAgeExact": true
   },
   {
@@ -1166,7 +1166,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 634.7,
+   "reviewAgeHours": 644.7,
    "reviewAgeExact": true
   },
   {
@@ -1549,7 +1549,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 702.3,
+   "reviewAgeHours": 712.3,
    "reviewAgeExact": true
   },
   {
@@ -1833,7 +1833,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 750.8,
+   "reviewAgeHours": 760.8,
    "reviewAgeExact": true
   },
   {
@@ -1990,7 +1990,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 277.1,
+   "reviewAgeHours": 287.1,
    "reviewAgeExact": true
   },
   {
@@ -2794,7 +2794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 207.4,
+   "reviewAgeHours": 217.4,
    "reviewAgeExact": true
   },
   {
@@ -3766,7 +3766,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 35.1,
+   "reviewAgeHours": 45.1,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 648.5,
+   "reviewAgeHours": 658.5,
    "reviewAgeExact": true
   },
   {
@@ -4908,21 +4908,21 @@
    "platform": "iOS",
    "name": "Nival: Kart",
    "row": 102,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
-   "inShelf": "1.1.0",
+   "statusRaw": "已下架／账号待终止",
+   "statusGroup": "下架/终止",
+   "inShelf": "",
    "inReview": "1.1.0",
    "currentVersion": "1.1.0",
    "versionFamily": "1.1",
-   "hasInShelf": true,
+   "hasInShelf": false,
    "submitTime": "时间未注明；2026-12-15 19:44（1.1.0，多包统计群 12-16 09:11 上包统计日报）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
    "approveTime": "2026-12-01 06:57（1.0，Apple邮件 eligible for distribution）\n1.1.0：2026-12-18 00:44（多包统计 12-18 09:15 上包统计；Apple 过审邮件卡 00:46 进 Nival: Kart 群）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_543645cfd51f67e5cb6baf8aca8bdfcd&position=15；多包统计群 12-16 09:11 上包统计；Meego Features 7187182049（Nival 1.1）；多包统计 12-18 09:15 上包统计；Apple 过审邮件卡（Nival: Kart 群 12-18 00:46）",
-   "updated": "2026-12-18",
-   "note": "2026-12-01新增：Apple邮件1.0过审并写入在架，提审1.0保留；版本由同群nival1.0-legal文件夹及11-30 16:21提审截图（1.0(1)）确认；Submission 6fa7bb72-ce2b-4497-adb8-5c11388cd63b。\n2026-12-17 群消息复核：1.1.0 于 12-15 19:44 提审（上包统计日报），在架 1.0 不变；12-15 日报备注：1.1.0 Build 2 ITMS-90683 属交付提醒、未提审，不计被拒。\n2026-12-18 00:44 Nival 1.1.0 过审：Apple 过审邮件卡 00:46 进 Nival: Kart 群（「Review of your Nival: Kart (iOS) submission is complete」），多包统计 12-18 09:15 日报记 00:44；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_543645cfd51f67e5cb6baf8aca8bdfcd&position=15；多包统计群 12-16 09:11 上包统计；Meego Features 7187182049（Nival 1.1）；多包统计 12-18 09:15 上包统计；Apple 过审邮件卡（Nival: Kart 群 12-18 00:46）；Apple App Review 2026-12-27 04:19 通知，邮件卡话题补充原文 https://applink.feishu.cn/client/thread/open?open_chat_id=oc_543645cfd51f67e5cb6baf8aca8bdfcd&open_thread_id=omt_1855b28cbc8f1a46&openchatid=oc_543645cfd51f67e5cb6baf8aca8bdfcd&openthreadid=omt_1855b28cbc8f1a46&thread_position=1",
+   "updated": "2026-12-27",
+   "note": "2026-12-01新增：Apple邮件1.0过审并写入在架，提审1.0保留；版本由同群nival1.0-legal文件夹及11-30 16:21提审截图（1.0(1)）确认；Submission 6fa7bb72-ce2b-4497-adb8-5c11388cd63b。\n2026-12-17 群消息复核：1.1.0 于 12-15 19:44 提审（上包统计日报），在架 1.0 不变；12-15 日报备注：1.1.0 Build 2 ITMS-90683 属交付提醒、未提审，不计被拒。\n2026-12-18 00:44 Nival 1.1.0 过审：Apple 过审邮件卡 00:46 进 Nival: Kart 群（「Review of your Nival: Kart (iOS) submission is complete」），多包统计 12-18 09:15 日报记 00:44；在架版本由 1.0 更新为 1.1.0，提审版本 1.1.0 保留，状态改为在架／已过审。\n2026-12-27 Apple Pending Termination Notice（ADPLA 3.2(f)）：账号关联 App 已全部下架，账号待终止。通知列明 iOS 1.1.0、1.0；在架版本清空，保留最近提审版本 1.1.0，不计普通拒审。通知注明申诉期限为 30 个自然日。",
    "meego": [
     {
      "id": 7216123347,
@@ -4956,10 +4956,10 @@
     }
    ],
    "meegoAhead": false,
-   "currentStage": "开发中",
+   "currentStage": "",
    "nextVersionMissing": false,
-   "reviewHours": 53.0,
-   "reviewHoursExact": true,
+   "reviewHours": null,
+   "reviewHoursExact": false,
    "reviewAgeHours": null,
    "reviewAgeExact": false
   },
@@ -5911,7 +5911,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 402.4,
+   "reviewAgeHours": 412.4,
    "reviewAgeExact": true
   },
   {
@@ -5960,7 +5960,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 10.1,
+   "reviewAgeHours": 20.1,
    "reviewAgeExact": true
   },
   {
@@ -6009,7 +6009,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 12.0,
+   "reviewAgeHours": 22.0,
    "reviewAgeExact": true
   },
   {
@@ -6058,7 +6058,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 34.9,
+   "reviewAgeHours": 44.9,
    "reviewAgeExact": true
   },
   {
@@ -6107,7 +6107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 34.2,
+   "reviewAgeHours": 44.2,
    "reviewAgeExact": true
   },
   {
@@ -6506,9 +6506,9 @@
    "platform": "iOS",
    "name": "Flora - Card Table",
    "row": 134,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0.1",
    "inReview": "1.0.1",
    "currentVersion": "1.0.1",
    "versionFamily": "1.0",
@@ -6517,10 +6517,10 @@
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-12-11 01:50（1.0，Apple 过审邮件卡，Submission c885dea4-eb42-4581-8c53-454d999b8de1）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=12；https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=13；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86",
+   "approveTime": "2026-12-11 01:50（1.0，Apple 过审邮件卡，Submission c885dea4-eb42-4581-8c53-454d999b8de1）；2026-12-27 15:38（1.0.1，Apple 过审邮件，SI c71cbc6e）",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=12；https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=13；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86；Apple 过审邮件 2026-12-27 15:38 https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=17",
    "updated": "2026-12-27",
-   "note": "2026-12-11 10:00新增：Apple 过审卡（收件 ganeshi@knkhard.hair），同群 09:59 金兵「这个过了」、12-10 21:12「2.1已回复」；卡片未列版本。\n2026-12-11 10:35 用户确认：该包在架版本 1.0；在架/提审版本由「待确认」更新为 1.0（C 同步改为「在架／已过审」）。\n2026-12-26 22:10 提审 1.0.1，在架仍为 1.0。",
+   "note": "2026-12-11 10:00新增：Apple 过审卡（收件 ganeshi@knkhard.hair），同群 09:59 金兵「这个过了」、12-10 21:12「2.1已回复」；卡片未列版本。\n2026-12-11 10:35 用户确认：该包在架版本 1.0；在架/提审版本由「待确认」更新为 1.0（C 同步改为「在架／已过审」）。\n2026-12-26 22:10 提审 1.0.1，在架仍为 1.0。\n2026-12-27 15:38 过审 1.0.1，在架版本由 1.0 更新为 1.0.1。Apple Submitted 折合北京时间 12-26 22:10，与原提审记录一致。",
    "meego": [
     {
      "id": 7206999510,
@@ -6546,10 +6546,10 @@
    "meegoAhead": false,
    "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 12.0,
-   "reviewAgeExact": true
+   "reviewHours": 17.5,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -7105,7 +7105,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 592.5,
+   "reviewAgeHours": 602.5,
    "reviewAgeExact": true
   },
   {
@@ -7398,7 +7398,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 592.5,
+   "reviewAgeHours": 602.5,
    "reviewAgeExact": true
   },
   {
@@ -7564,7 +7564,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 787.3,
+   "reviewAgeHours": 797.3,
    "reviewAgeExact": true
   },
   {
@@ -8032,7 +8032,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 67.7,
+   "reviewAgeHours": 77.7,
    "reviewAgeExact": true
   },
   {
@@ -8593,7 +8593,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 86.6,
+   "reviewAgeHours": 96.6,
    "reviewAgeExact": true
   },
   {
@@ -8709,7 +8709,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 60.9,
+   "reviewAgeHours": 70.9,
    "reviewAgeExact": true
   },
   {
@@ -8748,7 +8748,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 60.4,
+   "reviewAgeHours": 70.4,
    "reviewAgeExact": true
   },
   {
