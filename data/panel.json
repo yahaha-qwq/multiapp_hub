@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26 20:10",
-  "sheetRevision": 159,
+  "generatedAt": "2026-12-27 10:10",
+  "sheetRevision": 160,
   "sheetRows": 467,
   "meegoTotal": 407,
   "meegoTerminated": 16,
@@ -350,7 +350,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 77.6,
+   "reviewAgeHours": 91.6,
    "reviewAgeExact": true
   },
   {
@@ -625,7 +625,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 594.8,
+   "reviewAgeHours": 608.8,
    "reviewAgeExact": true
   },
   {
@@ -1107,7 +1107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 259.0,
+   "reviewAgeHours": 273.0,
    "reviewAgeExact": true
   },
   {
@@ -1166,7 +1166,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 620.7,
+   "reviewAgeHours": 634.7,
    "reviewAgeExact": true
   },
   {
@@ -1549,7 +1549,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 688.3,
+   "reviewAgeHours": 702.3,
    "reviewAgeExact": true
   },
   {
@@ -1833,7 +1833,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 736.8,
+   "reviewAgeHours": 750.8,
    "reviewAgeExact": true
   },
   {
@@ -1990,7 +1990,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 263.1,
+   "reviewAgeHours": 277.1,
    "reviewAgeExact": true
   },
   {
@@ -2794,7 +2794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 193.4,
+   "reviewAgeHours": 207.4,
    "reviewAgeExact": true
   },
   {
@@ -3766,7 +3766,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 21.1,
+   "reviewAgeHours": 35.1,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 634.5,
+   "reviewAgeHours": 648.5,
    "reviewAgeExact": true
   },
   {
@@ -5911,28 +5911,28 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 388.4,
+   "reviewAgeHours": 402.4,
    "reviewAgeExact": true
   },
   {
    "platform": "iOS",
    "name": "Sofia",
    "row": 122,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.0.0",
-   "inReview": "1.0.0",
-   "currentVersion": "1.0.0",
+   "inReview": "1.0.1",
+   "currentVersion": "1.0.1",
    "versionFamily": "1.0",
    "hasInShelf": true,
-   "submitTime": "2026-12-08 22:14（1.0.0，多包线晚会郁旭辉 ASC 截图 iOS App 1.0.0 (4)，Waiting for Review）",
+   "submitTime": "2026-12-08 22:14（1.0.0，多包线晚会郁旭辉 ASC 截图 iOS App 1.0.0 (4)，Waiting for Review）；2026-12-27 00:04（1.0.1，上包统计）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
    "approveTime": "2026-12-09 11:51（1.0.0，Apple 转发邮件「Review of your Sofia: play one hole (iOS) submission is complete.」2026-12-09T03:51:20Z；11:50:52Z 另收 Welcome to the App Store）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1736（12-08 22:14 晚会群提审 ASC 截图）；https://applink.feishu.cn/client/chat/open?openChatId=oc_323f3025215242aa46b33d68fe73561c&position=15（12-09 11:51 Welcome 邮件卡）；https://applink.feishu.cn/client/chat/open?openChatId=oc_323f3025215242aa46b33d68fe73561c&position=16（11:51 Review complete 邮件卡）",
-   "updated": "2026-12-09 18:06",
-   "note": "2026-12-09 新增：Sofia 首次入表。12-08 22:14 多包线晚会郁旭辉 ASC 截图 iOS App 1.0.0(4) Waiting for Review（该包唯一提审版本为 1.0.0）；12-09 11:51 同步群李梓萌转发 Apple 邮件「review is complete」及 11:50:52Z「Welcome to the App Store」，判定 1.0.0 过审并写入在架版本，提审版本 1.0.0 保留。过审时间取 Apple 邮件原始时间（UTC 03:51:20 换算 11:51）。",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1736（12-08 22:14 晚会群提审 ASC 截图）；https://applink.feishu.cn/client/chat/open?openChatId=oc_323f3025215242aa46b33d68fe73561c&position=15（12-09 11:51 Welcome 邮件卡）；https://applink.feishu.cn/client/chat/open?openChatId=oc_323f3025215242aa46b33d68fe73561c&position=16（11:51 Review complete 邮件卡）；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86",
+   "updated": "2026-12-27",
+   "note": "2026-12-09 新增：Sofia 首次入表。12-08 22:14 多包线晚会郁旭辉 ASC 截图 iOS App 1.0.0(4) Waiting for Review（该包唯一提审版本为 1.0.0）；12-09 11:51 同步群李梓萌转发 Apple 邮件「review is complete」及 11:50:52Z「Welcome to the App Store」，判定 1.0.0 过审并写入在架版本，提审版本 1.0.0 保留。过审时间取 Apple 邮件原始时间（UTC 03:51:20 换算 11:51）。\n2026-12-27 00:04 提审 1.0.1，在架仍为 1.0.0。",
    "meego": [
     {
      "id": 7203880538,
@@ -5958,30 +5958,30 @@
    "meegoAhead": false,
    "currentStage": "开发中",
    "nextVersionMissing": false,
-   "reviewHours": 13.6,
-   "reviewHoursExact": true,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 10.1,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
    "name": "Nicole: Ironhold",
    "row": 123,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.0.0",
-   "inReview": "1.0.0",
-   "currentVersion": "1.0.0",
+   "inReview": "1.0.1",
+   "currentVersion": "1.0.1",
    "versionFamily": "1.0",
    "hasInShelf": true,
-   "submitTime": "2026-12-09 19:57（1.0.0，多包线晚会郁旭辉 post「Nicole 1.0.0 已提审」）",
+   "submitTime": "2026-12-09 19:57（1.0.0，多包线晚会郁旭辉 post「Nicole 1.0.0 已提审」）；2026-12-26 22:10（1.0.1，上包统计）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
    "approveTime": "2026-12-10 01:10（1.0.0，Apple 过审邮件「Review of your Nicole: Ironhold (iOS) submission is complete」，Submission 4f5f300a-4a89-412c-89b7-ef233c6a2749；群内 07:03 转发）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_012f66d651977ff2d1b472a4fed284e1&position=9；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1760",
-   "updated": "2026-12-10 10:10",
-   "note": "2026-12-10 新增：1.0.0 于 2026-12-10 01:10 过审（eligible for distribution）；Apple 卡未列版本，按该包唯一提审版本 1.0.0 归属；提审 12-09 19:57（晚会群「Nicole 1.0.0 已提审」）。",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_012f66d651977ff2d1b472a4fed284e1&position=9；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1760；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86",
+   "updated": "2026-12-27",
+   "note": "2026-12-10 新增：1.0.0 于 2026-12-10 01:10 过审（eligible for distribution）；Apple 卡未列版本，按该包唯一提审版本 1.0.0 归属；提审 12-09 19:57（晚会群「Nicole 1.0.0 已提审」）。\n2026-12-26 22:10 提审 1.0.1，在架仍为 1.0.0。",
    "meego": [
     {
      "id": 7205002584,
@@ -6007,10 +6007,10 @@
    "meegoAhead": false,
    "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": 5.2,
-   "reviewHoursExact": true,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewHours": null,
+   "reviewHoursExact": false,
+   "reviewAgeHours": 12.0,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
@@ -6058,7 +6058,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 20.9,
+   "reviewAgeHours": 34.9,
    "reviewAgeExact": true
   },
   {
@@ -6107,7 +6107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 20.2,
+   "reviewAgeHours": 34.2,
    "reviewAgeExact": true
   },
   {
@@ -6163,9 +6163,9 @@
    "platform": "iOS",
    "name": "Katie: game",
    "row": 127,
-   "statusRaw": "旧版在架／新版审核中",
-   "statusGroup": "提审中",
-   "inShelf": "1.0.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0.1",
    "inReview": "1.0.1",
    "currentVersion": "1.0.1",
    "versionFamily": "1.0",
@@ -6174,10 +6174,10 @@
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-12-10 01:12（1.0.0，Apple 过审邮件「Review of your Katie: game (iOS) submission is complete」，Submission 379756a2-bf54-4ed8-b80a-16299e7c9454；群内 07:04 转发）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_f46609a1e94fca35162634f0f72cc20f&position=14；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1759；需求提测&发版通知群 2026-12-25 23:20 https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5657；多包统计 2026-12-26 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=84",
-   "updated": "2026-12-26",
-   "note": "2026-12-10 新增：1.0.0 于 2026-12-10 01:12 过审；Apple 卡未列版本，按该包唯一提审版本 1.0.0 归属（12-09 19:32 ASC 截图 iOS App 1.0.0 (1)）。\n2026-12-25 23:19 提审 1.0.1，在架仍为 1.0.0。",
+   "approveTime": "2026-12-10 01:12（1.0.0，Apple 过审邮件「Review of your Katie: game (iOS) submission is complete」，Submission 379756a2-bf54-4ed8-b80a-16299e7c9454；群内 07:04 转发）；2026-12-27 03:23（1.0.1，Apple 过审邮件，SI ed2bfaa7）",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_f46609a1e94fca35162634f0f72cc20f&position=14；https://applink.feishu.cn/client/chat/open?openChatId=oc_81d5c2df46ee5ba422c5056afb134f60&position=1759；需求提测&发版通知群 2026-12-25 23:20 https://applink.feishu.cn/client/chat/open?openChatId=oc_4896cb0c86943906615b203df39acc92&position=5657；多包统计 2026-12-26 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=84；Apple 过审邮件 2026-12-27 03:23 https://applink.feishu.cn/client/chat/open?openChatId=oc_f46609a1e94fca35162634f0f72cc20f&position=18",
+   "updated": "2026-12-27",
+   "note": "2026-12-10 新增：1.0.0 于 2026-12-10 01:12 过审；Apple 卡未列版本，按该包唯一提审版本 1.0.0 归属（12-09 19:32 ASC 截图 iOS App 1.0.0 (1)）。\n2026-12-25 23:19 提审 1.0.1，在架仍为 1.0.0。\n2026-12-27 03:23 过审 1.0.1，Apple Submitted 折合北京时间 12-25 23:19，与原提审记录一致。",
    "meego": [
     {
      "id": 7204981850,
@@ -6203,10 +6203,10 @@
    "meegoAhead": false,
    "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
-   "reviewAgeHours": 20.9,
-   "reviewAgeExact": true
+   "reviewHours": 28.1,
+   "reviewHoursExact": true,
+   "reviewAgeHours": null,
+   "reviewAgeExact": false
   },
   {
    "platform": "iOS",
@@ -6214,19 +6214,19 @@
    "row": 128,
    "statusRaw": "在架／已过审",
    "statusGroup": "已过审",
-   "inShelf": "1.0",
-   "inReview": "1.0",
-   "currentVersion": "1.0",
+   "inShelf": "1.0.1",
+   "inReview": "1.0.1",
+   "currentVersion": "1.0.1",
    "versionFamily": "1.0",
    "hasInShelf": true,
-   "submitTime": "2026-12-09 21:10（1.0，过审邮件内 Submitted: Dec 09, 2026 05:10 AM PST，折合 UTC+8）",
+   "submitTime": "2026-12-09 21:10（1.0，过审邮件内 Submitted: Dec 09, 2026 05:10 AM PST，折合 UTC+8）；2026-12-26 19:54（1.0.1，上包统计）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-12-10 00:19（1.0，Apple 过审邮件 Date: Dec 9, 2026 08:19 按 PST 折合 UTC+8；原文未标注时区，口径待确认）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_f92476a1466db6b7af75dd50d6935ca1&position=12",
-   "updated": "2026-12-10 18:05",
-   "note": "2026-12-10 新增：1.0 过审（Accepted, App Version 1.0 for iOS，Submission 9108bcb5-e221-487d-b00a-af3aab6add61，收件 admin@realvirttest.pics）；Kate - Features同步群 11:19 李梓萌转发 Apple 过审卡。过审时间按邮件 Date 折算 PST→UTC+8，原文未注明时区，待确认；提审时间取同日邮件内 Submitted Dec 09 05:10 AM PST。",
+   "approveTime": "2026-12-10 00:19（1.0，Apple 过审邮件 Date: Dec 9, 2026 08:19 按 PST 折合 UTC+8；原文未标注时区，口径待确认）；2026-12-27 05:46（1.0.1，上包统计）",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_f92476a1466db6b7af75dd50d6935ca1&position=12；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86",
+   "updated": "2026-12-27",
+   "note": "2026-12-10 新增：1.0 过审（Accepted, App Version 1.0 for iOS，Submission 9108bcb5-e221-487d-b00a-af3aab6add61，收件 admin@realvirttest.pics）；Kate - Features同步群 11:19 李梓萌转发 Apple 过审卡。过审时间按邮件 Date 折算 PST→UTC+8，原文未注明时区，待确认；提审时间取同日邮件内 Submitted Dec 09 05:10 AM PST。\n2026-12-26 19:54 提审 1.0.1，2026-12-27 05:46 过审，在架版本由 1.0 更新为 1.0.1。",
    "meego": [
     {
      "id": 7210149354,
@@ -6252,7 +6252,7 @@
    "meegoAhead": false,
    "currentStage": "待开发",
    "nextVersionMissing": false,
-   "reviewHours": 3.1,
+   "reviewHours": 9.9,
    "reviewHoursExact": true,
    "reviewAgeHours": null,
    "reviewAgeExact": false
@@ -6506,21 +6506,21 @@
    "platform": "iOS",
    "name": "Flora - Card Table",
    "row": 134,
-   "statusRaw": "在架／已过审",
-   "statusGroup": "已过审",
+   "statusRaw": "旧版在架／新版审核中",
+   "statusGroup": "提审中",
    "inShelf": "1.0",
-   "inReview": "1.0",
-   "currentVersion": "1.0",
+   "inReview": "1.0.1",
+   "currentVersion": "1.0.1",
    "versionFamily": "1.0",
    "hasInShelf": true,
-   "submitTime": "时间未注明（本轮窗口内未检出提审通报）",
+   "submitTime": "时间未注明（本轮窗口内未检出提审通报）；2026-12-26 22:10（1.0.1，上包统计）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
    "approveTime": "2026-12-11 01:50（1.0，Apple 过审邮件卡，Submission c885dea4-eb42-4581-8c53-454d999b8de1）",
-   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=12；https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=13",
-   "updated": "2026-12-11 10:35",
-   "note": "2026-12-11 10:00新增：Apple 过审卡（收件 ganeshi@knkhard.hair），同群 09:59 金兵「这个过了」、12-10 21:12「2.1已回复」；卡片未列版本。\n2026-12-11 10:35 用户确认：该包在架版本 1.0；在架/提审版本由「待确认」更新为 1.0（C 同步改为「在架／已过审」）。",
+   "source": "https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=12；https://applink.feishu.cn/client/chat/open?openChatId=oc_7bcd4b56a4d5649bac2fed7160dfa33f&position=13；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86",
+   "updated": "2026-12-27",
+   "note": "2026-12-11 10:00新增：Apple 过审卡（收件 ganeshi@knkhard.hair），同群 09:59 金兵「这个过了」、12-10 21:12「2.1已回复」；卡片未列版本。\n2026-12-11 10:35 用户确认：该包在架版本 1.0；在架/提审版本由「待确认」更新为 1.0（C 同步改为「在架／已过审」）。\n2026-12-26 22:10 提审 1.0.1，在架仍为 1.0。",
    "meego": [
     {
      "id": 7206999510,
@@ -6548,8 +6548,8 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": null,
-   "reviewAgeExact": false
+   "reviewAgeHours": 12.0,
+   "reviewAgeExact": true
   },
   {
    "platform": "iOS",
@@ -7105,7 +7105,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 578.5,
+   "reviewAgeHours": 592.5,
    "reviewAgeExact": true
   },
   {
@@ -7398,7 +7398,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 578.5,
+   "reviewAgeHours": 592.5,
    "reviewAgeExact": true
   },
   {
@@ -7564,7 +7564,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 773.3,
+   "reviewAgeHours": 787.3,
    "reviewAgeExact": true
   },
   {
@@ -7943,19 +7943,19 @@
    "row": 223,
    "statusRaw": "在架／已过审",
    "statusGroup": "已过审",
-   "inShelf": "1.0.1",
-   "inReview": "1.0.1",
-   "currentVersion": "1.0.1",
+   "inShelf": "1.0.2",
+   "inReview": "1.0.2",
+   "currentVersion": "1.0.2",
    "versionFamily": "1.0",
    "hasInShelf": true,
-   "submitTime": "2026-12-15 23:44（多包线晚会金兵 ASC 截图「Alina 1.0.0已提审」；过审卡 Submitted Dec 15 07:43 PST＝23:43 CST）；2026-12-24 13:14（1.0.1，Apple Submitted 12-23 21:14 PST）",
+   "submitTime": "2026-12-15 23:44（多包线晚会金兵 ASC 截图「Alina 1.0.0已提审」；过审卡 Submitted Dec 15 07:43 PST＝23:43 CST）；2026-12-24 13:14（1.0.1，Apple Submitted 12-23 21:14 PST）；2026-12-26 19:46（1.0.2，上包统计）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "2026-12-17 01:57（1.0 首发，Submitted Dec 15 07:43 PST）；2026-12-24 19:16（1.0.1，Apple 过审邮件原始时间，Submission 06b8d41b）",
-   "source": "多包线晚会 12-15 23:44；多包统计 12-16 09:11、12-17 09:14；Meego 7211522284（Alina，1.0版本已结束，12-17）；Apple 过审邮件 12-24 19:16：https://applink.feishu.cn/client/chat/open?openChatId=oc_6738d375443965abdc140876b97314ff&position=14",
-   "updated": "2026-12-24",
-   "note": "金兵；Apple 过审卡 12-17 08:11（App Store 名 Alina - Game On）\n2026-12-24 Alina 1.0.1 于 13:14 提审、19:16 过审，在架及提审版本由 1.0.0 更新为 1.0.1。19:17、19:28 两次转发为同一提交，仅记一次。",
+   "approveTime": "2026-12-17 01:57（1.0 首发，Submitted Dec 15 07:43 PST）；2026-12-24 19:16（1.0.1，Apple 过审邮件原始时间，Submission 06b8d41b）；2026-12-27 05:52（1.0.2，上包统计）",
+   "source": "多包线晚会 12-15 23:44；多包统计 12-16 09:11、12-17 09:14；Meego 7211522284（Alina，1.0版本已结束，12-17）；Apple 过审邮件 12-24 19:16：https://applink.feishu.cn/client/chat/open?openChatId=oc_6738d375443965abdc140876b97314ff&position=14；多包统计 2026-12-27 09:08 上包统计 https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=86",
+   "updated": "2026-12-27",
+   "note": "金兵；Apple 过审卡 12-17 08:11（App Store 名 Alina - Game On）\n2026-12-24 Alina 1.0.1 于 13:14 提审、19:16 过审，在架及提审版本由 1.0.0 更新为 1.0.1。19:17、19:28 两次转发为同一提交，仅记一次。\n2026-12-26 19:46 提审 1.0.2，2026-12-27 05:52 过审，在架版本由 1.0.1 更新为 1.0.2。",
    "meego": [
     {
      "id": 7214877617,
@@ -7981,7 +7981,7 @@
    "meegoAhead": false,
    "currentStage": "开发中",
    "nextVersionMissing": false,
-   "reviewHours": 6.0,
+   "reviewHours": 10.1,
    "reviewHoursExact": true,
    "reviewAgeHours": null,
    "reviewAgeExact": false
@@ -8032,7 +8032,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 53.7,
+   "reviewAgeHours": 67.7,
    "reviewAgeExact": true
   },
   {
@@ -8593,7 +8593,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 72.6,
+   "reviewAgeHours": 86.6,
    "reviewAgeExact": true
   },
   {
@@ -8709,7 +8709,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 46.9,
+   "reviewAgeHours": 60.9,
    "reviewAgeExact": true
   },
   {
@@ -8748,7 +8748,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 46.4,
+   "reviewAgeHours": 60.4,
    "reviewAgeExact": true
   },
   {
