@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27 20:10",
-  "sheetRevision": 161,
+  "generatedAt": "2026-12-28 10:10",
+  "sheetRevision": 162,
   "sheetRows": 467,
   "meegoTotal": 407,
   "meegoTerminated": 16,
@@ -350,7 +350,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 101.6,
+   "reviewAgeHours": 115.6,
    "reviewAgeExact": true
   },
   {
@@ -625,7 +625,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 618.8,
+   "reviewAgeHours": 632.8,
    "reviewAgeExact": true
   },
   {
@@ -1107,7 +1107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 283.0,
+   "reviewAgeHours": 297.0,
    "reviewAgeExact": true
   },
   {
@@ -1166,7 +1166,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 644.7,
+   "reviewAgeHours": 658.7,
    "reviewAgeExact": true
   },
   {
@@ -1549,7 +1549,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 712.3,
+   "reviewAgeHours": 726.3,
    "reviewAgeExact": true
   },
   {
@@ -1833,7 +1833,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 760.8,
+   "reviewAgeHours": 774.8,
    "reviewAgeExact": true
   },
   {
@@ -1990,7 +1990,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 287.1,
+   "reviewAgeHours": 301.1,
    "reviewAgeExact": true
   },
   {
@@ -2794,7 +2794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 217.4,
+   "reviewAgeHours": 231.4,
    "reviewAgeExact": true
   },
   {
@@ -3766,7 +3766,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 45.1,
+   "reviewAgeHours": 59.1,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 658.5,
+   "reviewAgeHours": 672.5,
    "reviewAgeExact": true
   },
   {
@@ -5911,7 +5911,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 412.4,
+   "reviewAgeHours": 426.4,
    "reviewAgeExact": true
   },
   {
@@ -5960,7 +5960,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 20.1,
+   "reviewAgeHours": 34.1,
    "reviewAgeExact": true
   },
   {
@@ -6009,7 +6009,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 22.0,
+   "reviewAgeHours": 36.0,
    "reviewAgeExact": true
   },
   {
@@ -6058,7 +6058,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 44.9,
+   "reviewAgeHours": 58.9,
    "reviewAgeExact": true
   },
   {
@@ -6107,7 +6107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 44.2,
+   "reviewAgeHours": 58.2,
    "reviewAgeExact": true
   },
   {
@@ -7105,7 +7105,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 602.5,
+   "reviewAgeHours": 616.5,
    "reviewAgeExact": true
   },
   {
@@ -7398,7 +7398,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 602.5,
+   "reviewAgeHours": 616.5,
    "reviewAgeExact": true
   },
   {
@@ -7564,7 +7564,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 797.3,
+   "reviewAgeHours": 811.3,
    "reviewAgeExact": true
   },
   {
@@ -8032,7 +8032,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 77.7,
+   "reviewAgeHours": 91.7,
    "reviewAgeExact": true
   },
   {
@@ -8430,19 +8430,19 @@
    "row": 235,
    "statusRaw": "在架／已过审",
    "statusGroup": "已过审",
-   "inShelf": "1.0.13",
-   "inReview": "1.0.13",
-   "currentVersion": "1.0.13",
+   "inShelf": "1.0.15",
+   "inReview": "1.0.15",
+   "currentVersion": "1.0.15",
    "versionFamily": "1.0",
    "hasInShelf": true,
-   "submitTime": "时间未注明；时间未注明（1.0.13）",
+   "submitTime": "时间未注明；时间未注明（1.0.13）；2026-12-23 21:29（1.0.15，多包统计日报转述 Apple Submitted）",
    "rejectTime": "1.0.11：2026-12-22 01:03（多包统计 12-22 09:13 上包统计；拒信正文无 Guideline/ITMS 编号，条款待 ASC 核实）",
    "rejectClause": "1.0.11：未注明（待补充）",
    "resubmitTime": "",
-   "approveTime": "2026-12-23 20:35（1.0.13，多包统计日报）",
-   "source": "多包统计 12-22 09:13 上包统计（9 天内第二次被拒，12-13 曾拒 1.0.9；拒信由 lalink@potansiyelektrik.lol 收件经本人邮箱转入；疑与同账号 Kuma 5.6 机审同源）；多包统计 12-24 09:10 上包统计：https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=77",
-   "updated": "2026-12-24",
-   "note": "负责人待补；在架版本待确认；Meego 未见 iOS EarningAI - Creator Tasks 工作项（仅有安卓女包 EarningAI 项，Android 行不动）\n2026-12-24 1.0.13 于 2026-12-23 20:35 过审，在架及提审版本同步更新。该版本提审时间未注明。",
+   "approveTime": "2026-12-23 20:35（1.0.13，多包统计日报）；2026-12-27 23:00（1.0.15，多包统计日报，SI d4ec192c）",
+   "source": "多包统计 12-22 09:13 上包统计（9 天内第二次被拒，12-13 曾拒 1.0.9；拒信由 lalink@potansiyelektrik.lol 收件经本人邮箱转入；疑与同账号 Kuma 5.6 机审同源）；多包统计 12-24 09:10 上包统计：https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=77；多包统计 2026-12-28 09:14 上包统计：https://applink.feishu.cn/client/chat/open?openChatId=oc_28bb497f2b1694ea9dcbd255250b778e&position=88",
+   "updated": "2026-12-28",
+   "note": "负责人待补；在架版本待确认；Meego 未见 iOS EarningAI - Creator Tasks 工作项（仅有安卓女包 EarningAI 项，Android 行不动）\n2026-12-24 1.0.13 于 2026-12-23 20:35 过审，在架及提审版本同步更新。该版本提审时间未注明。\n2026-12-28 据多包统计日报，1.0.15 于 12-23 21:29 提审、12-27 23:00 过审（SI d4ec192c），在架及提审版本由 1.0.13 更新为 1.0.15。",
    "meego": [
     {
      "id": 7160706177,
@@ -8458,8 +8458,8 @@
    "meegoAhead": false,
    "currentStage": "开发中",
    "nextVersionMissing": true,
-   "reviewHours": null,
-   "reviewHoursExact": false,
+   "reviewHours": 97.5,
+   "reviewHoursExact": true,
    "reviewAgeHours": null,
    "reviewAgeExact": false
   },
@@ -8593,7 +8593,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 96.6,
+   "reviewAgeHours": 110.6,
    "reviewAgeExact": true
   },
   {
@@ -8709,7 +8709,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 70.9,
+   "reviewAgeHours": 84.9,
    "reviewAgeExact": true
   },
   {
@@ -8748,7 +8748,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 70.4,
+   "reviewAgeHours": 84.4,
    "reviewAgeExact": true
   },
   {
