@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28 10:10",
-  "sheetRevision": 162,
+  "generatedAt": "2026-12-28 20:10",
+  "sheetRevision": 163,
   "sheetRows": 467,
-  "meegoTotal": 407,
+  "meegoTotal": 408,
   "meegoTerminated": 16,
   "meegoAhead": 1,
-  "unmatchedMeego": 77,
+  "unmatchedMeego": 78,
   "matchedMeego": 330
  },
  "packages": [
@@ -350,7 +350,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 115.6,
+   "reviewAgeHours": 125.6,
    "reviewAgeExact": true
   },
   {
@@ -625,7 +625,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 632.8,
+   "reviewAgeHours": 642.8,
    "reviewAgeExact": true
   },
   {
@@ -1107,7 +1107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 297.0,
+   "reviewAgeHours": 307.0,
    "reviewAgeExact": true
   },
   {
@@ -1166,7 +1166,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 658.7,
+   "reviewAgeHours": 668.7,
    "reviewAgeExact": true
   },
   {
@@ -1549,7 +1549,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 726.3,
+   "reviewAgeHours": 736.3,
    "reviewAgeExact": true
   },
   {
@@ -1833,7 +1833,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 774.8,
+   "reviewAgeHours": 784.8,
    "reviewAgeExact": true
   },
   {
@@ -1990,7 +1990,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 301.1,
+   "reviewAgeHours": 311.1,
    "reviewAgeExact": true
   },
   {
@@ -2794,7 +2794,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 231.4,
+   "reviewAgeHours": 241.4,
    "reviewAgeExact": true
   },
   {
@@ -3766,7 +3766,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 59.1,
+   "reviewAgeHours": 69.1,
    "reviewAgeExact": true
   },
   {
@@ -4744,7 +4744,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 672.5,
+   "reviewAgeHours": 682.5,
    "reviewAgeExact": true
   },
   {
@@ -5911,7 +5911,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 426.4,
+   "reviewAgeHours": 436.4,
    "reviewAgeExact": true
   },
   {
@@ -5960,7 +5960,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 34.1,
+   "reviewAgeHours": 44.1,
    "reviewAgeExact": true
   },
   {
@@ -6009,7 +6009,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 36.0,
+   "reviewAgeHours": 46.0,
    "reviewAgeExact": true
   },
   {
@@ -6058,7 +6058,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 58.9,
+   "reviewAgeHours": 68.9,
    "reviewAgeExact": true
   },
   {
@@ -6107,7 +6107,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 58.2,
+   "reviewAgeHours": 68.2,
    "reviewAgeExact": true
   },
   {
@@ -7105,7 +7105,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 616.5,
+   "reviewAgeHours": 626.5,
    "reviewAgeExact": true
   },
   {
@@ -7398,7 +7398,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 616.5,
+   "reviewAgeHours": 626.5,
    "reviewAgeExact": true
   },
   {
@@ -7564,7 +7564,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 811.3,
+   "reviewAgeHours": 821.3,
    "reviewAgeExact": true
   },
   {
@@ -8032,7 +8032,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 91.7,
+   "reviewAgeHours": 101.7,
    "reviewAgeExact": true
   },
   {
@@ -8272,38 +8272,38 @@
    "platform": "iOS",
    "name": "Cara",
    "row": 231,
-   "statusRaw": "已撤回",
-   "statusGroup": "已撤回",
-   "inShelf": "",
-   "inReview": "1.0.0",
-   "currentVersion": "1.0.0",
+   "statusRaw": "在架／已过审",
+   "statusGroup": "已过审",
+   "inShelf": "1.0",
+   "inReview": "1.0",
+   "currentVersion": "1.0",
    "versionFamily": "1.0",
-   "hasInShelf": false,
-   "submitTime": "2026-12-18 01:14（1.0.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）",
+   "hasInShelf": true,
+   "submitTime": "2026-12-18 01:14（1.0.0，多包线晚会通报已提审；多包统计 12-18 09:15 上包统计）；2026-12-24 11:09（1.0，Apple Submitted 12-23 19:09 PST，SI 04905d64）",
    "rejectTime": "",
    "rejectClause": "",
    "resubmitTime": "",
-   "approveTime": "",
-   "source": "多包线晚会 12-18 01:14；多包统计 12-18 09:15 上包统计；Meego 7205891204（Cara，邮箱转发配置，12-17）；iOS多包会 12-24 11:02：https://applink.feishu.cn/client/chat/open?openChatId=oc_ea0a1af3d322e4afb52980e590a087dc&position=432；iOS多包会 12-24 11:09：https://applink.feishu.cn/client/chat/open?openChatId=oc_ea0a1af3d322e4afb52980e590a087dc&position=436",
-   "updated": "2026-12-24",
-   "note": "游戏·郁旭辉\n2026-12-24 11:02（群报）1.0.0 已撤回。郁旭辉确认「Cara 已撤回」。11:09 群内提出保留，但未见重新提审凭据。",
+   "approveTime": "2026-12-28 12:48（1.0，Apple 过审邮件，SI 04905d64）",
+   "source": "多包线晚会 12-18 01:14；多包统计 12-18 09:15 上包统计；Meego 7205891204（Cara，邮箱转发配置，12-17）；iOS多包会 12-24 11:02：https://applink.feishu.cn/client/chat/open?openChatId=oc_ea0a1af3d322e4afb52980e590a087dc&position=432；iOS多包会 12-24 11:09：https://applink.feishu.cn/client/chat/open?openChatId=oc_ea0a1af3d322e4afb52980e590a087dc&position=436；Apple 过审邮件 2026-12-28 12:48 https://applink.feishu.cn/client/chat/open?openChatId=oc_e25cce7d61b9290a332ba5e7f0bd7969&position=6",
+   "updated": "2026-12-28",
+   "note": "游戏·郁旭辉\n2026-12-24 11:02（群报）1.0.0 已撤回。郁旭辉确认「Cara 已撤回」。11:09 群内提出保留，但未见重新提审凭据。\n2026-12-28 Apple 确认 Cara: Cat-Fish Tank 1.0 已过审。邮件显示本次提交时间为 12-24 11:09，晚于 11:02 撤回通报；12-28 12:48 过审。版本按 Apple Accepted items 记为 1.0，保留此前 1.0.0 提审和撤回记录。",
    "meego": [
     {
      "id": 7205891204,
      "name": "Cara",
      "version": "1.0",
-     "status": "等待审核中",
-     "stage": "等待审核中",
-     "stageGroup": "提审中",
-     "updated": "2026-12-18",
-     "ops": "祁雨清,李梓萌"
+     "status": "1.0版本已结束",
+     "stage": "已结束",
+     "stageGroup": "已结束",
+     "updated": "2026-12-28",
+     "ops": ""
     }
    ],
    "meegoAhead": false,
    "currentStage": "",
-   "nextVersionMissing": false,
-   "reviewHours": null,
-   "reviewHoursExact": false,
+   "nextVersionMissing": true,
+   "reviewHours": 97.7,
+   "reviewHoursExact": true,
    "reviewAgeHours": null,
    "reviewAgeExact": false
   },
@@ -8593,7 +8593,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 110.6,
+   "reviewAgeHours": 120.6,
    "reviewAgeExact": true
   },
   {
@@ -8709,7 +8709,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 84.9,
+   "reviewAgeHours": 94.9,
    "reviewAgeExact": true
   },
   {
@@ -8748,7 +8748,7 @@
    "nextVersionMissing": false,
    "reviewHours": null,
    "reviewHoursExact": false,
-   "reviewAgeHours": 84.4,
+   "reviewAgeHours": 94.4,
    "reviewAgeExact": true
   },
   {
@@ -8867,6 +8867,16 @@
   }
  ],
  "meegoUnmatched": [
+  {
+   "id": 7262066089,
+   "name": "新版H5",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "晁岳攀,李建立,周永国,耿学岩,徐在兴,王刚,张琪,吴潇婕,崔坤钰,张毅,詹英铎,马晨晨,李双成",
+   "version": "",
+   "base": "新版H5",
+   "key": "h5"
+  },
   {
    "id": 7240320506,
    "name": "RN-Elsewhen",
@@ -9021,7 +9031,7 @@
    "id": 7231598768,
    "name": "Layla - second home",
    "status": "开发中",
-   "updated": "2026-12-24",
+   "updated": "2026-12-28",
    "ops": "左永杰,崔坤钰,张毅,张琪,郁旭辉",
    "version": "",
    "base": "Layla - second home",
@@ -9031,7 +9041,7 @@
    "id": 7231833137,
    "name": "Laura - soft focus",
    "status": "开发中",
-   "updated": "2026-12-24",
+   "updated": "2026-12-28",
    "ops": "左永杰,崔坤钰,张毅,张琪,郁旭辉",
    "version": "",
    "base": "Laura - soft focus",
@@ -9130,9 +9140,9 @@
   {
    "id": 7215367178,
    "name": "Hailey - space to breathe",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,宋进锋",
    "version": "",
    "base": "Hailey - space to breathe",
    "key": "hailey"
@@ -9140,9 +9150,9 @@
   {
    "id": 7215322636,
    "name": "Maren - fresh air",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,崔坤钰,张毅,张琪,宋进锋",
    "version": "",
    "base": "Maren - fresh air",
    "key": "maren"
@@ -9150,9 +9160,9 @@
   {
    "id": 7215563530,
    "name": "Esther - second wind",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,郁旭辉",
    "version": "",
    "base": "Esther - second wind",
    "key": "esther"
@@ -9160,9 +9170,9 @@
   {
    "id": 7215602543,
    "name": "Lana - wide open",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张毅,崔坤钰,张琪,郁旭辉",
    "version": "",
    "base": "Lana - wide open",
    "key": "lana"
@@ -9170,9 +9180,9 @@
   {
    "id": 7215620031,
    "name": "Kyla Corner",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张毅,崔坤钰,张琪,鲁亚龙",
    "version": "",
    "base": "Kyla Corner",
    "key": "kyla"
@@ -9180,9 +9190,9 @@
   {
    "id": 7215317629,
    "name": "Elaine - small wonders",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,鲁亚龙",
    "version": "",
    "base": "Elaine - small wonders",
    "key": "elaine"
@@ -9190,9 +9200,9 @@
   {
    "id": 7215759026,
    "name": "Dawn - everyday place",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,金兵",
    "version": "",
    "base": "Dawn - everyday place",
    "key": "dawn"
@@ -9200,9 +9210,9 @@
   {
    "id": 7215663025,
    "name": "Julie - common ground",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,张琪,崔坤钰,张毅,金兵",
    "version": "",
    "base": "Julie - common ground",
    "key": "julie"
@@ -9210,9 +9220,9 @@
   {
    "id": 7215602032,
    "name": "Jill Place",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,李梓萌,祁雨清,张琪,崔坤钰,张毅,宋进锋",
    "version": "",
    "base": "Jill Place",
    "key": "jill"
@@ -9220,9 +9230,9 @@
   {
    "id": 7215419132,
    "name": "Chelsea - slow corner",
-   "status": "待开发",
-   "updated": "2026-12-21",
-   "ops": "杨广",
+   "status": "开发中",
+   "updated": "2026-12-28",
+   "ops": "左永杰,祁雨清,李梓萌,崔坤钰,张毅,张琪,宋进锋",
    "version": "",
    "base": "Chelsea - slow corner",
    "key": "chelsea"
